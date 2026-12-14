@@ -13,6 +13,13 @@ from xml.etree import ElementTree
 
 SITE = Path(__file__).resolve().parent / "site"
 SOURCES = json.loads((SITE / "sources.json").read_text())
+SEARCH_TITLES = json.loads((SITE / "search-titles.json").read_text())
+TARGET_TITLES = re.compile(
+    r"^(?:" + "|".join(re.escape(title).replace(r"\ of\ ", r"(?:\s+of\s+|[,\s:/–—-]+)") for title in SEARCH_TITLES)
+    + r")\b",
+    re.I,
+)
+DESIGN_ENGINEERING_TITLE = re.compile(r"^director(?:\s+of\s+|[,\s:/–—-]+)design engineering\b", re.I)
 TITLE = re.compile(
     r"\b(?:head|director|manager|vp|vice president)\b.{0,46}\b(?:design(?:er)?s?|ux|user experience)\b"
     r"|\b(?:design(?:er)?s?|ux|user experience)\b.{0,34}\b(?:director|manager|leadership|vp|vice president)\b",
@@ -94,7 +101,9 @@ def make_job(source, title, company, location, url, description, now, posted="")
         SYSTEM_RELATED_TITLE.search(title) and re.search(SYSTEM_SUBJECT, desc, re.I)
         and SYSTEM_RESPONSIBILITIES.search(desc)
     ))
-    leadership = TITLE.search(title) and not UNRELATED.search(title)
+    target_title = TARGET_TITLES.search(title)
+    leadership_title = DESIGN_ENGINEERING_TITLE.sub("", title, count=1) if target_title else title
+    leadership = (target_title or TITLE.search(title)) and not UNRELATED.search(leadership_title)
     url, mode = canonical(url), work_mode(location, desc)
     if not title or not company or not url or not (systems or (leadership and mode)):
         return None
