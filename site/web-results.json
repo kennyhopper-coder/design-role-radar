@@ -1,4 +1,234 @@
 {
-  "sources": [],
-  "jobs": []
+  "sources": [
+    {
+      "id": "airbnb",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "pinterest",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "anthropic",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "patagonia",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "roland",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "teenage",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "apple",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "google",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "calm",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "nintendo",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "uniqlo",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "shopify",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "coinbase",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "openai",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "cursor",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "instagram",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "discord",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "perplexity",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "capcut",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "whatnot",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "letterboxd",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "a24",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "vans",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "hbo",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "figma",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "notion",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "wwr",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "remotive",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "linkedin",
+      "checked": "2026-12-14T13:36:15Z"
+    },
+    {
+      "id": "indeed",
+      "checked": "2026-12-14T13:36:15Z"
+    }
+  ],
+  "jobs": [
+    {
+      "sourceId": "whatnot",
+      "title": "Software Engineer, Design Systems",
+      "company": "Whatnot",
+      "location": "Remote within commuting distance of San Francisco, CA or New York, NY",
+      "url": "https://www.whatnot.com/careers/roles/0daea45d-2af3-4c02-bff5-a3e58a689fe5",
+      "summary": "Build and evolve cross-platform design system components in SwiftUI, Compose and React. Own token architecture and the Figma-to-code pipeline."
+    },
+    {
+      "sourceId": "google",
+      "title": "Seed Studio Visual Design Manager, Devices and Services",
+      "company": "Google",
+      "location": "Portland, OR; Mountain View, CA; Los Angeles, CA; Seattle, WA",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/129552395259519686-seed-studio-visual-design-manager-devices-and-services",
+      "summary": "Lead visual design across Devices and Services and drive a shared design system or design language across teams."
+    },
+    {
+      "sourceId": "google",
+      "title": "Staff UX Engineer, Search Design System",
+      "company": "Google",
+      "location": "Mountain View, CA; New York, NY; San Francisco, CA; Seattle, WA",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/90526836349379270-staff-ux-engineer-search-design-system",
+      "summary": "Build and evolve the design system for Google Search, define shared standards, and integrate changes into system and workflow guidance."
+    },
+    {
+      "sourceId": "google",
+      "title": "Senior UX Engineer, Design Systems",
+      "company": "Google",
+      "location": "Kirkland, WA; San Francisco, CA; Mountain View, CA",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/101358120025891526-senior-ux-engineer-design-systems",
+      "summary": "Build tools and shared interfaces for Google's design system and use AI to improve design system workflows."
+    },
+    {
+      "sourceId": "google",
+      "title": "Senior Director, UX, YouTube Core App, Platform and Design Systems",
+      "company": "YouTube",
+      "location": "San Bruno, CA",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/87520144493814470-senior-director-ux-youtube-core-app-platform-and-design-systems",
+      "summary": "Lead core YouTube UX and own shared design system foundations across mobile, TV and desktop."
+    },
+    {
+      "sourceId": "apple",
+      "title": "Product Designer, Design Systems",
+      "company": "Apple",
+      "location": "Culver City, CA",
+      "url": "https://jobs.apple.com/en-us/details/200680033-0670/product-designer-design-systems",
+      "summary": "Build and maintain design system components, patterns, and tokens for Apple Services Media Tools and Infrastructure.",
+      "posted": "2026-08-26"
+    },
+    {
+      "sourceId": "apple",
+      "title": "Lead Designer, Design Systems & Structures",
+      "company": "Apple",
+      "location": "Culver City, CA; New York, NY",
+      "url": "https://jobs.apple.com/en-us/details/200685976-2459/lead-designer-design-systems-structures",
+      "summary": "Lead content design systems and define reusable content structures across Apple Services.",
+      "posted": "2026-09-26"
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Staff Product Designer, Design Systems",
+      "company": "Luxury Presence",
+      "location": "Remote · United States",
+      "url": "https://jobs.lever.co/luxurypresence/7c474bc5-b6a3-4ed7-8a90-eda4228df54d",
+      "summary": "Set visual and interaction standards and own shared tokens, components and documentation for web, mobile and AI-assisted work."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Principal Designer, Design Systems",
+      "company": "Ibotta",
+      "location": "Hybrid · Denver, CO",
+      "url": "https://jobs.ashbyhq.com/ibotta/1aa6b850-6d99-497b-95af-fc7cc8bf2a4e",
+      "summary": "Own the company design system roadmap, governance, component guidance and adoption for humans and AI agents."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Senior Visual Designer, Design Systems",
+      "company": "Microsoft",
+      "location": "Redmond, WA",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557074076?domain=microsoft.com",
+      "summary": "Lead Windows design system workstreams across visual direction, reusable components, tokens, documentation and adoption.",
+      "posted": "2026-11-18"
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Design Director, Hybrid Life",
+      "company": "KEEN Footwear",
+      "location": "Portland, OR",
+      "url": "https://www.keenfootwear.com/pages/careers-listings?gh_jid=4756870005",
+      "summary": "Director-level individual contributor leading creative direction and execution across footwear product and innovation programs.",
+      "posted": "2026-11-19"
+    },
+    {
+      "sourceId": "linkedin",
+      "title": "Product Designer, Design Systems (Governance Specialist)",
+      "company": "Ford Motor Company",
+      "location": "Hybrid · Dearborn, MI",
+      "url": "https://www.careers.ford.com/en/job/dearborn/product-designer-design-systems-governance-specialist/48560/101589743776",
+      "summary": "Own design system governance and contribution workflows for shared components, tokens and patterns across vehicle software and mobile apps."
+    },
+    {
+      "sourceId": "linkedin",
+      "title": "Staff Product Designer, Design Systems",
+      "company": "Etsy",
+      "location": "Hybrid · Brooklyn, NY",
+      "url": "https://careers.etsy.com/jobs/staff-product-designer-design-systems-brooklyn-new-york-united-states",
+      "summary": "Lead improvements to Etsy’s Collage design system across component architecture, tokens, documentation and adoption for web and mobile."
+    }
+  ]
 }
