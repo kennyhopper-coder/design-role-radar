@@ -22,9 +22,21 @@ UNRELATED = re.compile(
     r"\b(?:design program manager|design project manager|design operations|design verification|"
     r"design engineering|graphic design manager|interior design|instructional design|"
     r"organizational design|chip design|design and construction|design & construction|"
-    r"manager of design projects|technical program manager|product manager|product management)\b",
+    r"manager of design projects|technical program manager|product marketing manager|product manager|product management)\b",
     re.I,
 )
+SYSTEM_TITLE = re.compile(r"\b(?:design[- ]systems?|component librar(?:y|ies)|design tokens?|pattern librar(?:y|ies))\b", re.I)
+SYSTEM_SUBJECT = r"(?:design[- ]systems?|component librar(?:y|ies)|design tokens?|pattern librar(?:y|ies))"
+SYSTEM_RESPONSIBILITIES = re.compile(
+    r"\b(?:own|lead|steward|architect|build|maintain|evolve|define|scale|govern|develop|operate|manage|drive)"
+    r"(?:s|ing|ed)?\s+(?:and (?:extend|maintain|evolve|contribute to)\s+)?"
+    r"(?:(?:our|the|a|an|their|reusable|shared|existing|company-wide|web|brand|internal|"
+    r"product|global|core|implementation of)\s+){0,6}" + SYSTEM_SUBJECT
+    + r"\b|\b(?:steward|owner|lead) of [^.!?]{0,70}\bsystem\b",
+    re.I,
+)
+SYSTEM_RELATED_TITLE = re.compile(r"\b(?:design(?:er|ers)?|front[- ]?end|ui|ux|product manager|product management)\b", re.I)
+REMOTE_DESCRIPTION = re.compile(r"\bremotely\s+(?:in|from|within)\s+(?:the\s+)?(?:United States|U\.S\.|US\b)", re.I)
 PORTLAND = re.compile(r"\bPortland,?\s*(?:OR\b|Oregon\b)|\bPortland\s+metro\b", re.I)
 REMOTE_US = re.compile(
     r"\b(?:United States|U\.?S\.?A?\b|US Only|North America|Worldwide|Anywhere|Oregon|"
@@ -54,7 +66,7 @@ def request(url):
 
 
 def plain(value):
-    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", value or "")).split())
+    return " ".join(re.sub(r"<[^>]+>", " ", html.unescape(value or "")).split())
 
 
 def canonical(url):
@@ -71,18 +83,20 @@ def work_mode(location, description):
         return "Portland"
     if re.search(r"\b(?:hybrid|on[ -]?site|in[ -]office)\b", location, re.I) or EXCLUSION.search(description):
         return ""
-    if not re.search(r"\bremote\b", location, re.I):
-        return ""
-    return "Remote" if REMOTE_US.search(location) else ""
+    listed_remote = re.search(r"\bremote\b", location, re.I) and REMOTE_US.search(location)
+    return "Remote" if listed_remote or REMOTE_DESCRIPTION.search(description) else ""
 
 
 def make_job(source, title, company, location, url, description, now, posted=""):
     title, company, location = map(plain, (title, company, location))
-    if not title or not company or not TITLE.search(title) or UNRELATED.search(title):
-        return None
     desc = plain(description)
+    systems = bool(SYSTEM_TITLE.search(title) or (
+        SYSTEM_RELATED_TITLE.search(title) and re.search(SYSTEM_SUBJECT, desc, re.I)
+        and SYSTEM_RESPONSIBILITIES.search(desc)
+    ))
+    leadership = TITLE.search(title) and not UNRELATED.search(title)
     url, mode = canonical(url), work_mode(location, desc)
-    if not url or not mode:
+    if not title or not company or not url or not (systems or (leadership and mode)):
         return None
     byline = re.sub(r"\s*\(Claude\)$", "", company, flags=re.I)
     watched = source.get("watch", False) or any(
@@ -90,13 +104,17 @@ def make_job(source, title, company, location, url, description, now, posted="")
         for item in SOURCES
     )
     topics = [label for label, pattern in TOPICS.items() if re.search(pattern, f"{title} {company} {desc}", re.I)]
+    if systems and "Design systems" not in topics:
+        topics.insert(0, "Design systems")
+    elif not systems and "Design systems" in topics:
+        topics.remove("Design systems")
     if not topics:
         topics = ["Design leadership"]
     return {
         "id": hashlib.sha256(url.encode()).hexdigest()[:18], "title": title, "company": company,
-        "location": location, "mode": mode, "url": url, "source": source["name"],
+        "location": location or "Location unconfirmed", "mode": mode or "Other", "url": url, "source": source["name"],
         "sourceId": source["id"], "watch": watched, "topics": topics,
-        "score": 4 * watched + 5 * ("Design systems" in topics) + 2 * (mode == "Portland") + min(3, len(topics)),
+        "score": 4 * watched + 14 * systems + 2 * (mode == "Portland") + min(3, len(topics)),
         "verified": now, "posted": posted[:10],
     }
 
@@ -163,28 +181,38 @@ def main():
         for source, (jobs, status) in zip(automatic, pool.map(lambda source: refresh_source(source, previous, now), automatic)):
             statuses[source["id"]] = status
             matches.extend(jobs)
-    # Backup listings are validated by a separate, dated public-web search.
+    # Merge independently verified web results into the same candidate list as feeds.
     supplemental = SITE / "web-results.json"
     if supplemental.exists():
         snapshot = json.loads(supplemental.read_text())
         cutoff = dt.datetime.fromisoformat(now) - dt.timedelta(days=2)
-        for item in snapshot.get("sources", []):
-            if item["id"] in {source["id"] for source in SOURCES if source["kind"] == "web"} and dt.datetime.fromisoformat(item["checked"]) >= cutoff:
-                statuses[item["id"]] = {"state": "web checked", "checked": item["checked"], "count": 0}
         by_id = {source["id"]: source for source in SOURCES}
+        web_checks = {
+            item["id"]: item["checked"] for item in snapshot.get("sources", [])
+            if item["id"] in by_id and dt.datetime.fromisoformat(item["checked"]) >= cutoff
+        }
+        for source_id, checked in web_checks.items():
+            if statuses.get(source_id, {}).get("state") != "checked":
+                statuses[source_id] = {"state": "web checked", "checked": checked, "count": 0}
         for item in snapshot.get("jobs", []):
-            source = by_id.get(item["sourceId"])
-            if source and source["id"] in statuses and statuses[source["id"]]["state"] == "web checked":
-                verified = statuses[source["id"]]["checked"]
-                job = make_job(source, item["title"], item["company"], item["location"], item["url"], item.get("summary", ""), verified, item.get("posted", ""))
-                if job:
-                    statuses[source["id"]]["count"] += 1
-                    matches.append(job)
+            source_id = item["sourceId"]
+            if source_id not in web_checks:
+                continue
+            job = make_job(by_id[source_id], item["title"], item["company"], item["location"], item["url"],
+                           item.get("summary", ""), web_checks[source_id], item.get("posted", ""))
+            if job:
+                job["webVerified"] = True
+                if statuses[source_id]["state"] == "web checked":
+                    statuses[source_id]["count"] += 1
+                matches.append(job)
+
     def preference(job):
-        return (bool(job.get("stale")), SOURCES_BY_ID[job["sourceId"]]["kind"] in {"rss", "remotive"}, -job["score"])
+        return (bool(job.get("stale")), bool(job.get("webVerified")), SOURCES_BY_ID[job["sourceId"]]["kind"] in {"rss", "remotive"}, -job["score"])
     unique, signatures = {}, set()
     for job in sorted(matches, key=preference):
         key = tuple(re.sub(r"[^a-z0-9]", "", job[k].casefold()).removesuffix("claude") for k in ("company", "title"))
+        if job["mode"] == "Other":
+            key += (job["location"].casefold(),)
         if job["id"] not in unique and key not in signatures:
             unique[job["id"]] = job
             signatures.add(key)

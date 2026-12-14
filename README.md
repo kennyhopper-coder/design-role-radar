@@ -1,6 +1,6 @@
 # Design Role Radar
 
-A personal shortlist for design management and leadership roles that are remote from Oregon or located in Portland, Oregon. It prioritizes design systems, target companies, and Portland roles. The board links out to source listings and saves bookmarks in the current browser.
+A shortlist for design systems roles at any level, in any location, across design, engineering and adjacent functions. The same feed includes other design leadership roles that are remote from Oregon or based in Portland, Oregon. It prioritizes design systems, target companies, and Portland roles. The board links out to source listings and saves bookmarks in the current browser.
 
 ## Run
 
@@ -11,9 +11,9 @@ The public site is deployed by the **Refresh and publish job radar** GitHub Acti
 ## Coverage
 
 - Direct feeds include Airbnb, Pinterest, Anthropic (Claude), Calm, Nintendo, Coinbase, OpenAI, Discord, Perplexity, A24, Figma, Notion, Remotive and We Work Remotely. See `site/sources.json` for the full watchlist and source types. Attribution links to the original job board listing.
-- Additional public web searches can feed `site/web-results.json`. The catalog identifies manual links and which sources were checked. LinkedIn and Indeed are available as remote and Portland search links. This collector does not scrape either board.
+- Additional public web searches can feed `site/web-results.json`. Verified public web results from any catalog source join the main feed alongside direct postings. The catalog shows which sources were checked. LinkedIn and Indeed are available as remote and Portland search links. This collector does not scrape either board.
 - Stale jobs from temporarily unavailable feeds are labeled and disappear after three days without verification. Public search results expire after two days without a fresh verification.
-- Remote roles need explicit U.S., worldwide, Oregon, or North American eligibility in the recorded location. Oregon exclusions in a posting take precedence. Portland, Maine and hybrid-only listings outside Portland are excluded. Source postings are authoritative for state and timezone restrictions.
+- Location filters restrict general design leadership roles. Design systems roles stay in the main feed regardless of location and are marked Other or unconfirmed when Portland or Oregon-eligible remote status cannot be verified. Remote eligibility comes from explicit posting information. Oregon exclusions in a posting take precedence. Portland, Maine and hybrid-only listings outside Portland are excluded. Source postings are authoritative for state and timezone restrictions.
 
 ## Supplemental search format
 
