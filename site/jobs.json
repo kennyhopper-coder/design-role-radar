@@ -1,75 +1,105 @@
 {
-  "updated": "2026-12-14T13:37:35+00:00",
+  "updated": "2026-12-14T16:51:48+00:00",
   "sources": {
     "airbnb": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T13:37:35+00:00"
+      "checked": "2026-12-14T16:51:48+00:00"
     },
     "pinterest": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-14T13:37:35+00:00"
+      "checked": "2026-12-14T16:51:48+00:00"
     },
     "anthropic": {
       "state": "checked",
       "count": 2,
-      "checked": "2026-12-14T13:37:35+00:00"
+      "checked": "2026-12-14T16:51:48+00:00"
     },
     "calm": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T13:37:35+00:00"
+      "checked": "2026-12-14T16:51:48+00:00"
     },
     "nintendo": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T13:37:35+00:00"
+      "checked": "2026-12-14T16:51:48+00:00"
     },
     "coinbase": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-14T13:37:35+00:00"
+      "checked": "2026-12-14T16:51:48+00:00"
     },
     "openai": {
       "state": "checked",
       "count": 2,
-      "checked": "2026-12-14T13:37:35+00:00"
+      "checked": "2026-12-14T16:51:48+00:00"
     },
     "discord": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T13:37:35+00:00"
+      "checked": "2026-12-14T16:51:48+00:00"
     },
     "perplexity": {
       "state": "checked",
       "count": 2,
-      "checked": "2026-12-14T13:37:35+00:00"
+      "checked": "2026-12-14T16:51:48+00:00"
     },
     "a24": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T13:37:35+00:00"
+      "checked": "2026-12-14T16:51:48+00:00"
+    },
+    "webflow": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-14T16:51:48+00:00"
+    },
+    "dropbox": {
+      "state": "checked",
+      "count": 2,
+      "checked": "2026-12-14T16:51:48+00:00"
+    },
+    "linear": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-14T16:51:48+00:00"
+    },
+    "mercury": {
+      "state": "checked",
+      "count": 1,
+      "checked": "2026-12-14T16:51:48+00:00"
+    },
+    "descript": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-14T16:51:48+00:00"
+    },
+    "oura": {
+      "state": "checked",
+      "count": 1,
+      "checked": "2026-12-14T16:51:48+00:00"
     },
     "figma": {
       "state": "checked",
       "count": 7,
-      "checked": "2026-12-14T13:37:35+00:00"
+      "checked": "2026-12-14T16:51:48+00:00"
     },
     "notion": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T13:37:35+00:00"
+      "checked": "2026-12-14T16:51:48+00:00"
     },
     "wwr": {
       "state": "checked",
       "count": 8,
-      "checked": "2026-12-14T13:37:35+00:00"
+      "checked": "2026-12-14T16:51:48+00:00"
     },
     "remotive": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T13:37:35+00:00"
+      "checked": "2026-12-14T16:51:48+00:00"
     },
     "patagonia": {
       "state": "web checked",
@@ -154,6 +184,142 @@
   },
   "jobs": [
     {
+      "id": "5df6d7c24b23d9acdd",
+      "title": "Director of Product Design",
+      "company": "Dropbox",
+      "location": "Remote - US: Select locations",
+      "mode": "Remote",
+      "url": "https://jobs.dropbox.com/listing/8417461?gh_jid=8417461",
+      "source": "Dropbox",
+      "sourceId": "dropbox",
+      "watch": true,
+      "topics": [
+        "Design systems",
+        "Product & UX",
+        "Lifestyle & commerce"
+      ],
+      "score": 21,
+      "verified": "2026-12-14T16:51:48+00:00",
+      "posted": ""
+    },
+    {
+      "id": "c97f79285a399f4cb0",
+      "title": "Director of Product Design",
+      "company": "Dropbox",
+      "location": "Remote - Canada: Select locations",
+      "mode": "Other",
+      "url": "https://jobs.dropbox.com/listing/8417464?gh_jid=8417464",
+      "source": "Dropbox",
+      "sourceId": "dropbox",
+      "watch": true,
+      "topics": [
+        "Design systems",
+        "Product & UX",
+        "Lifestyle & commerce"
+      ],
+      "score": 21,
+      "verified": "2026-12-14T16:51:48+00:00",
+      "posted": ""
+    },
+    {
+      "id": "d29517f7a8dca8b617",
+      "title": "Brand Designer, Web",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "mode": "Remote",
+      "url": "https://boards.greenhouse.io/figma/jobs/6216211004?gh_jid=6216211004",
+      "source": "Figma",
+      "sourceId": "figma",
+      "watch": true,
+      "topics": [
+        "Design systems",
+        "Product & UX",
+        "Mental health & wellness",
+        "Lifestyle & commerce"
+      ],
+      "score": 21,
+      "verified": "2026-12-14T16:51:48+00:00",
+      "posted": ""
+    },
+    {
+      "id": "3aeff6cb53a6682656",
+      "title": "Director, Product Design - Systems & Infrastructure",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "mode": "Remote",
+      "url": "https://boards.greenhouse.io/figma/jobs/6251950004?gh_jid=6251950004",
+      "source": "Figma",
+      "sourceId": "figma",
+      "watch": true,
+      "topics": [
+        "Design systems",
+        "Product & UX",
+        "Mental health & wellness",
+        "Lifestyle & commerce"
+      ],
+      "score": 21,
+      "verified": "2026-12-14T16:51:48+00:00",
+      "posted": ""
+    },
+    {
+      "id": "5e37489ace9dd805a4",
+      "title": "Director, Product Management - Design Systems",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "mode": "Remote",
+      "url": "https://boards.greenhouse.io/figma/jobs/6283245004?gh_jid=6283245004",
+      "source": "Figma",
+      "sourceId": "figma",
+      "watch": true,
+      "topics": [
+        "Design systems",
+        "Mental health & wellness",
+        "Lifestyle & commerce"
+      ],
+      "score": 21,
+      "verified": "2026-12-14T16:51:48+00:00",
+      "posted": ""
+    },
+    {
+      "id": "f5faf1f777f273d9cc",
+      "title": "Manager, Software Engineering - AI Design Systems",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "mode": "Remote",
+      "url": "https://boards.greenhouse.io/figma/jobs/6235282004?gh_jid=6235282004",
+      "source": "Figma",
+      "sourceId": "figma",
+      "watch": true,
+      "topics": [
+        "Design systems",
+        "Mental health & wellness",
+        "Lifestyle & commerce"
+      ],
+      "score": 21,
+      "verified": "2026-12-14T16:51:48+00:00",
+      "posted": ""
+    },
+    {
+      "id": "7482cc45ddb0cdb74c",
+      "title": "Product Manager, Figma Pattern Library",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "mode": "Remote",
+      "url": "https://boards.greenhouse.io/figma/jobs/6228774004?gh_jid=6228774004",
+      "source": "Figma",
+      "sourceId": "figma",
+      "watch": true,
+      "topics": [
+        "Design systems",
+        "Product & UX",
+        "Mental health & wellness",
+        "Lifestyle & commerce"
+      ],
+      "score": 21,
+      "verified": "2026-12-14T16:51:48+00:00",
+      "posted": ""
+    },
+    {
       "id": "a7dc789ac9fcbd9a83",
       "title": "Seed Studio Visual Design Manager, Devices and Services",
       "company": "Google",
@@ -172,6 +338,26 @@
       "webVerified": true
     },
     {
+      "id": "4989446af681471d07",
+      "title": "Design Leader, Software Design",
+      "company": "Oura",
+      "location": "Hybrid - Helsinki, Uusimaa",
+      "mode": "Other",
+      "url": "https://job-boards.greenhouse.io/oura/jobs/4247176009",
+      "source": "Oura",
+      "sourceId": "oura",
+      "watch": true,
+      "topics": [
+        "Design systems",
+        "Product & UX",
+        "Mental health & wellness",
+        "Lifestyle & commerce"
+      ],
+      "score": 21,
+      "verified": "2026-12-14T16:51:48+00:00",
+      "posted": ""
+    },
+    {
       "id": "a3837629c39d2ea78f",
       "title": "Web Designer",
       "company": "Anthropic (Claude)",
@@ -186,7 +372,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-14T13:37:35+00:00",
+      "verified": "2026-12-14T16:51:48+00:00",
       "posted": ""
     },
     {
@@ -223,7 +409,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-14T13:37:35+00:00",
+      "verified": "2026-12-14T16:51:48+00:00",
       "posted": ""
     },
     {
@@ -279,7 +465,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-14T13:37:35+00:00",
+      "verified": "2026-12-14T16:51:48+00:00",
       "posted": "2026-08-06"
     },
     {
@@ -297,7 +483,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-14T13:37:35+00:00",
+      "verified": "2026-12-14T16:51:48+00:00",
       "posted": "2026-10-21"
     },
     {
@@ -315,7 +501,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-14T13:37:35+00:00",
+      "verified": "2026-12-14T16:51:48+00:00",
       "posted": ""
     },
     {
@@ -351,7 +537,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-14T13:37:35+00:00",
+      "verified": "2026-12-14T16:51:48+00:00",
       "posted": ""
     },
     {
@@ -386,7 +572,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-14T13:37:35+00:00",
+      "verified": "2026-12-14T16:51:48+00:00",
       "posted": "2026-07-27"
     },
     {
@@ -403,7 +589,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-14T13:37:35+00:00",
+      "verified": "2026-12-14T16:51:48+00:00",
       "posted": "2026-08-11"
     },
     {
@@ -423,123 +609,6 @@
       "verified": "2026-12-14T13:36:15Z",
       "posted": "",
       "webVerified": true
-    },
-    {
-      "id": "9162c7b865b6f9ba41",
-      "title": "Director of Product Design",
-      "company": "Dropbox",
-      "location": "Remote · Anywhere in the World",
-      "mode": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-director-of-product-design",
-      "source": "We Work Remotely",
-      "sourceId": "wwr",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX",
-        "Lifestyle & commerce"
-      ],
-      "score": 17,
-      "verified": "2026-12-14T13:37:35+00:00",
-      "posted": "2026-12-08"
-    },
-    {
-      "id": "d29517f7a8dca8b617",
-      "title": "Brand Designer, Web",
-      "company": "Figma",
-      "location": "San Francisco, CA • New York, NY • United States",
-      "mode": "Remote",
-      "url": "https://boards.greenhouse.io/figma/jobs/6216211004?gh_jid=6216211004",
-      "source": "Figma",
-      "sourceId": "figma",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX",
-        "Mental health & wellness",
-        "Lifestyle & commerce"
-      ],
-      "score": 17,
-      "verified": "2026-12-14T13:37:35+00:00",
-      "posted": ""
-    },
-    {
-      "id": "3aeff6cb53a6682656",
-      "title": "Director, Product Design - Systems & Infrastructure",
-      "company": "Figma",
-      "location": "San Francisco, CA • New York, NY • United States",
-      "mode": "Remote",
-      "url": "https://boards.greenhouse.io/figma/jobs/6251950004?gh_jid=6251950004",
-      "source": "Figma",
-      "sourceId": "figma",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX",
-        "Mental health & wellness",
-        "Lifestyle & commerce"
-      ],
-      "score": 17,
-      "verified": "2026-12-14T13:37:35+00:00",
-      "posted": ""
-    },
-    {
-      "id": "5e37489ace9dd805a4",
-      "title": "Director, Product Management - Design Systems",
-      "company": "Figma",
-      "location": "San Francisco, CA • New York, NY • United States",
-      "mode": "Remote",
-      "url": "https://boards.greenhouse.io/figma/jobs/6283245004?gh_jid=6283245004",
-      "source": "Figma",
-      "sourceId": "figma",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Mental health & wellness",
-        "Lifestyle & commerce"
-      ],
-      "score": 17,
-      "verified": "2026-12-14T13:37:35+00:00",
-      "posted": ""
-    },
-    {
-      "id": "f5faf1f777f273d9cc",
-      "title": "Manager, Software Engineering - AI Design Systems",
-      "company": "Figma",
-      "location": "San Francisco, CA • New York, NY • United States",
-      "mode": "Remote",
-      "url": "https://boards.greenhouse.io/figma/jobs/6235282004?gh_jid=6235282004",
-      "source": "Figma",
-      "sourceId": "figma",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Mental health & wellness",
-        "Lifestyle & commerce"
-      ],
-      "score": 17,
-      "verified": "2026-12-14T13:37:35+00:00",
-      "posted": ""
-    },
-    {
-      "id": "7482cc45ddb0cdb74c",
-      "title": "Product Manager, Figma Pattern Library",
-      "company": "Figma",
-      "location": "San Francisco, CA • New York, NY • United States",
-      "mode": "Remote",
-      "url": "https://boards.greenhouse.io/figma/jobs/6228774004?gh_jid=6228774004",
-      "source": "Figma",
-      "sourceId": "figma",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX",
-        "Mental health & wellness",
-        "Lifestyle & commerce"
-      ],
-      "score": 17,
-      "verified": "2026-12-14T13:37:35+00:00",
-      "posted": ""
     },
     {
       "id": "2d3b08bf74bf8d55bf",
@@ -613,7 +682,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-14T13:37:35+00:00",
+      "verified": "2026-12-14T16:51:48+00:00",
       "posted": "2026-12-06"
     },
     {
@@ -653,6 +722,62 @@
       "webVerified": true
     },
     {
+      "id": "22fb9adef5cf16cfa8",
+      "title": "Senior Product Design Manager - Business Banking & Investments",
+      "company": "Mercury",
+      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "mode": "Portland",
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6236623004",
+      "source": "Mercury",
+      "sourceId": "mercury",
+      "watch": true,
+      "topics": [
+        "Product & UX",
+        "Music & instruments"
+      ],
+      "score": 8,
+      "verified": "2026-12-14T16:51:48+00:00",
+      "posted": ""
+    },
+    {
+      "id": "54ef10a85ad23271d5",
+      "title": "Director, Product Design - AI & Context",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "mode": "Remote",
+      "url": "https://boards.greenhouse.io/figma/jobs/6201114004?gh_jid=6201114004",
+      "source": "Figma",
+      "sourceId": "figma",
+      "watch": true,
+      "topics": [
+        "Product & UX",
+        "Mental health & wellness",
+        "Lifestyle & commerce"
+      ],
+      "score": 7,
+      "verified": "2026-12-14T16:51:48+00:00",
+      "posted": ""
+    },
+    {
+      "id": "69cd4f54372dd3cc2b",
+      "title": "Manager, Software Engineering - UX Platform",
+      "company": "Figma",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "mode": "Remote",
+      "url": "https://boards.greenhouse.io/figma/jobs/6237757004?gh_jid=6237757004",
+      "source": "Figma",
+      "sourceId": "figma",
+      "watch": true,
+      "topics": [
+        "Product & UX",
+        "Mental health & wellness",
+        "Lifestyle & commerce"
+      ],
+      "score": 7,
+      "verified": "2026-12-14T16:51:48+00:00",
+      "posted": ""
+    },
+    {
       "id": "1b4e2d9614fefacaad",
       "title": "Director of User Experience (UX) Research",
       "company": "Discord",
@@ -667,46 +792,8 @@
         "Music & instruments"
       ],
       "score": 6,
-      "verified": "2026-12-14T13:37:35+00:00",
+      "verified": "2026-12-14T16:51:48+00:00",
       "posted": "2026-11-26"
-    },
-    {
-      "id": "54ef10a85ad23271d5",
-      "title": "Director, Product Design - AI & Context",
-      "company": "Figma",
-      "location": "San Francisco, CA • New York, NY • United States",
-      "mode": "Remote",
-      "url": "https://boards.greenhouse.io/figma/jobs/6201114004?gh_jid=6201114004",
-      "source": "Figma",
-      "sourceId": "figma",
-      "watch": false,
-      "topics": [
-        "Product & UX",
-        "Mental health & wellness",
-        "Lifestyle & commerce"
-      ],
-      "score": 3,
-      "verified": "2026-12-14T13:37:35+00:00",
-      "posted": ""
-    },
-    {
-      "id": "69cd4f54372dd3cc2b",
-      "title": "Manager, Software Engineering - UX Platform",
-      "company": "Figma",
-      "location": "San Francisco, CA • New York, NY • United States",
-      "mode": "Remote",
-      "url": "https://boards.greenhouse.io/figma/jobs/6237757004?gh_jid=6237757004",
-      "source": "Figma",
-      "sourceId": "figma",
-      "watch": false,
-      "topics": [
-        "Product & UX",
-        "Mental health & wellness",
-        "Lifestyle & commerce"
-      ],
-      "score": 3,
-      "verified": "2026-12-14T13:37:35+00:00",
-      "posted": ""
     },
     {
       "id": "bf787564678a1cadd3",
@@ -742,7 +829,7 @@
         "Lifestyle & commerce"
       ],
       "score": 3,
-      "verified": "2026-12-14T13:37:35+00:00",
+      "verified": "2026-12-14T16:51:48+00:00",
       "posted": "2026-12-06"
     },
     {
@@ -760,26 +847,8 @@
         "Mental health & wellness"
       ],
       "score": 2,
-      "verified": "2026-12-14T13:37:35+00:00",
+      "verified": "2026-12-14T16:51:48+00:00",
       "posted": "2026-11-22"
-    },
-    {
-      "id": "391eb7f6dccc46e6e4",
-      "title": "Senior Product Design Manager - Business Banking & Investments",
-      "company": "Mercury",
-      "location": "Remote · Anywhere in the World",
-      "mode": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-design-manager-business-banking-investments",
-      "source": "We Work Remotely",
-      "sourceId": "wwr",
-      "watch": false,
-      "topics": [
-        "Product & UX",
-        "Music & instruments"
-      ],
-      "score": 2,
-      "verified": "2026-12-14T13:37:35+00:00",
-      "posted": "2026-12-05"
     }
   ]
 }
