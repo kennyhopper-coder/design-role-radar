@@ -10,7 +10,7 @@ The public site is deployed by the **Refresh and publish job radar** GitHub Acti
 
 ## Coverage
 
-- Direct feeds: Airbnb, Pinterest, Anthropic (Claude), Calm, Nintendo, Figma and Notion, plus Remotive and We Work Remotely. Attribution links to the original job board listing.
+- Direct feeds include Airbnb, Pinterest, Anthropic (Claude), Calm, Nintendo, Coinbase, OpenAI, Discord, Perplexity, A24, Figma, Notion, Remotive and We Work Remotely. See `site/sources.json` for the full watchlist and source types. Attribution links to the original job board listing.
 - Additional public web searches can feed `site/web-results.json`. The catalog identifies manual links and which sources were checked. LinkedIn and Indeed are available as remote and Portland search links. This collector does not scrape either board.
 - Stale jobs from temporarily unavailable feeds are labeled and disappear after three days without verification. Public search results expire after two days without a fresh verification.
 - Remote roles need explicit U.S., worldwide, Oregon, or North American eligibility in the recorded location. Oregon exclusions in a posting take precedence. Portland, Maine and hybrid-only listings outside Portland are excluded. Source postings are authoritative for state and timezone restrictions.

@@ -47,8 +47,8 @@ TOPICS = {
 def request(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Design Role Radar/1.0"})
     with urllib.request.urlopen(req, timeout=22) as response:
-        data = response.read(12_000_001)
-    if len(data) > 12_000_000:
+        data = response.read(32_000_001)
+    if len(data) > 32_000_000:
         raise ValueError("Response exceeded the size limit")
     return data
 
