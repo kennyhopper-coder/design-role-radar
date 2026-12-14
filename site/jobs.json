@@ -1,50 +1,75 @@
 {
-  "updated": "2026-12-14T06:22:39+00:00",
+  "updated": "2026-12-14T06:36:40+00:00",
   "sources": {
     "airbnb": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T06:22:39+00:00"
+      "checked": "2026-12-14T06:36:40+00:00"
     },
     "pinterest": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T06:22:39+00:00"
+      "checked": "2026-12-14T06:36:40+00:00"
     },
     "anthropic": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T06:22:39+00:00"
+      "checked": "2026-12-14T06:36:40+00:00"
     },
     "calm": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T06:22:39+00:00"
+      "checked": "2026-12-14T06:36:40+00:00"
     },
     "nintendo": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T06:22:39+00:00"
+      "checked": "2026-12-14T06:36:40+00:00"
+    },
+    "coinbase": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-14T06:36:40+00:00"
+    },
+    "openai": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-14T06:36:40+00:00"
+    },
+    "discord": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-14T06:36:40+00:00"
+    },
+    "perplexity": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-14T06:36:40+00:00"
+    },
+    "a24": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-14T06:36:40+00:00"
     },
     "figma": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T06:22:39+00:00"
+      "checked": "2026-12-14T06:36:40+00:00"
     },
     "notion": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T06:22:39+00:00"
+      "checked": "2026-12-14T06:36:40+00:00"
     },
     "wwr": {
       "state": "checked",
       "count": 7,
-      "checked": "2026-12-14T06:22:39+00:00"
+      "checked": "2026-12-14T06:36:40+00:00"
     },
     "remotive": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T06:22:39+00:00"
+      "checked": "2026-12-14T06:36:40+00:00"
     }
   },
   "jobs": [
@@ -64,7 +89,7 @@
         "Mental health & wellness"
       ],
       "score": 8,
-      "verified": "2026-12-14T06:22:39+00:00",
+      "verified": "2026-12-14T06:36:40+00:00",
       "posted": "2026-11-22"
     },
     {
@@ -83,7 +108,7 @@
         "Lifestyle & commerce"
       ],
       "score": 8,
-      "verified": "2026-12-14T06:22:39+00:00",
+      "verified": "2026-12-14T06:36:40+00:00",
       "posted": "2026-12-08"
     },
     {
@@ -101,8 +126,26 @@
         "Product & UX"
       ],
       "score": 7,
-      "verified": "2026-12-14T06:22:39+00:00",
+      "verified": "2026-12-14T06:36:40+00:00",
       "posted": "2026-12-06"
+    },
+    {
+      "id": "1b4e2d9614fefacaad",
+      "title": "Director of User Experience (UX) Research",
+      "company": "Discord",
+      "location": "Remote · USA Only",
+      "mode": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/discord-director-of-user-experience-ux-research",
+      "source": "We Work Remotely",
+      "sourceId": "wwr",
+      "watch": true,
+      "topics": [
+        "Product & UX",
+        "Music & instruments"
+      ],
+      "score": 6,
+      "verified": "2026-12-14T06:36:40+00:00",
+      "posted": "2026-11-26"
     },
     {
       "id": "eac536c7c95b727aa0",
@@ -120,26 +163,8 @@
         "Lifestyle & commerce"
       ],
       "score": 3,
-      "verified": "2026-12-14T06:22:39+00:00",
+      "verified": "2026-12-14T06:36:40+00:00",
       "posted": "2026-12-06"
-    },
-    {
-      "id": "1b4e2d9614fefacaad",
-      "title": "Director of User Experience (UX) Research",
-      "company": "Discord",
-      "location": "Remote · USA Only",
-      "mode": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/discord-director-of-user-experience-ux-research",
-      "source": "We Work Remotely",
-      "sourceId": "wwr",
-      "watch": false,
-      "topics": [
-        "Product & UX",
-        "Music & instruments"
-      ],
-      "score": 2,
-      "verified": "2026-12-14T06:22:39+00:00",
-      "posted": "2026-11-26"
     },
     {
       "id": "391eb7f6dccc46e6e4",
@@ -156,7 +181,7 @@
         "Music & instruments"
       ],
       "score": 2,
-      "verified": "2026-12-14T06:22:39+00:00",
+      "verified": "2026-12-14T06:36:40+00:00",
       "posted": "2026-12-05"
     }
   ]
