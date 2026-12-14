@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-14T06:21:29+00:00",
+  "updated": "2026-12-14T06:22:39+00:00",
   "sources": {
     "airbnb": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T06:21:29+00:00"
+      "checked": "2026-12-14T06:22:39+00:00"
     },
     "pinterest": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T06:21:29+00:00"
+      "checked": "2026-12-14T06:22:39+00:00"
     },
     "anthropic": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T06:21:29+00:00"
+      "checked": "2026-12-14T06:22:39+00:00"
     },
     "calm": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T06:21:29+00:00"
+      "checked": "2026-12-14T06:22:39+00:00"
     },
     "nintendo": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T06:21:29+00:00"
+      "checked": "2026-12-14T06:22:39+00:00"
     },
     "figma": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T06:21:29+00:00"
+      "checked": "2026-12-14T06:22:39+00:00"
     },
     "notion": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T06:21:29+00:00"
+      "checked": "2026-12-14T06:22:39+00:00"
     },
     "wwr": {
       "state": "checked",
       "count": 7,
-      "checked": "2026-12-14T06:21:29+00:00"
+      "checked": "2026-12-14T06:22:39+00:00"
     },
     "remotive": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-14T06:21:29+00:00"
+      "checked": "2026-12-14T06:22:39+00:00"
     }
   },
   "jobs": [
@@ -64,7 +64,7 @@
         "Mental health & wellness"
       ],
       "score": 8,
-      "verified": "2026-12-14T06:21:29+00:00",
+      "verified": "2026-12-14T06:22:39+00:00",
       "posted": "2026-11-22"
     },
     {
@@ -83,7 +83,7 @@
         "Lifestyle & commerce"
       ],
       "score": 8,
-      "verified": "2026-12-14T06:21:29+00:00",
+      "verified": "2026-12-14T06:22:39+00:00",
       "posted": "2026-12-08"
     },
     {
@@ -101,7 +101,7 @@
         "Product & UX"
       ],
       "score": 7,
-      "verified": "2026-12-14T06:21:29+00:00",
+      "verified": "2026-12-14T06:22:39+00:00",
       "posted": "2026-12-06"
     },
     {
@@ -120,7 +120,7 @@
         "Lifestyle & commerce"
       ],
       "score": 3,
-      "verified": "2026-12-14T06:21:29+00:00",
+      "verified": "2026-12-14T06:22:39+00:00",
       "posted": "2026-12-06"
     },
     {
@@ -138,7 +138,7 @@
         "Music & instruments"
       ],
       "score": 2,
-      "verified": "2026-12-14T06:21:29+00:00",
+      "verified": "2026-12-14T06:22:39+00:00",
       "posted": "2026-11-26"
     },
     {
@@ -156,7 +156,7 @@
         "Music & instruments"
       ],
       "score": 2,
-      "verified": "2026-12-14T06:21:29+00:00",
+      "verified": "2026-12-14T06:22:39+00:00",
       "posted": "2026-12-05"
     }
   ]
