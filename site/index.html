@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#eeeee5">
+  <title>Design Role Radar</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="./"><span aria-hidden="true">↗</span> Design Role Radar</a>
+    <a href="#sources">Sources &amp; coverage ↘</a>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <h1 id="title">Design leadership<br>opportunities<span>.</span></h1>
+        <p>Remote roles open to Oregon and design leadership jobs in Portland.</p>
+      </div>
+      <div class="scan" aria-live="polite">
+        <span>Last scan</span>
+        <strong id="scan-date">Loading…</strong>
+        <small id="scan-coverage"></small>
+      </div>
+    </section>
+    <section class="roles" aria-labelledby="roles-title">
+      <div class="section-title"><h2 id="roles-title">Open roles</h2><span id="count" aria-live="polite"></span></div>
+      <form id="filters" class="filters">
+        <label class="search">Search <input id="query" type="search" placeholder="Role, company, or specialty"></label>
+        <label>Location <select id="mode"><option value="">Remote or Portland</option><option>Remote</option><option>Portland</option></select></label>
+        <label>Interest <select id="topic"><option value="">All interests</option><option>Design systems</option><option>Product &amp; UX</option><option>Music &amp; instruments</option><option>Mental health &amp; wellness</option><option>Art &amp; creativity</option><option>Lifestyle &amp; commerce</option></select></label>
+        <label>View <select id="view"><option value="">All matches</option><option value="watch">Watchlist companies</option><option value="saved">Saved on this device</option></select></label>
+      </form>
+      <div id="jobs" aria-busy="true"><p>Loading opportunities…</p></div>
+      <template id="role">
+        <article class="role">
+          <div class="role-content"><p class="company"></p><h3><a class="role-link"></a></h3><p class="location"></p><ul class="topics"></ul></div>
+          <div class="role-actions"><button class="save" type="button" aria-pressed="false"></button><small class="attribution"></small></div>
+        </article>
+      </template>
+    </section>
+    <section id="sources" aria-labelledby="sources-title">
+      <div class="section-title"><h2 id="sources-title">Sources &amp; coverage</h2></div>
+      <p class="source-intro">Company career pages and job boards. Each source shows whether its listings refreshed or need a manual check.</p>
+      <div id="source-list"></div>
+    </section>
+  </main>
+</body>
+</html>

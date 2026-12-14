@@ -1,0 +1,163 @@
+{
+  "updated": "2026-12-14T06:21:29+00:00",
+  "sources": {
+    "airbnb": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-14T06:21:29+00:00"
+    },
+    "pinterest": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-14T06:21:29+00:00"
+    },
+    "anthropic": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-14T06:21:29+00:00"
+    },
+    "calm": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-14T06:21:29+00:00"
+    },
+    "nintendo": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-14T06:21:29+00:00"
+    },
+    "figma": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-14T06:21:29+00:00"
+    },
+    "notion": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-14T06:21:29+00:00"
+    },
+    "wwr": {
+      "state": "checked",
+      "count": 7,
+      "checked": "2026-12-14T06:21:29+00:00"
+    },
+    "remotive": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-14T06:21:29+00:00"
+    }
+  },
+  "jobs": [
+    {
+      "id": "24a4b7f7cc8d1bd2c0",
+      "title": "Manager, Product Design",
+      "company": "Carrot",
+      "location": "Remote · Anywhere in the World",
+      "mode": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/carrot-manager-product-design",
+      "source": "We Work Remotely",
+      "sourceId": "wwr",
+      "watch": false,
+      "topics": [
+        "Design systems",
+        "Product & UX",
+        "Mental health & wellness"
+      ],
+      "score": 8,
+      "verified": "2026-12-14T06:21:29+00:00",
+      "posted": "2026-11-22"
+    },
+    {
+      "id": "9162c7b865b6f9ba41",
+      "title": "Director of Product Design",
+      "company": "Dropbox",
+      "location": "Remote · Anywhere in the World",
+      "mode": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-director-of-product-design",
+      "source": "We Work Remotely",
+      "sourceId": "wwr",
+      "watch": false,
+      "topics": [
+        "Design systems",
+        "Product & UX",
+        "Lifestyle & commerce"
+      ],
+      "score": 8,
+      "verified": "2026-12-14T06:21:29+00:00",
+      "posted": "2026-12-08"
+    },
+    {
+      "id": "417d92b9ae2afe9837",
+      "title": "Director, Product Design",
+      "company": "Samsara",
+      "location": "Remote · Anywhere in the World",
+      "mode": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-director-product-design",
+      "source": "We Work Remotely",
+      "sourceId": "wwr",
+      "watch": false,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 7,
+      "verified": "2026-12-14T06:21:29+00:00",
+      "posted": "2026-12-06"
+    },
+    {
+      "id": "eac536c7c95b727aa0",
+      "title": "Senior Director of Design, Search & Feeds",
+      "company": "Reddit",
+      "location": "Remote · Anywhere in the World",
+      "mode": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-director-of-design-search-feeds",
+      "source": "We Work Remotely",
+      "sourceId": "wwr",
+      "watch": false,
+      "topics": [
+        "Product & UX",
+        "Music & instruments",
+        "Lifestyle & commerce"
+      ],
+      "score": 3,
+      "verified": "2026-12-14T06:21:29+00:00",
+      "posted": "2026-12-06"
+    },
+    {
+      "id": "1b4e2d9614fefacaad",
+      "title": "Director of User Experience (UX) Research",
+      "company": "Discord",
+      "location": "Remote · USA Only",
+      "mode": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/discord-director-of-user-experience-ux-research",
+      "source": "We Work Remotely",
+      "sourceId": "wwr",
+      "watch": false,
+      "topics": [
+        "Product & UX",
+        "Music & instruments"
+      ],
+      "score": 2,
+      "verified": "2026-12-14T06:21:29+00:00",
+      "posted": "2026-11-26"
+    },
+    {
+      "id": "391eb7f6dccc46e6e4",
+      "title": "Senior Product Design Manager - Business Banking & Investments",
+      "company": "Mercury",
+      "location": "Remote · Anywhere in the World",
+      "mode": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-design-manager-business-banking-investments",
+      "source": "We Work Remotely",
+      "sourceId": "wwr",
+      "watch": false,
+      "topics": [
+        "Product & UX",
+        "Music & instruments"
+      ],
+      "score": 2,
+      "verified": "2026-12-14T06:21:29+00:00",
+      "posted": "2026-12-05"
+    }
+  ]
+}

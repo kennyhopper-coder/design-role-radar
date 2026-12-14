@@ -1,0 +1,19 @@
+[
+  {"id": "airbnb", "name": "Airbnb", "watch": true, "kind": "greenhouse", "board": "airbnb", "url": "https://careers.airbnb.com/positions/"},
+  {"id": "pinterest", "name": "Pinterest", "watch": true, "kind": "greenhouse", "board": "pinterest", "url": "https://www.pinterestcareers.com/jobs/"},
+  {"id": "anthropic", "name": "Anthropic (Claude)", "watch": true, "kind": "greenhouse", "board": "anthropic", "url": "https://www.anthropic.com/careers/jobs"},
+  {"id": "patagonia", "name": "Patagonia", "watch": true, "kind": "web", "url": "https://www.patagonia.com/jobs-at-patagonia/"},
+  {"id": "roland", "name": "Roland", "watch": true, "kind": "web", "url": "https://www.roland.com/us/company/employment_opportunities/"},
+  {"id": "teenage", "name": "Teenage Engineering", "watch": true, "kind": "web", "url": "https://teenage.engineering/"},
+  {"id": "apple", "name": "Apple", "watch": true, "kind": "web", "url": "https://jobs.apple.com/en-us/search?search=design"},
+  {"id": "google", "name": "Google", "watch": true, "kind": "web", "url": "https://www.google.com/about/careers/applications/jobs/results/?q=design"},
+  {"id": "calm", "name": "Calm", "watch": true, "kind": "greenhouse", "board": "calm", "url": "https://www.calm.com/careers"},
+  {"id": "nintendo", "name": "Nintendo", "watch": true, "kind": "greenhouse", "url": "https://careers.nintendo.com/jobs/", "board": "nintendo"},
+  {"id": "uniqlo", "name": "Uniqlo", "watch": true, "kind": "web", "url": "https://careers-us.uniqlo.com/jobs/openings?category=us-ssc"},
+  {"id": "figma", "name": "Figma", "kind": "greenhouse", "board": "figma", "url": "https://www.figma.com/careers/"},
+  {"id": "notion", "name": "Notion", "kind": "ashby", "board": "Notion", "url": "https://www.notion.com/careers"},
+  {"id": "wwr", "name": "We Work Remotely", "kind": "rss", "url": "https://weworkremotely.com/categories/remote-design-jobs"},
+  {"id": "remotive", "name": "Remotive", "kind": "remotive", "url": "https://remotive.com/remote-jobs/design"},
+  {"id": "linkedin", "name": "LinkedIn Jobs", "kind": "web", "url": "https://www.linkedin.com/jobs/search/?keywords=Design%20Director%20OR%20Design%20Manager%20OR%20Head%20of%20Design&location=United%20States&f_WT=2", "portland": "https://www.linkedin.com/jobs/search/?keywords=Design%20Director%20OR%20Design%20Manager%20OR%20Head%20of%20Design&location=Portland%2C%20Oregon"},
+  {"id": "indeed", "name": "Indeed", "kind": "web", "url": "https://www.indeed.com/jobs?q=design+manager+or+design+director+or+head+of+design&l=Remote", "portland": "https://www.indeed.com/jobs?q=design+manager+or+design+director+or+head+of+design&l=Portland%2C+OR"}
+]
