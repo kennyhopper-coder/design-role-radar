@@ -2,123 +2,151 @@
   "sources": [
     {
       "id": "airbnb",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "pinterest",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "anthropic",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "patagonia",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "roland",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "teenage",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "apple",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "google",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "calm",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "nintendo",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "uniqlo",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "shopify",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "coinbase",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "openai",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "cursor",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "instagram",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "discord",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "perplexity",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "capcut",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "whatnot",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "letterboxd",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "a24",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "vans",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "hbo",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
+    },
+    {
+      "id": "webflow",
+      "checked": "2026-12-15T13:42:30Z"
+    },
+    {
+      "id": "dropbox",
+      "checked": "2026-12-15T13:42:30Z"
+    },
+    {
+      "id": "linear",
+      "checked": "2026-12-15T13:42:30Z"
+    },
+    {
+      "id": "mercury",
+      "checked": "2026-12-15T13:42:30Z"
+    },
+    {
+      "id": "atlassian",
+      "checked": "2026-12-15T13:42:30Z"
+    },
+    {
+      "id": "descript",
+      "checked": "2026-12-15T13:42:30Z"
+    },
+    {
+      "id": "oura",
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "figma",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "notion",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "wwr",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "remotive",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "linkedin",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     },
     {
       "id": "indeed",
-      "checked": "2026-12-14T13:36:15Z"
+      "checked": "2026-12-15T13:42:30Z"
     }
   ],
   "jobs": [
@@ -161,24 +189,6 @@
       "location": "San Bruno, CA",
       "url": "https://www.google.com/about/careers/applications/jobs/results/87520144493814470-senior-director-ux-youtube-core-app-platform-and-design-systems",
       "summary": "Lead core YouTube UX and own shared design system foundations across mobile, TV and desktop."
-    },
-    {
-      "sourceId": "apple",
-      "title": "Product Designer, Design Systems",
-      "company": "Apple",
-      "location": "Culver City, CA",
-      "url": "https://jobs.apple.com/en-us/details/200680033-0670/product-designer-design-systems",
-      "summary": "Build and maintain design system components, patterns, and tokens for Apple Services Media Tools and Infrastructure.",
-      "posted": "2026-08-26"
-    },
-    {
-      "sourceId": "apple",
-      "title": "Lead Designer, Design Systems & Structures",
-      "company": "Apple",
-      "location": "Culver City, CA; New York, NY",
-      "url": "https://jobs.apple.com/en-us/details/200685976-2459/lead-designer-design-systems-structures",
-      "summary": "Lead content design systems and define reusable content structures across Apple Services.",
-      "posted": "2026-09-26"
     },
     {
       "sourceId": "indeed",
@@ -229,6 +239,46 @@
       "location": "Hybrid · Brooklyn, NY",
       "url": "https://careers.etsy.com/jobs/staff-product-designer-design-systems-brooklyn-new-york-united-states",
       "summary": "Lead improvements to Etsy’s Collage design system across component architecture, tokens, documentation and adoption for web and mobile."
+    },
+    {
+      "sourceId": "shopify",
+      "title": "Engineering Manager - Design Systems",
+      "company": "Shopify",
+      "location": "Remote · Americas",
+      "url": "https://www.shopify.com/careers/engineering-manager-design-systems_0b265132-66b2-4b6c-83cf-0643fda0f73e",
+      "summary": "Manage the engineers building Polaris, set technical direction for the design system, and improve how AI agents use its components."
+    },
+    {
+      "sourceId": "atlassian",
+      "title": "Principal Software Engineer (Atlassian Design System)",
+      "company": "Atlassian",
+      "location": "Remote · United States",
+      "url": "https://www.atlassian.com/company/careers/details/26975",
+      "summary": "Build and evolve the Atlassian Design System and the tools, services and structured guidance that help teams and AI agents adopt it."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Product Design Director, Design Systems",
+      "company": "Capital One",
+      "location": "Hybrid · McLean, VA; Richmond, VA; New York, NY",
+      "url": "https://www.capitalonecareers.com/en/job/mclean/product-design-director-design-systems/1732/103442069856",
+      "summary": "Lead the Core System team within Gravity, overseeing reusable UI libraries, shared patterns, guidelines and design tooling."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Director- Design Systems, Operations and Bank Design",
+      "company": "Thrivent",
+      "location": "Remote · United States",
+      "url": "https://careers.thrivent.com/jobs/48479/director-design-systems-operations-and-bank-design/",
+      "summary": "Lead the enterprise design system’s strategy, governance, tooling and adoption, as well as bank product design and design operations."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Sr. Designer, Design Systems",
+      "company": "Herbalife",
+      "location": "Torrance, CA",
+      "url": "https://careers-herbalife.icims.com/jobs/21395/sr.-designer%2C-design-systems/job?in_iframe=1",
+      "summary": "Own and evolve the design system, including tokens, components, interaction patterns, libraries and adoption guidelines."
     }
   ]
 }
