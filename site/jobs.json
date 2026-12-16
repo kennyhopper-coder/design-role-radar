@@ -1,190 +1,190 @@
 {
-  "updated": "2026-12-16T06:59:45+00:00",
+  "updated": "2026-12-16T14:32:02+00:00",
   "sources": {
     "airbnb": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "pinterest": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "anthropic": {
       "state": "checked",
       "count": 2,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "calm": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "nintendo": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "coinbase": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "openai": {
       "state": "checked",
       "count": 2,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "discord": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "perplexity": {
       "state": "checked",
       "count": 2,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "a24": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "webflow": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "dropbox": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "linear": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "mercury": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "descript": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "oura": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "figma": {
       "state": "checked",
       "count": 7,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "notion": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "wwr": {
       "state": "checked",
-      "count": 6,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "count": 5,
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "remotive": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-16T06:59:45+00:00"
+      "checked": "2026-12-16T14:32:02+00:00"
     },
     "patagonia": {
       "state": "web checked",
-      "checked": "2026-12-15T13:42:30Z",
+      "checked": "2026-12-16T14:31:28Z",
       "count": 0
     },
     "roland": {
       "state": "web checked",
-      "checked": "2026-12-15T13:42:30Z",
+      "checked": "2026-12-16T14:31:28Z",
       "count": 0
     },
     "teenage": {
       "state": "web checked",
-      "checked": "2026-12-15T13:42:30Z",
+      "checked": "2026-12-16T14:31:28Z",
       "count": 0
     },
     "apple": {
       "state": "web checked",
-      "checked": "2026-12-15T13:42:30Z",
-      "count": 0
+      "checked": "2026-12-16T14:31:28Z",
+      "count": 2
     },
     "google": {
       "state": "web checked",
-      "checked": "2026-12-15T13:42:30Z",
+      "checked": "2026-12-16T14:31:28Z",
       "count": 4
     },
     "uniqlo": {
       "state": "web checked",
-      "checked": "2026-12-15T13:42:30Z",
+      "checked": "2026-12-16T14:31:28Z",
       "count": 0
     },
     "shopify": {
       "state": "web checked",
-      "checked": "2026-12-15T13:42:30Z",
+      "checked": "2026-12-16T14:31:28Z",
       "count": 1
     },
     "cursor": {
       "state": "web checked",
-      "checked": "2026-12-15T13:42:30Z",
+      "checked": "2026-12-16T14:31:28Z",
       "count": 0
     },
     "instagram": {
       "state": "web checked",
-      "checked": "2026-12-15T13:42:30Z",
+      "checked": "2026-12-16T14:31:28Z",
       "count": 0
     },
     "capcut": {
       "state": "web checked",
-      "checked": "2026-12-15T13:42:30Z",
+      "checked": "2026-12-16T14:31:28Z",
       "count": 0
     },
     "whatnot": {
       "state": "web checked",
-      "checked": "2026-12-15T13:42:30Z",
+      "checked": "2026-12-16T14:31:28Z",
       "count": 1
     },
     "letterboxd": {
       "state": "web checked",
-      "checked": "2026-12-15T13:42:30Z",
+      "checked": "2026-12-16T14:31:28Z",
       "count": 0
     },
     "vans": {
       "state": "web checked",
-      "checked": "2026-12-15T13:42:30Z",
+      "checked": "2026-12-16T14:31:28Z",
       "count": 0
     },
     "hbo": {
       "state": "web checked",
-      "checked": "2026-12-15T13:42:30Z",
+      "checked": "2026-12-16T14:31:28Z",
       "count": 0
     },
     "atlassian": {
       "state": "web checked",
-      "checked": "2026-12-15T13:42:30Z",
+      "checked": "2026-12-16T14:31:28Z",
       "count": 1
     },
     "linkedin": {
       "state": "web checked",
-      "checked": "2026-12-15T13:42:30Z",
-      "count": 2
+      "checked": "2026-12-16T14:31:28Z",
+      "count": 6
     },
     "indeed": {
       "state": "web checked",
-      "checked": "2026-12-15T13:42:30Z",
-      "count": 7
+      "checked": "2026-12-16T14:31:28Z",
+      "count": 9
     }
   },
   "jobs": [
@@ -205,7 +205,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": ""
     },
     {
@@ -225,7 +225,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": ""
     },
     {
@@ -244,7 +244,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": ""
     },
     {
@@ -263,7 +263,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": ""
     },
     {
@@ -283,7 +283,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": ""
     },
     {
@@ -300,7 +300,7 @@
         "Design systems"
       ],
       "score": 21,
-      "verified": "2026-12-15T13:42:30Z",
+      "verified": "2026-12-16T14:31:28Z",
       "posted": "",
       "webVerified": true
     },
@@ -321,7 +321,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": ""
     },
     {
@@ -339,7 +339,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": ""
     },
     {
@@ -357,7 +357,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": ""
     },
     {
@@ -375,7 +375,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-15T13:42:30Z",
+      "verified": "2026-12-16T14:31:28Z",
       "posted": "",
       "webVerified": true
     },
@@ -394,7 +394,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-15T13:42:30Z",
+      "verified": "2026-12-16T14:31:28Z",
       "posted": "",
       "webVerified": true
     },
@@ -413,7 +413,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": "2026-08-06"
     },
     {
@@ -431,7 +431,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": "2026-10-21"
     },
     {
@@ -449,7 +449,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": ""
     },
     {
@@ -467,7 +467,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-15T13:42:30Z",
+      "verified": "2026-12-16T14:31:28Z",
       "posted": "",
       "webVerified": true
     },
@@ -485,8 +485,44 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": ""
+    },
+    {
+      "id": "2a3633282b17cf4c64",
+      "title": "HI Production Designer - Systems Design - Apple Media Services",
+      "company": "Apple",
+      "location": "Culver City, CA",
+      "mode": "Other",
+      "url": "https://jobs.apple.com/en-us/details/200687252-0670/hi-production-designer-systems-design-apple-media-services",
+      "source": "Apple",
+      "sourceId": "apple",
+      "watch": true,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 19,
+      "verified": "2026-12-16T14:31:28Z",
+      "posted": "2026-10-09",
+      "webVerified": true
+    },
+    {
+      "id": "144b2ab0a8e1f80419",
+      "title": "Lead Designer, Design Systems & Structures",
+      "company": "Apple",
+      "location": "New York, NY; Culver City, CA",
+      "mode": "Other",
+      "url": "https://jobs.apple.com/en-us/details/200685976-2459/lead-designer-design-systems-structures",
+      "source": "Apple",
+      "sourceId": "apple",
+      "watch": true,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 19,
+      "verified": "2026-12-16T14:31:28Z",
+      "posted": "2026-09-26",
+      "webVerified": true
     },
     {
       "id": "1d621123ec52b5d338",
@@ -502,7 +538,25 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-15T13:42:30Z",
+      "verified": "2026-12-16T14:31:28Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "8b59877a21bc392486",
+      "title": "Content Designer",
+      "company": "Perplexity",
+      "location": "San Francisco, CA; New York, NY",
+      "mode": "Other",
+      "url": "https://jobs.ashbyhq.com/Perplexity/0807f77b-4499-498a-b2bf-3cd44d965138",
+      "source": "Perplexity",
+      "sourceId": "perplexity",
+      "watch": true,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 19,
+      "verified": "2026-12-16T14:31:28Z",
       "posted": "",
       "webVerified": true
     },
@@ -520,7 +574,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": "2026-07-27"
     },
     {
@@ -537,8 +591,26 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": "2026-08-11"
+    },
+    {
+      "id": "23c9c9e8781b1b32e0",
+      "title": "Staff Motion Designer, Design Innovation",
+      "company": "Pinterest",
+      "location": "Remote · United States; San Francisco, CA",
+      "mode": "Remote",
+      "url": "https://www.pinterestcareers.com/jobs/8302281/staff-motion-designer-design-innovation",
+      "source": "Pinterest",
+      "sourceId": "pinterest",
+      "watch": true,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 19,
+      "verified": "2026-12-16T14:31:28Z",
+      "posted": "",
+      "webVerified": true
     },
     {
       "id": "6ba7f265562737b6c8",
@@ -554,7 +626,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-15T13:42:30Z",
+      "verified": "2026-12-16T14:31:28Z",
       "posted": "",
       "webVerified": true
     },
@@ -572,7 +644,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-15T13:42:30Z",
+      "verified": "2026-12-16T14:31:28Z",
       "posted": "",
       "webVerified": true
     },
@@ -591,7 +663,26 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-15T13:42:30Z",
+      "verified": "2026-12-16T14:31:28Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "2a0a4f37a392c225a0",
+      "title": "Manager, Product Design",
+      "company": "Carrot",
+      "location": "Remote · Exact region unconfirmed",
+      "mode": "Other",
+      "url": "https://job-boards.greenhouse.io/carrotfertility/jobs/6265128004",
+      "source": "We Work Remotely",
+      "sourceId": "wwr",
+      "watch": false,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 16,
+      "verified": "2026-12-16T14:31:28Z",
       "posted": "",
       "webVerified": true
     },
@@ -610,7 +701,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-15T13:42:30Z",
+      "verified": "2026-12-16T14:31:28Z",
       "posted": "",
       "webVerified": true
     },
@@ -629,7 +720,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-15T13:42:30Z",
+      "verified": "2026-12-16T14:31:28Z",
       "posted": "",
       "webVerified": true
     },
@@ -648,7 +739,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-15T13:42:30Z",
+      "verified": "2026-12-16T14:31:28Z",
       "posted": "",
       "webVerified": true
     },
@@ -667,7 +758,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": "2026-12-06"
     },
     {
@@ -685,17 +776,36 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-15T13:42:30Z",
+      "verified": "2026-12-16T14:31:28Z",
       "posted": "",
       "webVerified": true
     },
     {
-      "id": "bd623e6b68910bd148",
-      "title": "Sr. Designer, Design Systems",
-      "company": "Herbalife",
-      "location": "Torrance, CA",
+      "id": "c49aaddd8282d30c94",
+      "title": "Staff Product Designer",
+      "company": "Tilt",
+      "location": "Remote · United States",
+      "mode": "Remote",
+      "url": "https://weworkremotely.com/remote-jobs/tilt-staff-product-designer",
+      "source": "We Work Remotely",
+      "sourceId": "wwr",
+      "watch": false,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 16,
+      "verified": "2026-12-16T14:31:28Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "ae4e9b8022d2d84f86",
+      "title": "Design Engineer, Design Platform",
+      "company": "Faire",
+      "location": "Hybrid · New York, NY; San Francisco, CA",
       "mode": "Other",
-      "url": "https://careers-herbalife.icims.com/jobs/21395/sr.-designer%2C-design-systems/job?in_iframe=1",
+      "url": "https://job-boards.greenhouse.io/faire/jobs/8970110002",
       "source": "Indeed",
       "sourceId": "indeed",
       "watch": false,
@@ -703,7 +813,43 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-15T13:42:30Z",
+      "verified": "2026-12-16T14:31:28Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "fe913e93ee07442f21",
+      "title": "Design Systems Designer",
+      "company": "Genius AI",
+      "location": "Hybrid · New York, NY",
+      "mode": "Other",
+      "url": "https://jobs.ashbyhq.com/geniusai/e6bb10bc-6c62-4688-a1b0-b8643cf26052",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
+      "watch": false,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 15,
+      "verified": "2026-12-16T14:31:28Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "2be877d3e7c8a18028",
+      "title": "Design Systems Designer",
+      "company": "Genius AI",
+      "location": "Remote · Toronto, Canada",
+      "mode": "Other",
+      "url": "https://jobs.ashbyhq.com/geniusai/c567ef39-6ed9-43c9-a3ec-626599164f9a",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
+      "watch": false,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 15,
+      "verified": "2026-12-16T14:31:28Z",
       "posted": "",
       "webVerified": true
     },
@@ -721,17 +867,53 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-15T13:42:30Z",
+      "verified": "2026-12-16T14:31:28Z",
       "posted": "",
       "webVerified": true
     },
     {
-      "id": "3f8aeaf93273d42a10",
+      "id": "4c0cf45745aca601f5",
+      "title": "Design System Lead",
+      "company": "Kaluza",
+      "location": "Hybrid · Bristol or London, United Kingdom",
+      "mode": "Other",
+      "url": "https://jobs.ashbyhq.com/kaluza/c3fb5f1b-be27-45a4-907d-834095e28ffe",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
+      "watch": false,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 15,
+      "verified": "2026-12-16T14:31:28Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "04b55b8630bd0fdadb",
+      "title": "Senior Frontend Platform Engineer, Design Systems",
+      "company": "LangChain",
+      "location": "Remote · United States; Cambridge, MA; New York, NY",
+      "mode": "Remote",
+      "url": "https://jobs.ashbyhq.com/langchain/1b125fc4-be24-422f-a180-30b7431fc6cf",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
+      "watch": false,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 15,
+      "verified": "2026-12-16T14:31:28Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "6b30817e112184e87d",
       "title": "Senior Visual Designer, Design Systems",
       "company": "Microsoft",
-      "location": "Redmond, WA",
+      "location": "Redmond, WA; Mountain View, CA; New York, NY",
       "mode": "Other",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557074076?domain=microsoft.com",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557074076",
       "source": "Indeed",
       "sourceId": "indeed",
       "watch": false,
@@ -739,8 +921,26 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-15T13:42:30Z",
+      "verified": "2026-12-16T14:31:28Z",
       "posted": "2026-11-18",
+      "webVerified": true
+    },
+    {
+      "id": "82375031ea714a036d",
+      "title": "Staff/Principal Design Systems Lead",
+      "company": "Render",
+      "location": "Remote · United States",
+      "mode": "Remote",
+      "url": "https://jobs.ashbyhq.com/render/05215536-110a-4c96-a03f-a4568c2176dc",
+      "source": "Indeed",
+      "sourceId": "indeed",
+      "watch": false,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 15,
+      "verified": "2026-12-16T14:31:28Z",
+      "posted": "",
       "webVerified": true
     },
     {
@@ -758,7 +958,7 @@
         "Music & instruments"
       ],
       "score": 8,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": ""
     },
     {
@@ -777,7 +977,7 @@
         "Lifestyle & commerce"
       ],
       "score": 7,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": ""
     },
     {
@@ -796,7 +996,7 @@
         "Lifestyle & commerce"
       ],
       "score": 7,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": ""
     },
     {
@@ -814,16 +1014,34 @@
         "Music & instruments"
       ],
       "score": 6,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": "2026-11-26"
     },
     {
-      "id": "bf787564678a1cadd3",
+      "id": "9b445b2e97cec1825e",
+      "title": "Sr. Manager, Color Design - HOKA Lifestyle Footwear",
+      "company": "HOKA",
+      "location": "On-site · Portland, OR",
+      "mode": "Portland",
+      "url": "https://deckers.wd5.myworkdayjobs.com/Deckers/job/Portland-Oregon/Sr-Manager--Color-Design---HOKA-Footwear_20824",
+      "source": "Indeed",
+      "sourceId": "indeed",
+      "watch": false,
+      "topics": [
+        "Lifestyle & commerce"
+      ],
+      "score": 3,
+      "verified": "2026-12-16T14:31:28Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "aaba6b4f9816da3902",
       "title": "Design Director, Hybrid Life",
       "company": "KEEN Footwear",
       "location": "Portland, OR",
       "mode": "Portland",
-      "url": "https://www.keenfootwear.com/pages/careers-listings?gh_jid=4756870005",
+      "url": "https://www.keenfootwear.com/careers-list.html?gh_jid=4756870005",
       "source": "Indeed",
       "sourceId": "indeed",
       "watch": false,
@@ -831,28 +1049,9 @@
         "Design leadership"
       ],
       "score": 3,
-      "verified": "2026-12-15T13:42:30Z",
+      "verified": "2026-12-16T14:31:28Z",
       "posted": "2026-11-19",
       "webVerified": true
-    },
-    {
-      "id": "eac536c7c95b727aa0",
-      "title": "Senior Director of Design, Search & Feeds",
-      "company": "Reddit",
-      "location": "Remote · Anywhere in the World",
-      "mode": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-director-of-design-search-feeds",
-      "source": "We Work Remotely",
-      "sourceId": "wwr",
-      "watch": false,
-      "topics": [
-        "Product & UX",
-        "Music & instruments",
-        "Lifestyle & commerce"
-      ],
-      "score": 3,
-      "verified": "2026-12-16T06:59:45+00:00",
-      "posted": "2026-12-06"
     },
     {
       "id": "24a4b7f7cc8d1bd2c0",
@@ -869,8 +1068,26 @@
         "Mental health & wellness"
       ],
       "score": 2,
-      "verified": "2026-12-16T06:59:45+00:00",
+      "verified": "2026-12-16T14:32:02+00:00",
       "posted": "2026-11-22"
+    },
+    {
+      "id": "a91856af05b69d8ba3",
+      "title": "Design Director, Contract",
+      "company": "BRAINS",
+      "location": "Remote · United States",
+      "mode": "Remote",
+      "url": "https://ats.rippling.com/brains/jobs/002f1d1d-2e26-4563-9981-78e8d05b9d21",
+      "source": "Remotive",
+      "sourceId": "remotive",
+      "watch": false,
+      "topics": [
+        "Design leadership"
+      ],
+      "score": 1,
+      "verified": "2026-12-16T14:31:28Z",
+      "posted": "",
+      "webVerified": true
     }
   ]
 }
