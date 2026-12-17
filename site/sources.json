@@ -66,6 +66,7 @@
   {"id": "patreon", "name": "Patreon", "watch": true, "kind": "ashby", "board": "patreon", "url": "https://www.patreon.com/careers", "focus": "Creator empowerment"},
   {"id": "twitch", "name": "Twitch", "watch": true, "kind": "greenhouse", "board": "twitch", "url": "https://www.twitch.tv/p/jobs", "focus": "Live entertainment experiences"},
   {"id": "epic-games", "name": "Epic Games", "watch": true, "kind": "greenhouse", "board": "epicgames", "url": "https://www.epicgames.com/site/careers/jobs", "focus": "Interactive entertainment and creative platforms"},
+  {"id": "rei", "name": "REI Co-op", "watch": true, "kind": "web", "url": "https://www.rei.jobs/jobs", "focus": "Design systems, digital retail, e-commerce UX and outdoor product design"},
   {"id": "wwr", "name": "We Work Remotely", "kind": "rss", "url": "https://weworkremotely.com/categories/remote-design-jobs"},
   {"id": "remotive", "name": "Remotive", "kind": "remotive", "url": "https://remotive.com/remote-jobs/design"},
   {"id": "linkedin", "name": "LinkedIn Jobs", "kind": "web", "url": "https://www.linkedin.com/jobs/search/?keywords=Design%20Director%20OR%20Design%20Manager%20OR%20Head%20of%20Design&location=United%20States&f_WT=2", "portland": "https://www.linkedin.com/jobs/search/?keywords=Design%20Director%20OR%20Design%20Manager%20OR%20Head%20of%20Design&location=Portland%2C%20Oregon"},
