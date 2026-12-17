@@ -1,152 +1,292 @@
 {
   "sources": [
     {
-      "id": "airbnb",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "pinterest",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "anthropic",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "patagonia",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "roland",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "teenage",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "apple",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "google",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "calm",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "nintendo",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "uniqlo",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
       "id": "shopify",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "coinbase",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "openai",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "cursor",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "instagram",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "discord",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "perplexity",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "capcut",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "whatnot",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "letterboxd",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "a24",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "vans",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "hbo",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "webflow",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "dropbox",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "linear",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "mercury",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "atlassian",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "descript",
-      "checked": "2026-12-16T14:31:28Z"
-    },
-    {
-      "id": "oura",
-      "checked": "2026-12-16T14:31:28Z"
+      "checked": "2026-12-17T13:41:23Z"
     },
     {
       "id": "figma",
-      "checked": "2026-12-16T14:31:28Z"
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "airbnb",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "dropbox",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "atlassian",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "webflow",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "anthropic",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "openai",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "mercury",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "adobe",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "oura",
+      "checked": "2026-12-17T13:41:23Z"
     },
     {
       "id": "notion",
-      "checked": "2026-12-16T14:31:28Z"
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "linear",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "descript",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "stripe",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "github",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "spotify",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "pinterest",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "headspace",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "vercel",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "patagonia",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "roland",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "teenage",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "apple",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "google",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "calm",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "nintendo",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "uniqlo",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "coinbase",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "cursor",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "instagram",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "discord",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "perplexity",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "capcut",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "whatnot",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "letterboxd",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "a24",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "vans",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "hbo",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "replit",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "huggingface",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "elevenlabs",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "runway",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "glean",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "hinge-health",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "omada-health",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "spring-health",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "modern-health",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "hims-hers",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "function-health",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "betterhelp",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "doordash",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "uber",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "lyft",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "instacart",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "etsy",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "reddit",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "duolingo",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "zillow",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "bandlab",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "soundcloud",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "sonos",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "netflix",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "roblox",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "patreon",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "twitch",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "epic-games",
+      "checked": "2026-12-17T13:41:23Z"
+    },
+    {
+      "id": "rei",
+      "checked": "2026-12-17T13:41:23Z"
     },
     {
       "id": "wwr",
-      "checked": "2026-12-16T14:31:28Z"
+      "checked": "2026-12-17T13:41:23Z"
     },
     {
       "id": "remotive",
-      "checked": "2026-12-16T14:31:28Z"
+      "checked": "2026-12-17T13:41:23Z"
     },
     {
       "id": "linkedin",
-      "checked": "2026-12-16T14:31:28Z"
+      "checked": "2026-12-17T13:41:23Z"
     },
     {
       "id": "indeed",
-      "checked": "2026-12-16T14:31:28Z"
+      "checked": "2026-12-17T13:41:23Z"
     }
   ],
   "jobs": [
@@ -164,7 +304,7 @@
       "company": "Google",
       "location": "Portland, OR; Mountain View, CA; Los Angeles, CA; Seattle, WA",
       "url": "https://www.google.com/about/careers/applications/jobs/results/129552395259519686-seed-studio-visual-design-manager-devices-and-services",
-      "summary": "Lead visual design across Devices and Services and drive a shared design system or design language across teams."
+      "summary": "Lead visual design across Google Devices and Services, defining product visual direction and coaching designers across teams."
     },
     {
       "sourceId": "google",
@@ -233,7 +373,7 @@
       "summary": "Own design system governance and contribution workflows for shared components, tokens and patterns across vehicle software and mobile apps."
     },
     {
-      "sourceId": "linkedin",
+      "sourceId": "etsy",
       "title": "Staff Product Designer, Design Systems",
       "company": "Etsy",
       "location": "Hybrid · Brooklyn, NY",
@@ -403,14 +543,6 @@
       "summary": "Maintain and extend the brand design system and component library in Figma and production code."
     },
     {
-      "sourceId": "figma",
-      "title": "Brand Designer, Web",
-      "company": "Figma",
-      "location": "Remote · United States; San Francisco, CA; New York, NY",
-      "url": "https://boards.greenhouse.io/figma/jobs/6216211004?gh_jid=6216211004",
-      "summary": "Evolve the web design system, building reusable marketing-site templates and components with engineering."
-    },
-    {
       "sourceId": "coinbase",
       "title": "Senior Product Designer, Developer Foundations",
       "company": "Coinbase",
@@ -513,6 +645,128 @@
       "location": "Remote · United States",
       "url": "https://weworkremotely.com/remote-jobs/tilt-staff-product-designer",
       "summary": "Design cash product experiences and help evolve the design system and reusable UI patterns used across the app."
+    },
+    {
+      "sourceId": "stripe",
+      "title": "Frontend Engineer, UI Platform",
+      "company": "Stripe",
+      "location": "Barcelona, Spain",
+      "url": "https://stripe.com/careers/listing/frontend-engineer-ui-platform/8226890",
+      "summary": "Build and evolve the design system behind Stripe’s dashboard and other surfaces, including reusable components, themes, frontend APIs, and tooling for engineers and AI agents."
+    },
+    {
+      "sourceId": "stripe",
+      "title": "Product Designer, Design Systems",
+      "company": "Stripe",
+      "location": "Spain",
+      "url": "https://stripe.com/jobs/search?gh_jid=7983076",
+      "summary": "Design reusable components, patterns, and guidance for Sail, Stripe’s design system."
+    },
+    {
+      "sourceId": "stripe",
+      "title": "Product Design Manager, Treasury",
+      "company": "Stripe",
+      "location": "Remote · United States (35+ miles from a Stripe office); New York, NY; Seattle, WA; South San Francisco, CA",
+      "url": "https://stripe.com/careers/listing/product-design-manager-treasury/8260290",
+      "summary": "Lead and coach the design team building Stripe Treasury’s banking, spending, and money management experiences."
+    },
+    {
+      "sourceId": "reddit",
+      "title": "Staff Software Engineer, Android Design System",
+      "company": "Reddit",
+      "location": "Remote · United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8237636",
+      "summary": "Evolve Reddit’s cross-platform design system and build accessible, reusable Android UI components and tooling in Kotlin and Jetpack Compose."
+    },
+    {
+      "sourceId": "hinge-health",
+      "title": "Sr. Lead Visual Designer",
+      "company": "Hinge Health",
+      "location": "Hybrid · San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/hinge-health/71e04d56-edc4-479e-98ce-606d6665dea4",
+      "summary": "Evolve the design system and maintain shared visual libraries, templates, and components across marketing and member experiences."
+    },
+    {
+      "sourceId": "hims-hers",
+      "title": "Staff Industrial Designer",
+      "company": "Hims & Hers",
+      "location": "Remote · United States",
+      "url": "https://jobs.ashbyhq.com/hims-and-hers/07817936-f5b1-441a-9a53-9d3d7ad492a1",
+      "summary": "Help evolve the design systems and CMF frameworks used across the industrial design portfolio. The posting describes a 12-month position."
+    },
+    {
+      "sourceId": "roblox",
+      "title": "Product Designer, Marketing Systems",
+      "company": "Roblox",
+      "location": "Hybrid · San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8240434?gh_jid=8240434",
+      "summary": "Build and evolve the design system for Roblox’s web and mobile marketing surfaces, including reusable UI patterns and visual standards."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Senior or Staff Product Designer, Design Systems",
+      "company": "Harvey",
+      "location": "Hybrid · New York, NY",
+      "url": "https://www.harvey.ai/company/careers/9814b9ca-5917-43f8-8f76-6df7aa7e2be3",
+      "summary": "Build the design system for Harvey’s legal AI products, including tokens, component APIs, patterns, and production-ready components."
+    },
+    {
+      "sourceId": "apple",
+      "title": "Product Designer, Design Systems",
+      "company": "Apple",
+      "location": "Culver City, CA",
+      "url": "https://jobs.apple.com/en-us/details/200680033-0670/product-designer-design-systems",
+      "summary": "Design and maintain the components, patterns, and tokens for Apple’s Media Tools and Infrastructure design system.",
+      "posted": "2026-08-26"
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Director, Design Systems",
+      "company": "eBay",
+      "location": "Hybrid · Portland, OR",
+      "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Portland/Director--Design-Systems_R0075287",
+      "summary": "Lead the team that builds and evolves eBay’s design system. Set execution priorities, develop systems designers, and work with engineering to grow adoption."
+    },
+    {
+      "sourceId": "linkedin",
+      "title": "Staff / Principal Product Designer, Design Systems",
+      "company": "Rho",
+      "location": "On-site · New York, NY",
+      "url": "https://jobs.ashbyhq.com/rho/df320a8b-217d-46e3-a73a-6be53c2278ff",
+      "summary": "Lead and evolve the design system and reusable UI foundations for Rho’s banking and financial operations products."
+    },
+    {
+      "sourceId": "github",
+      "title": "Staff Design Engineer",
+      "company": "GitHub",
+      "location": "Remote · United States; San Francisco, CA",
+      "url": "https://www.github.careers/early-in-profession/jobs/5496?lang=en-us",
+      "summary": "Evolve shared design systems, experiment with design primitives, and build reusable interactive components for developer experiences.",
+      "posted": "2026-06-19"
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Senior or Staff Product Designer, Design Systems",
+      "company": "Harvey",
+      "location": "Hybrid · San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/harvey/aede4098-91f4-44f5-9d53-27c15cb2bae7",
+      "summary": "Build the design system for Harvey’s legal AI products, including tokens, component APIs, patterns, and production-ready components."
+    },
+    {
+      "sourceId": "remotive",
+      "title": "Director of Brand Design",
+      "company": "TimelyCare",
+      "location": "Remote · United States",
+      "url": "https://remotive.com/remote/jobs/design/director-of-brand-design-6923822",
+      "summary": "Lead creative direction and build the design system and visual identity for TimelyCare’s brand across audiences, channels, and formats."
+    },
+    {
+      "sourceId": "remotive",
+      "title": "Product Design Lead (Design Systems & Multi-Product Experience)",
+      "company": "Modus Create",
+      "location": "Remote · United States",
+      "url": "https://www.moduscreate.com/careers/8233600003?gh_jid=8233600003",
+      "summary": "Lead the development and adoption of a shared design system and define component patterns, contribution processes, documentation, and governance for multiple products."
     }
   ]
 }
