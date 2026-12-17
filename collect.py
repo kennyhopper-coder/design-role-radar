@@ -225,12 +225,29 @@ def main():
         if job["id"] not in unique and key not in signatures:
             unique[job["id"]] = job
             signatures.add(key)
-    output = {"updated": now, "sources": statuses, "jobs": sorted(unique.values(), key=lambda j: (-j["score"], j["company"], j["title"]))}
+    for job in unique.values():
+        rank = SOURCES_BY_ID[job["sourceId"]].get("priorityRank")
+        if rank is None:
+            company = re.sub(r"\s*\(Claude\)$", "", job["company"], flags=re.I).casefold()
+            rank = PRIORITY_BY_COMPANY.get(company)
+        if rank is not None:
+            job["priorityRank"] = rank
+            job["watch"] = True
+
+    def display_order(job):
+        return ("Design systems" not in job["topics"], job.get("priorityRank", float("inf")),
+                -job["score"], job["company"], job["title"])
+
+    output = {"updated": now, "sources": statuses, "jobs": sorted(unique.values(), key=display_order)}
     temporary = target.with_suffix(".tmp")
     temporary.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n")
     temporary.replace(target)
 
 
 SOURCES_BY_ID = {source["id"]: source for source in SOURCES}
+PRIORITY_BY_COMPANY = {
+    re.sub(r"\s*\(Claude\)$", "", source["name"], flags=re.I).casefold(): source["priorityRank"]
+    for source in SOURCES if "priorityRank" in source
+}
 if __name__ == "__main__":
     main()

@@ -25,6 +25,7 @@ function renderJobs() {
   const matches = jobs.filter(job =>
     (!query || [job.title, job.company, job.location, ...job.topics].join(' ').toLowerCase().includes(query)) &&
     (!mode || job.mode === mode) && (!topic || job.topics.includes(topic)) &&
+    (view !== 'priority' || job.priorityRank != null) &&
     (view !== 'watch' || job.watch) && (view !== 'saved' || saved.has(job.id))
   );
   count.textContent = `${matches.length} ${matches.length === 1 ? 'match' : 'matches'}`;
@@ -86,6 +87,7 @@ function renderSources(sources, statuses) {
     if (state?.state === 'unavailable') note.textContent = 'Feed unavailable at last scan';
     else if (state) note.textContent = `${state.state === 'web checked' ? 'Public web search' : 'Automatic feed'} · ${state.count} eligible`;
     else note.textContent = source.kind === 'web' ? 'Open source to search' : 'Waiting for first scan';
+    if (source.priorityRank != null) note.textContent = `Priority ${source.priorityRank} · ${note.textContent}`;
     item.append(note);
     container.append(item);
   }
