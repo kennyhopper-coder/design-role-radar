@@ -1,115 +1,115 @@
 {
-  "updated": "2026-12-17T02:29:07+00:00",
+  "updated": "2026-12-17T02:30:00+00:00",
   "sources": {
     "figma": {
       "state": "checked",
       "count": 6,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "airbnb": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "dropbox": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "webflow": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "anthropic": {
       "state": "checked",
       "count": 3,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "openai": {
       "state": "checked",
       "count": 2,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "mercury": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "oura": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "notion": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "linear": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "descript": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "stripe": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "pinterest": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "vercel": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "calm": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "nintendo": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "coinbase": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "discord": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "perplexity": {
       "state": "checked",
       "count": 2,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "a24": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "wwr": {
       "state": "checked",
       "count": 5,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "remotive": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-17T02:29:07+00:00"
+      "checked": "2026-12-17T02:30:00+00:00"
     },
     "patagonia": {
       "state": "web checked",
@@ -234,7 +234,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -254,7 +254,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -274,7 +274,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -295,7 +295,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -352,7 +352,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "",
       "priorityRank": 7
     },
@@ -370,7 +370,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "",
       "priorityRank": 7
     },
@@ -389,7 +389,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "2026-08-06",
       "priorityRank": 8
     },
@@ -408,7 +408,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "2026-10-21",
       "priorityRank": 8
     },
@@ -429,7 +429,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "",
       "priorityRank": 11
     },
@@ -448,7 +448,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "",
       "priorityRank": 15
     },
@@ -467,7 +467,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "",
       "priorityRank": 18
     },
@@ -523,7 +523,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": ""
     },
     {
@@ -651,7 +651,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "2026-07-27"
     },
     {
@@ -668,7 +668,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "2026-08-11"
     },
     {
@@ -799,7 +799,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "2026-12-06"
     },
     {
@@ -1000,7 +1000,7 @@
         "Lifestyle & commerce"
       ],
       "score": 7,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -1020,7 +1020,7 @@
         "Lifestyle & commerce"
       ],
       "score": 7,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -1038,7 +1038,7 @@
         "Design leadership"
       ],
       "score": 5,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "",
       "priorityRank": 7
     },
@@ -1057,7 +1057,7 @@
         "Music & instruments"
       ],
       "score": 8,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "",
       "priorityRank": 9
     },
@@ -1076,7 +1076,7 @@
         "Music & instruments"
       ],
       "score": 6,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "2026-11-26"
     },
     {
@@ -1130,7 +1130,7 @@
         "Mental health & wellness"
       ],
       "score": 2,
-      "verified": "2026-12-17T02:29:07+00:00",
+      "verified": "2026-12-17T02:30:00+00:00",
       "posted": "2026-11-22"
     },
     {
