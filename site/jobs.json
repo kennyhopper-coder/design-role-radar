@@ -1,105 +1,115 @@
 {
-  "updated": "2026-12-16T22:14:09+00:00",
+  "updated": "2026-12-17T02:29:07+00:00",
   "sources": {
+    "figma": {
+      "state": "checked",
+      "count": 6,
+      "checked": "2026-12-17T02:29:07+00:00"
+    },
     "airbnb": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-16T22:14:09+00:00"
-    },
-    "pinterest": {
-      "state": "checked",
-      "count": 1,
-      "checked": "2026-12-16T22:14:09+00:00"
-    },
-    "anthropic": {
-      "state": "checked",
-      "count": 3,
-      "checked": "2026-12-16T22:14:09+00:00"
-    },
-    "calm": {
-      "state": "checked",
-      "count": 0,
-      "checked": "2026-12-16T22:14:09+00:00"
-    },
-    "nintendo": {
-      "state": "checked",
-      "count": 0,
-      "checked": "2026-12-16T22:14:09+00:00"
-    },
-    "coinbase": {
-      "state": "checked",
-      "count": 1,
-      "checked": "2026-12-16T22:14:09+00:00"
-    },
-    "openai": {
-      "state": "checked",
-      "count": 2,
-      "checked": "2026-12-16T22:14:09+00:00"
-    },
-    "discord": {
-      "state": "checked",
-      "count": 0,
-      "checked": "2026-12-16T22:14:09+00:00"
-    },
-    "perplexity": {
-      "state": "checked",
-      "count": 2,
-      "checked": "2026-12-16T22:14:09+00:00"
-    },
-    "a24": {
-      "state": "checked",
-      "count": 0,
-      "checked": "2026-12-16T22:14:09+00:00"
-    },
-    "webflow": {
-      "state": "checked",
-      "count": 0,
-      "checked": "2026-12-16T22:14:09+00:00"
+      "checked": "2026-12-17T02:29:07+00:00"
     },
     "dropbox": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-16T22:14:09+00:00"
+      "checked": "2026-12-17T02:29:07+00:00"
     },
-    "linear": {
+    "webflow": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-16T22:14:09+00:00"
+      "checked": "2026-12-17T02:29:07+00:00"
+    },
+    "anthropic": {
+      "state": "checked",
+      "count": 3,
+      "checked": "2026-12-17T02:29:07+00:00"
+    },
+    "openai": {
+      "state": "checked",
+      "count": 2,
+      "checked": "2026-12-17T02:29:07+00:00"
     },
     "mercury": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-16T22:14:09+00:00"
-    },
-    "descript": {
-      "state": "checked",
-      "count": 0,
-      "checked": "2026-12-16T22:14:09+00:00"
+      "checked": "2026-12-17T02:29:07+00:00"
     },
     "oura": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-16T22:14:09+00:00"
-    },
-    "figma": {
-      "state": "checked",
-      "count": 6,
-      "checked": "2026-12-16T22:14:09+00:00"
+      "checked": "2026-12-17T02:29:07+00:00"
     },
     "notion": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-16T22:14:09+00:00"
+      "checked": "2026-12-17T02:29:07+00:00"
+    },
+    "linear": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-17T02:29:07+00:00"
+    },
+    "descript": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-17T02:29:07+00:00"
+    },
+    "stripe": {
+      "state": "checked",
+      "count": 1,
+      "checked": "2026-12-17T02:29:07+00:00"
+    },
+    "pinterest": {
+      "state": "checked",
+      "count": 1,
+      "checked": "2026-12-17T02:29:07+00:00"
+    },
+    "vercel": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-17T02:29:07+00:00"
+    },
+    "calm": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-17T02:29:07+00:00"
+    },
+    "nintendo": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-17T02:29:07+00:00"
+    },
+    "coinbase": {
+      "state": "checked",
+      "count": 1,
+      "checked": "2026-12-17T02:29:07+00:00"
+    },
+    "discord": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-17T02:29:07+00:00"
+    },
+    "perplexity": {
+      "state": "checked",
+      "count": 2,
+      "checked": "2026-12-17T02:29:07+00:00"
+    },
+    "a24": {
+      "state": "checked",
+      "count": 0,
+      "checked": "2026-12-17T02:29:07+00:00"
     },
     "wwr": {
       "state": "checked",
       "count": 5,
-      "checked": "2026-12-16T22:14:09+00:00"
+      "checked": "2026-12-17T02:29:07+00:00"
     },
     "remotive": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-16T22:14:09+00:00"
+      "checked": "2026-12-17T02:29:07+00:00"
     },
     "patagonia": {
       "state": "web checked",
@@ -189,6 +199,25 @@
   },
   "jobs": [
     {
+      "id": "6ba7f265562737b6c8",
+      "title": "Engineering Manager - Design Systems",
+      "company": "Shopify",
+      "location": "Remote · Americas",
+      "mode": "Remote",
+      "url": "https://www.shopify.com/careers/engineering-manager-design-systems_0b265132-66b2-4b6c-83cf-0643fda0f73e",
+      "source": "Shopify",
+      "sourceId": "shopify",
+      "watch": true,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 19,
+      "verified": "2026-12-16T14:31:28Z",
+      "posted": "",
+      "webVerified": true,
+      "priorityRank": 1
+    },
+    {
       "id": "3aeff6cb53a6682656",
       "title": "Director, Product Design - Systems & Infrastructure",
       "company": "Figma",
@@ -205,8 +234,9 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-16T22:14:09+00:00",
-      "posted": ""
+      "verified": "2026-12-17T02:29:07+00:00",
+      "posted": "",
+      "priorityRank": 2
     },
     {
       "id": "5e37489ace9dd805a4",
@@ -224,8 +254,9 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-16T22:14:09+00:00",
-      "posted": ""
+      "verified": "2026-12-17T02:29:07+00:00",
+      "posted": "",
+      "priorityRank": 2
     },
     {
       "id": "f5faf1f777f273d9cc",
@@ -243,8 +274,9 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-16T22:14:09+00:00",
-      "posted": ""
+      "verified": "2026-12-17T02:29:07+00:00",
+      "posted": "",
+      "priorityRank": 2
     },
     {
       "id": "7482cc45ddb0cdb74c",
@@ -263,8 +295,200 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-16T22:14:09+00:00",
-      "posted": ""
+      "verified": "2026-12-17T02:29:07+00:00",
+      "posted": "",
+      "priorityRank": 2
+    },
+    {
+      "id": "d29517f7a8dca8b617",
+      "title": "Brand Designer, Web",
+      "company": "Figma",
+      "location": "Remote · United States; San Francisco, CA; New York, NY",
+      "mode": "Remote",
+      "url": "https://boards.greenhouse.io/figma/jobs/6216211004?gh_jid=6216211004",
+      "source": "Figma",
+      "sourceId": "figma",
+      "watch": true,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 19,
+      "verified": "2026-12-16T14:31:28Z",
+      "posted": "",
+      "webVerified": true,
+      "priorityRank": 2
+    },
+    {
+      "id": "1d621123ec52b5d338",
+      "title": "Principal Software Engineer (Atlassian Design System)",
+      "company": "Atlassian",
+      "location": "Remote · United States",
+      "mode": "Remote",
+      "url": "https://www.atlassian.com/company/careers/details/26975",
+      "source": "Atlassian",
+      "sourceId": "atlassian",
+      "watch": true,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 19,
+      "verified": "2026-12-16T14:31:28Z",
+      "posted": "",
+      "webVerified": true,
+      "priorityRank": 5
+    },
+    {
+      "id": "a3837629c39d2ea78f",
+      "title": "Web Designer",
+      "company": "Anthropic (Claude)",
+      "location": "San Francisco, CA | New York City, NY",
+      "mode": "Other",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503196008",
+      "source": "Anthropic (Claude)",
+      "sourceId": "anthropic",
+      "watch": true,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 20,
+      "verified": "2026-12-17T02:29:07+00:00",
+      "posted": "",
+      "priorityRank": 7
+    },
+    {
+      "id": "be72094f74a1e7412b",
+      "title": "Front End Engineer, Marketing",
+      "company": "Anthropic (Claude)",
+      "location": "San Francisco, CA | New York City, NY",
+      "mode": "Other",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5386971008",
+      "source": "Anthropic (Claude)",
+      "sourceId": "anthropic",
+      "watch": true,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 19,
+      "verified": "2026-12-17T02:29:07+00:00",
+      "posted": "",
+      "priorityRank": 7
+    },
+    {
+      "id": "5fd22c7c11e43b7fca",
+      "title": "Product Designer, Payments",
+      "company": "OpenAI",
+      "location": "Hybrid · San Francisco",
+      "mode": "Other",
+      "url": "https://jobs.ashbyhq.com/openai/3813977e-5940-456d-bf5a-16efcdc3a6dc",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "watch": true,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 20,
+      "verified": "2026-12-17T02:29:07+00:00",
+      "posted": "2026-08-06",
+      "priorityRank": 8
+    },
+    {
+      "id": "c7c252fe07d072738e",
+      "title": "Product Designer, People Innovation Labs",
+      "company": "OpenAI",
+      "location": "OnSite · San Francisco · New York City",
+      "mode": "Other",
+      "url": "https://jobs.ashbyhq.com/openai/3874db80-f3ec-4dd1-8d56-6441e8f7299d",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "watch": true,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 20,
+      "verified": "2026-12-17T02:29:07+00:00",
+      "posted": "2026-10-21",
+      "priorityRank": 8
+    },
+    {
+      "id": "4989446af681471d07",
+      "title": "Design Leader, Software Design",
+      "company": "Oura",
+      "location": "Hybrid - Helsinki, Uusimaa",
+      "mode": "Other",
+      "url": "https://job-boards.greenhouse.io/oura/jobs/4247176009",
+      "source": "Oura",
+      "sourceId": "oura",
+      "watch": true,
+      "topics": [
+        "Design systems",
+        "Product & UX",
+        "Mental health & wellness",
+        "Lifestyle & commerce"
+      ],
+      "score": 21,
+      "verified": "2026-12-17T02:29:07+00:00",
+      "posted": "",
+      "priorityRank": 11
+    },
+    {
+      "id": "f4ab68de6f26ae2395",
+      "title": "Product Designer, Design Systems",
+      "company": "Stripe",
+      "location": "Spain",
+      "mode": "Other",
+      "url": "https://stripe.com/jobs/search?gh_jid=7983076",
+      "source": "Stripe",
+      "sourceId": "stripe",
+      "watch": true,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 20,
+      "verified": "2026-12-17T02:29:07+00:00",
+      "posted": "",
+      "priorityRank": 15
+    },
+    {
+      "id": "8023ae70f0cef90626",
+      "title": "Sr. UX Engineer",
+      "company": "Pinterest",
+      "location": "San Francisco, CA, USA; Remote, US",
+      "mode": "Remote",
+      "url": "https://www.pinterestcareers.com/jobs?gh_jid=8015362",
+      "source": "Pinterest",
+      "sourceId": "pinterest",
+      "watch": true,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 20,
+      "verified": "2026-12-17T02:29:07+00:00",
+      "posted": "",
+      "priorityRank": 18
+    },
+    {
+      "id": "23c9c9e8781b1b32e0",
+      "title": "Staff Motion Designer, Design Innovation",
+      "company": "Pinterest",
+      "location": "Remote · United States; San Francisco, CA",
+      "mode": "Remote",
+      "url": "https://www.pinterestcareers.com/jobs/8302281/staff-motion-designer-design-innovation",
+      "source": "Pinterest",
+      "sourceId": "pinterest",
+      "watch": true,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 19,
+      "verified": "2026-12-16T14:31:28Z",
+      "posted": "",
+      "webVerified": true,
+      "priorityRank": 18
     },
     {
       "id": "a7dc789ac9fcbd9a83",
@@ -285,44 +509,6 @@
       "webVerified": true
     },
     {
-      "id": "4989446af681471d07",
-      "title": "Design Leader, Software Design",
-      "company": "Oura",
-      "location": "Hybrid - Helsinki, Uusimaa",
-      "mode": "Other",
-      "url": "https://job-boards.greenhouse.io/oura/jobs/4247176009",
-      "source": "Oura",
-      "sourceId": "oura",
-      "watch": true,
-      "topics": [
-        "Design systems",
-        "Product & UX",
-        "Mental health & wellness",
-        "Lifestyle & commerce"
-      ],
-      "score": 21,
-      "verified": "2026-12-16T22:14:09+00:00",
-      "posted": ""
-    },
-    {
-      "id": "a3837629c39d2ea78f",
-      "title": "Web Designer",
-      "company": "Anthropic (Claude)",
-      "location": "San Francisco, CA | New York City, NY",
-      "mode": "Other",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503196008",
-      "source": "Anthropic (Claude)",
-      "sourceId": "anthropic",
-      "watch": true,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 20,
-      "verified": "2026-12-16T22:14:09+00:00",
-      "posted": ""
-    },
-    {
       "id": "8e442c20ab8a3825b3",
       "title": "Senior Product Designer, Developer Foundations",
       "company": "Coinbase",
@@ -337,7 +523,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-16T22:14:09+00:00",
+      "verified": "2026-12-17T02:29:07+00:00",
       "posted": ""
     },
     {
@@ -379,60 +565,6 @@
       "webVerified": true
     },
     {
-      "id": "5fd22c7c11e43b7fca",
-      "title": "Product Designer, Payments",
-      "company": "OpenAI",
-      "location": "Hybrid · San Francisco",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/openai/3813977e-5940-456d-bf5a-16efcdc3a6dc",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "watch": true,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 20,
-      "verified": "2026-12-16T22:14:09+00:00",
-      "posted": "2026-08-06"
-    },
-    {
-      "id": "c7c252fe07d072738e",
-      "title": "Product Designer, People Innovation Labs",
-      "company": "OpenAI",
-      "location": "OnSite · San Francisco · New York City",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/openai/3874db80-f3ec-4dd1-8d56-6441e8f7299d",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "watch": true,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 20,
-      "verified": "2026-12-16T22:14:09+00:00",
-      "posted": "2026-10-21"
-    },
-    {
-      "id": "8023ae70f0cef90626",
-      "title": "Sr. UX Engineer",
-      "company": "Pinterest",
-      "location": "San Francisco, CA, USA; Remote, US",
-      "mode": "Remote",
-      "url": "https://www.pinterestcareers.com/jobs?gh_jid=8015362",
-      "source": "Pinterest",
-      "sourceId": "pinterest",
-      "watch": true,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 20,
-      "verified": "2026-12-16T22:14:09+00:00",
-      "posted": ""
-    },
-    {
       "id": "195bc7033cd7128b73",
       "title": "Senior Director, UX, YouTube Core App, Platform and Design Systems",
       "company": "YouTube",
@@ -450,23 +582,6 @@
       "verified": "2026-12-16T14:31:28Z",
       "posted": "",
       "webVerified": true
-    },
-    {
-      "id": "be72094f74a1e7412b",
-      "title": "Front End Engineer, Marketing",
-      "company": "Anthropic (Claude)",
-      "location": "San Francisco, CA | New York City, NY",
-      "mode": "Other",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5386971008",
-      "source": "Anthropic (Claude)",
-      "sourceId": "anthropic",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-16T22:14:09+00:00",
-      "posted": ""
     },
     {
       "id": "2a3633282b17cf4c64",
@@ -505,42 +620,6 @@
       "webVerified": true
     },
     {
-      "id": "1d621123ec52b5d338",
-      "title": "Principal Software Engineer (Atlassian Design System)",
-      "company": "Atlassian",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://www.atlassian.com/company/careers/details/26975",
-      "source": "Atlassian",
-      "sourceId": "atlassian",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-16T14:31:28Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "d29517f7a8dca8b617",
-      "title": "Brand Designer, Web",
-      "company": "Figma",
-      "location": "Remote · United States; San Francisco, CA; New York, NY",
-      "mode": "Remote",
-      "url": "https://boards.greenhouse.io/figma/jobs/6216211004?gh_jid=6216211004",
-      "source": "Figma",
-      "sourceId": "figma",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-16T14:31:28Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
       "id": "8b59877a21bc392486",
       "title": "Content Designer",
       "company": "Perplexity",
@@ -572,7 +651,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-16T22:14:09+00:00",
+      "verified": "2026-12-17T02:29:07+00:00",
       "posted": "2026-07-27"
     },
     {
@@ -589,44 +668,8 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-16T22:14:09+00:00",
+      "verified": "2026-12-17T02:29:07+00:00",
       "posted": "2026-08-11"
-    },
-    {
-      "id": "23c9c9e8781b1b32e0",
-      "title": "Staff Motion Designer, Design Innovation",
-      "company": "Pinterest",
-      "location": "Remote · United States; San Francisco, CA",
-      "mode": "Remote",
-      "url": "https://www.pinterestcareers.com/jobs/8302281/staff-motion-designer-design-innovation",
-      "source": "Pinterest",
-      "sourceId": "pinterest",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-16T14:31:28Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "6ba7f265562737b6c8",
-      "title": "Engineering Manager - Design Systems",
-      "company": "Shopify",
-      "location": "Remote · Americas",
-      "mode": "Remote",
-      "url": "https://www.shopify.com/careers/engineering-manager-design-systems_0b265132-66b2-4b6c-83cf-0643fda0f73e",
-      "source": "Shopify",
-      "sourceId": "shopify",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-16T14:31:28Z",
-      "posted": "",
-      "webVerified": true
     },
     {
       "id": "be6d8384be08306128",
@@ -756,7 +799,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-16T22:14:09+00:00",
+      "verified": "2026-12-17T02:29:07+00:00",
       "posted": "2026-12-06"
     },
     {
@@ -942,24 +985,6 @@
       "webVerified": true
     },
     {
-      "id": "22fb9adef5cf16cfa8",
-      "title": "Senior Product Design Manager - Business Banking & Investments",
-      "company": "Mercury",
-      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
-      "mode": "Portland",
-      "url": "https://job-boards.greenhouse.io/mercury/jobs/6236623004",
-      "source": "Mercury",
-      "sourceId": "mercury",
-      "watch": true,
-      "topics": [
-        "Product & UX",
-        "Music & instruments"
-      ],
-      "score": 8,
-      "verified": "2026-12-16T22:14:09+00:00",
-      "posted": ""
-    },
-    {
       "id": "54ef10a85ad23271d5",
       "title": "Director, Product Design - AI & Context",
       "company": "Figma",
@@ -975,8 +1000,9 @@
         "Lifestyle & commerce"
       ],
       "score": 7,
-      "verified": "2026-12-16T22:14:09+00:00",
-      "posted": ""
+      "verified": "2026-12-17T02:29:07+00:00",
+      "posted": "",
+      "priorityRank": 2
     },
     {
       "id": "69cd4f54372dd3cc2b",
@@ -994,8 +1020,46 @@
         "Lifestyle & commerce"
       ],
       "score": 7,
-      "verified": "2026-12-16T22:14:09+00:00",
-      "posted": ""
+      "verified": "2026-12-17T02:29:07+00:00",
+      "posted": "",
+      "priorityRank": 2
+    },
+    {
+      "id": "a58f7ad20a6658932e",
+      "title": "Global Head of Design, Engineering, and Construction",
+      "company": "Anthropic (Claude)",
+      "location": "Remote-Friendly (Travel Required), United States",
+      "mode": "Remote",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511457008",
+      "source": "Anthropic (Claude)",
+      "sourceId": "anthropic",
+      "watch": true,
+      "topics": [
+        "Design leadership"
+      ],
+      "score": 5,
+      "verified": "2026-12-17T02:29:07+00:00",
+      "posted": "",
+      "priorityRank": 7
+    },
+    {
+      "id": "22fb9adef5cf16cfa8",
+      "title": "Senior Product Design Manager - Business Banking & Investments",
+      "company": "Mercury",
+      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "mode": "Portland",
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6236623004",
+      "source": "Mercury",
+      "sourceId": "mercury",
+      "watch": true,
+      "topics": [
+        "Product & UX",
+        "Music & instruments"
+      ],
+      "score": 8,
+      "verified": "2026-12-17T02:29:07+00:00",
+      "posted": "",
+      "priorityRank": 9
     },
     {
       "id": "1b4e2d9614fefacaad",
@@ -1012,25 +1076,8 @@
         "Music & instruments"
       ],
       "score": 6,
-      "verified": "2026-12-16T22:14:09+00:00",
+      "verified": "2026-12-17T02:29:07+00:00",
       "posted": "2026-11-26"
-    },
-    {
-      "id": "a58f7ad20a6658932e",
-      "title": "Global Head of Design, Engineering, and Construction",
-      "company": "Anthropic (Claude)",
-      "location": "Remote-Friendly (Travel Required), United States",
-      "mode": "Remote",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511457008",
-      "source": "Anthropic (Claude)",
-      "sourceId": "anthropic",
-      "watch": true,
-      "topics": [
-        "Design leadership"
-      ],
-      "score": 5,
-      "verified": "2026-12-16T22:14:09+00:00",
-      "posted": ""
     },
     {
       "id": "9b445b2e97cec1825e",
@@ -1083,7 +1130,7 @@
         "Mental health & wellness"
       ],
       "score": 2,
-      "verified": "2026-12-16T22:14:09+00:00",
+      "verified": "2026-12-17T02:29:07+00:00",
       "posted": "2026-11-22"
     },
     {
