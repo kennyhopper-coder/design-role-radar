@@ -2,384 +2,294 @@
   "sources": [
     {
       "id": "shopify",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "figma",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "airbnb",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "dropbox",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "atlassian",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "webflow",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "anthropic",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "openai",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "mercury",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "adobe",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "oura",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "notion",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "linear",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "descript",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "stripe",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "github",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "spotify",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "pinterest",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "headspace",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "vercel",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "patagonia",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "roland",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "teenage",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "apple",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "google",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "calm",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "nintendo",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "uniqlo",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "coinbase",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "cursor",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "instagram",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "discord",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "perplexity",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "capcut",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "whatnot",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "letterboxd",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "a24",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "vans",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "hbo",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "replit",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "huggingface",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "elevenlabs",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "runway",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "glean",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "hinge-health",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "omada-health",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "spring-health",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "modern-health",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "hims-hers",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "function-health",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "betterhelp",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "doordash",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "uber",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "lyft",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "instacart",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "etsy",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "reddit",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "duolingo",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "zillow",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "bandlab",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "soundcloud",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "sonos",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "netflix",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "roblox",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "patreon",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "twitch",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "epic-games",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "rei",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "wwr",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "remotive",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "linkedin",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     },
     {
       "id": "indeed",
-      "checked": "2026-12-17T13:41:23Z"
+      "checked": "2026-12-18T14:05:02Z"
     }
   ],
   "jobs": [
-    {
-      "sourceId": "whatnot",
-      "title": "Software Engineer, Design Systems",
-      "company": "Whatnot",
-      "location": "Remote within commuting distance of San Francisco, CA or New York, NY",
-      "url": "https://www.whatnot.com/careers/roles/0daea45d-2af3-4c02-bff5-a3e58a689fe5",
-      "summary": "Build and evolve cross-platform design system components in SwiftUI, Compose and React. Own token architecture and the Figma-to-code pipeline."
-    },
-    {
-      "sourceId": "google",
-      "title": "Seed Studio Visual Design Manager, Devices and Services",
-      "company": "Google",
-      "location": "Portland, OR; Mountain View, CA; Los Angeles, CA; Seattle, WA",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/129552395259519686-seed-studio-visual-design-manager-devices-and-services",
-      "summary": "Lead visual design across Google Devices and Services, defining product visual direction and coaching designers across teams."
-    },
-    {
-      "sourceId": "google",
-      "title": "Staff UX Engineer, Search Design System",
-      "company": "Google",
-      "location": "Mountain View, CA; New York, NY; San Francisco, CA; Seattle, WA",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/90526836349379270-staff-ux-engineer-search-design-system",
-      "summary": "Build and evolve the design system for Google Search, define shared standards, and integrate changes into system and workflow guidance."
-    },
-    {
-      "sourceId": "google",
-      "title": "Senior UX Engineer, Design Systems",
-      "company": "Google",
-      "location": "Kirkland, WA; San Francisco, CA; Mountain View, CA",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/101358120025891526-senior-ux-engineer-design-systems",
-      "summary": "Build tools and shared interfaces for Google's design system and use AI to improve design system workflows."
-    },
-    {
-      "sourceId": "google",
-      "title": "Senior Director, UX, YouTube Core App, Platform and Design Systems",
-      "company": "YouTube",
-      "location": "San Bruno, CA",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/87520144493814470-senior-director-ux-youtube-core-app-platform-and-design-systems",
-      "summary": "Lead core YouTube UX and own shared design system foundations across mobile, TV and desktop."
-    },
-    {
-      "sourceId": "indeed",
-      "title": "Staff Product Designer, Design Systems",
-      "company": "Luxury Presence",
-      "location": "Remote · United States",
-      "url": "https://jobs.lever.co/luxurypresence/7c474bc5-b6a3-4ed7-8a90-eda4228df54d",
-      "summary": "Set visual and interaction standards and own shared tokens, components and documentation for web, mobile and AI-assisted work."
-    },
-    {
-      "sourceId": "indeed",
-      "title": "Principal Designer, Design Systems",
-      "company": "Ibotta",
-      "location": "Hybrid · Denver, CO",
-      "url": "https://jobs.ashbyhq.com/ibotta/1aa6b850-6d99-497b-95af-fc7cc8bf2a4e",
-      "summary": "Own the company design system roadmap, governance, component guidance and adoption for humans and AI agents."
-    },
-    {
-      "sourceId": "indeed",
-      "title": "Senior Visual Designer, Design Systems",
-      "company": "Microsoft",
-      "location": "Redmond, WA; Mountain View, CA; New York, NY",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557074076",
-      "summary": "Lead Windows design system workstreams across visual direction, reusable components, tokens, documentation and adoption.",
-      "posted": "2026-11-18"
-    },
-    {
-      "sourceId": "indeed",
-      "title": "Design Director, Hybrid Life",
-      "company": "KEEN Footwear",
-      "location": "Portland, OR",
-      "url": "https://www.keenfootwear.com/careers-list.html?4756870005&gh_jid=4756870005",
-      "summary": "Director-level individual contributor leading creative direction and execution across footwear product and innovation programs.",
-      "posted": "2026-11-19"
-    },
-    {
-      "sourceId": "linkedin",
-      "title": "Product Designer, Design Systems (Governance Specialist)",
-      "company": "Ford Motor Company",
-      "location": "Hybrid · Dearborn, MI",
-      "url": "https://www.careers.ford.com/en/job/dearborn/product-designer-design-systems-governance-specialist/48560/101589743776",
-      "summary": "Own design system governance and contribution workflows for shared components, tokens and patterns across vehicle software and mobile apps."
-    },
-    {
-      "sourceId": "etsy",
-      "title": "Staff Product Designer, Design Systems",
-      "company": "Etsy",
-      "location": "Hybrid · Brooklyn, NY",
-      "url": "https://careers.etsy.com/jobs/staff-product-designer-design-systems-brooklyn-new-york-united-states",
-      "summary": "Lead improvements to Etsy’s Collage design system across component architecture, tokens, documentation and adoption for web and mobile."
-    },
     {
       "sourceId": "shopify",
       "title": "Engineering Manager - Design Systems",
@@ -389,28 +299,12 @@
       "summary": "Manage the engineers building Polaris, set technical direction for the design system, and improve how AI agents use its components."
     },
     {
-      "sourceId": "atlassian",
-      "title": "Principal Software Engineer (Atlassian Design System)",
-      "company": "Atlassian",
-      "location": "Remote · United States",
-      "url": "https://www.atlassian.com/company/careers/details/26975",
-      "summary": "Build and evolve the Atlassian Design System and the tools, services and structured guidance that help teams and AI agents adopt it."
-    },
-    {
-      "sourceId": "indeed",
-      "title": "Product Design Director, Design Systems",
-      "company": "Capital One",
-      "location": "Hybrid · McLean, VA; Richmond, VA; New York, NY",
-      "url": "https://www.capitalonecareers.com/en/job/mclean/product-design-director-design-systems/1732/103442069856",
-      "summary": "Lead the Core System team within Gravity, overseeing reusable UI libraries, shared patterns, guidelines and design tooling."
-    },
-    {
-      "sourceId": "indeed",
-      "title": "Director- Design Systems, Operations and Bank Design",
-      "company": "Thrivent",
-      "location": "Remote · United States",
-      "url": "https://careers.thrivent.com/jobs/48479/director-design-systems-operations-and-bank-design/",
-      "summary": "Lead the enterprise design system’s strategy, governance, tooling and adoption, as well as bank product design and design operations."
+      "sourceId": "figma",
+      "title": "Director, Product Design - AI & Context",
+      "company": "Figma",
+      "location": "Remote · United States; San Francisco, CA; New York, NY",
+      "url": "https://boards.greenhouse.io/figma/jobs/6201114004?gh_jid=6201114004",
+      "summary": "Lead the design system workstream as part of the Context Platform design group, alongside Code, MCP, CMS, and Community."
     },
     {
       "sourceId": "figma",
@@ -445,110 +339,52 @@
       "summary": "Lead the Figma Pattern Library, Figma’s internal design system, and its roadmap for shared components and product development workflows."
     },
     {
-      "sourceId": "figma",
-      "title": "Director, Product Design - AI & Context",
-      "company": "Figma",
-      "location": "Remote · United States; San Francisco, CA; New York, NY",
-      "url": "https://boards.greenhouse.io/figma/jobs/6201114004?gh_jid=6201114004",
-      "summary": "Lead the design system workstream as part of the Context Platform design group, alongside Code, MCP, CMS, and Community."
+      "sourceId": "dropbox",
+      "title": "Director of Product Design",
+      "company": "Dropbox",
+      "location": "Remote · Canada: select locations",
+      "url": "https://jobs.dropbox.com/listing/8417464?gh_jid=8417464",
+      "summary": "Lead the Core horizontal team and manage the design system alongside Portfolio Design. Set the shared system strategy and coach senior designers."
     },
     {
-      "sourceId": "oura",
-      "title": "Design Leader, Software Design",
-      "company": "ŌURA",
-      "location": "Hybrid · Helsinki, Finland",
-      "url": "https://job-boards.greenhouse.io/oura/jobs/4247176009",
-      "summary": "Lead software design and steward the design system with design leads as Oura’s product grows."
+      "sourceId": "dropbox",
+      "title": "Director of Product Design",
+      "company": "Dropbox",
+      "location": "Remote · US: select locations",
+      "url": "https://www.dropbox.jobs/en/jobs/8417461/director-of-product-design/",
+      "summary": "Lead the Core horizontal team and manage the design system alongside Portfolio Design. Set the shared system strategy and coach senior designers."
     },
     {
-      "sourceId": "perplexity",
-      "title": "Member of Technical Staff (Software Engineer, Design System)",
-      "company": "Perplexity",
-      "location": "Hybrid · San Francisco, CA; Seattle, WA; New York, NY",
-      "url": "https://jobs.ashbyhq.com/Perplexity/78675022-c4a7-41d2-9259-7c59be4de93c",
-      "summary": "Build the design system shared across Perplexity’s web and native apps, including component primitives, tokens, and interaction patterns."
+      "sourceId": "atlassian",
+      "title": "Design Lead",
+      "company": "Atlassian",
+      "location": "Remote · Australia; Sydney, Australia",
+      "url": "https://www.atlassian.com/company/careers/details/28236",
+      "summary": "Lead brand design system projects, evolve the visual identity, and build AI-ready standards and reusable guidance across product, marketing and motion."
     },
     {
-      "sourceId": "indeed",
-      "title": "Design Engineer, Design Platform",
-      "company": "Faire",
-      "location": "Hybrid · New York, NY; San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/faire/jobs/8970110002",
-      "summary": "Develop the design system’s production components and tokens and build the shared design and engineering tools around Slate."
-    },
-    {
-      "sourceId": "indeed",
-      "title": "Staff/Principal Design Systems Lead",
-      "company": "Render",
+      "sourceId": "atlassian",
+      "title": "Principal Software Engineer (Atlassian Design System)",
+      "company": "Atlassian",
       "location": "Remote · United States",
-      "url": "https://jobs.ashbyhq.com/render/05215536-110a-4c96-a03f-a4568c2176dc",
-      "summary": "Lead the design system, including component architecture, governance, and the migration to a shared set of modern UI foundations."
+      "url": "https://www.atlassian.com/company/careers/details/26975",
+      "summary": "Build and evolve the Atlassian Design System and the tools, services and structured guidance that help teams and AI agents adopt it."
     },
     {
-      "sourceId": "linkedin",
-      "title": "Senior Frontend Platform Engineer, Design Systems",
-      "company": "LangChain",
-      "location": "Remote · United States; Cambridge, MA; New York, NY",
-      "url": "https://jobs.ashbyhq.com/langchain/1b125fc4-be24-422f-a180-30b7431fc6cf",
-      "summary": "Build and evolve the shared component library and design system tooling for tokens, theming, component discovery, testing, and versioning."
+      "sourceId": "atlassian",
+      "title": "Senior Design Manager, Strategy Collection",
+      "company": "Atlassian",
+      "location": "Remote · United States; Mountain View, CA",
+      "url": "https://www.atlassian.com/company/careers/details/27282",
+      "summary": "Manage and develop a team of 5–10 designers and define the design direction across the Strategy Collection’s AI-native portfolio management suite."
     },
     {
-      "sourceId": "apple",
-      "title": "Lead Designer, Design Systems & Structures",
-      "company": "Apple",
-      "location": "New York, NY; Culver City, CA",
-      "url": "https://jobs.apple.com/en-us/details/200685976-2459/lead-designer-design-systems-structures",
-      "summary": "Set direction for Apple Services content design systems and lead the development, maintenance, and adoption of shared content structures and formats.",
-      "posted": "2026-09-26"
-    },
-    {
-      "sourceId": "apple",
-      "title": "HI Production Designer - Systems Design - Apple Media Services",
-      "company": "Apple",
-      "location": "Culver City, CA",
-      "url": "https://jobs.apple.com/en-us/details/200687252-0670/hi-production-designer-systems-design-apple-media-services",
-      "summary": "Maintain the design system’s shared component libraries and document visual specifications, variants, tokens, and assets for engineering.",
-      "posted": "2026-10-09"
-    },
-    {
-      "sourceId": "pinterest",
-      "title": "Staff Motion Designer, Design Innovation",
-      "company": "Pinterest",
-      "location": "Remote · United States; San Francisco, CA",
-      "url": "https://www.pinterestcareers.com/jobs/8302281/staff-motion-designer-design-innovation/",
-      "summary": "Evolve the design system’s motion language with reusable tokens, patterns, and implementation guidance across product surfaces."
-    },
-    {
-      "sourceId": "pinterest",
-      "title": "Sr. UX Engineer",
-      "company": "Pinterest",
-      "location": "Remote · United States; San Francisco, CA",
-      "url": "https://www.pinterestcareers.com/jobs?gh_jid=8015362",
-      "summary": "Evolve the design system’s cross-platform libraries, contribute to technical direction, and build shared UI components."
-    },
-    {
-      "sourceId": "perplexity",
-      "title": "Content Designer",
-      "company": "Perplexity",
+      "sourceId": "anthropic",
+      "title": "Front End Engineer, Marketing",
+      "company": "Anthropic",
       "location": "San Francisco, CA; New York, NY",
-      "url": "https://jobs.ashbyhq.com/Perplexity/0807f77b-4499-498a-b2bf-3cd44d965138",
-      "summary": "Maintain the design system’s content patterns, voice and tone standards, and product guidance as part of the Design Systems team."
-    },
-    {
-      "sourceId": "perplexity",
-      "title": "Design Engineer, Growth & Marketing",
-      "company": "Perplexity",
-      "location": "San Francisco, CA; New York, NY",
-      "url": "https://jobs.ashbyhq.com/Perplexity/fbbd496b-1d14-4396-b31d-38fbea0dc666",
-      "summary": "Maintain and extend the brand design system and component library in Figma and production code."
-    },
-    {
-      "sourceId": "coinbase",
-      "title": "Senior Product Designer, Developer Foundations",
-      "company": "Coinbase",
-      "location": "Remote · United States",
-      "url": "https://www.coinbase.com/careers/positions/8301285?gh_jid=8301285",
-      "summary": "Lead design system contributions for the Coinbase Developer Platform and create scalable patterns across the developer portal."
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5386971008",
+      "summary": "Own implementation of design system components and page templates across Anthropic’s marketing web properties."
     },
     {
       "sourceId": "anthropic",
@@ -567,12 +403,367 @@
       "summary": "Evolve the design system and shared patterns that support payments and monetization across OpenAI products."
     },
     {
-      "sourceId": "indeed",
-      "title": "Sr. Manager, Color Design - HOKA Lifestyle Footwear",
-      "company": "HOKA",
-      "location": "On-site · Portland, OR",
-      "url": "https://deckers.wd5.myworkdayjobs.com/Deckers/job/Portland-Oregon/Sr-Manager--Color-Design---HOKA-Footwear_20824",
-      "summary": "Lead color design and seasonal palette strategy for HOKA’s lifestyle footwear portfolio and mentor the design team."
+      "sourceId": "mercury",
+      "title": "Senior Product Design Manager - Business Banking & Investments",
+      "company": "Mercury",
+      "location": "Portland, OR; San Francisco, CA; New York, NY; Remote · United States or Canada",
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6236623004",
+      "summary": "Lead and mentor the product design team responsible for business banking and investment experiences."
+    },
+    {
+      "sourceId": "adobe",
+      "title": "Group Product Design Manager, Systems",
+      "company": "Adobe",
+      "location": "San Francisco, CA",
+      "url": "https://www.indeed.com/viewjob?jk=943172cbc6ab8ebf",
+      "summary": "Lead the design system practice across design and creative technology, including shared libraries, tokens, accessibility, Storybook and the implementation bridge to engineering."
+    },
+    {
+      "sourceId": "oura",
+      "title": "Design Leader, Software Design",
+      "company": "ŌURA",
+      "location": "Hybrid · Helsinki, Finland",
+      "url": "https://job-boards.greenhouse.io/oura/jobs/4247176009",
+      "summary": "Lead software design and steward the design system with design leads as Oura’s product grows."
+    },
+    {
+      "sourceId": "stripe",
+      "title": "Frontend Engineer, UI Platform",
+      "company": "Stripe",
+      "location": "Barcelona, Spain",
+      "url": "https://stripe.com/careers/listing/frontend-engineer-ui-platform/8226890",
+      "summary": "Build and evolve the design system behind Stripe’s dashboard and other surfaces, including reusable components, themes, frontend APIs, and tooling for engineers and AI agents."
+    },
+    {
+      "sourceId": "stripe",
+      "title": "Product Design Manager, Treasury",
+      "company": "Stripe",
+      "location": "Remote · United States (35+ miles from a Stripe office); New York, NY; Seattle, WA; South San Francisco, CA",
+      "url": "https://stripe.com/careers/listing/product-design-manager-treasury/8260290",
+      "summary": "Lead and coach the design team building Stripe Treasury’s banking, spending, and money management experiences."
+    },
+    {
+      "sourceId": "stripe",
+      "title": "Senior Brand Designer, Experiential",
+      "company": "Stripe",
+      "location": "United States",
+      "url": "https://stripe.com/jobs/search?gh_jid=8131129",
+      "summary": "Build design systems and reusable visual identity toolkits across physical environments, digital surfaces and event production."
+    },
+    {
+      "sourceId": "stripe",
+      "title": "Senior Designer, Brand Advertising",
+      "company": "Stripe",
+      "location": "United States",
+      "url": "https://stripe.com/jobs/search?gh_jid=7793636",
+      "summary": "Evolve the design system for Stripe’s visual identity and document flexible design standards and shared campaign systems."
+    },
+    {
+      "sourceId": "stripe",
+      "title": "Staff Product Designer, Checkout",
+      "company": "Stripe",
+      "location": "United States / Canada",
+      "url": "https://stripe.com/jobs/search?gh_jid=8268059",
+      "summary": "Evolve the design system that underpins Checkout, including shared visual language and component patterns while leading new checkout experiences."
+    },
+    {
+      "sourceId": "stripe",
+      "title": "Staff Product Designer, Link",
+      "company": "Stripe",
+      "location": "New York, NY",
+      "url": "https://stripe.com/jobs/search?gh_jid=7202630",
+      "summary": "Build design systems, visual languages and component patterns for new Link products across mobile and web."
+    },
+    {
+      "sourceId": "pinterest",
+      "title": "Sr. UX Engineer",
+      "company": "Pinterest",
+      "location": "Remote · United States; San Francisco, CA",
+      "url": "https://www.pinterestcareers.com/jobs?gh_jid=8015362",
+      "summary": "Evolve the design system’s cross-platform libraries, contribute to technical direction, and build shared UI components."
+    },
+    {
+      "sourceId": "pinterest",
+      "title": "Staff Motion Designer, Design Innovation",
+      "company": "Pinterest",
+      "location": "Remote · United States; San Francisco, CA",
+      "url": "https://www.pinterestcareers.com/jobs/8302281/staff-motion-designer-design-innovation/",
+      "summary": "Evolve the design system’s motion language with reusable tokens, patterns, and implementation guidance across product surfaces."
+    },
+    {
+      "sourceId": "apple",
+      "title": "HI Production Designer - Systems Design - Apple Media Services",
+      "company": "Apple",
+      "location": "Culver City, CA",
+      "url": "https://jobs.apple.com/en-us/details/200687252/hi-production-designer-systems-design-apple-media-services?team=DESGN",
+      "summary": "Maintain the design system’s shared component libraries and document visual specifications, variants, tokens, and assets for engineering.",
+      "posted": "2026-10-09"
+    },
+    {
+      "sourceId": "apple",
+      "title": "Lead Designer, Design Systems & Structures",
+      "company": "Apple",
+      "location": "Culver City, CA",
+      "url": "https://jobs.apple.com/en-us/details/200685976-0670/lead-designer-design-systems-structures",
+      "summary": "Set direction for Apple Services content design systems and lead the development, maintenance, and adoption of shared content structures and formats.",
+      "posted": "2026-09-26"
+    },
+    {
+      "sourceId": "apple",
+      "title": "Product Designer, Design Systems",
+      "company": "Apple",
+      "location": "Culver City, CA",
+      "url": "https://jobs.apple.com/en-us/details/200680033-0670/product-designer-design-systems",
+      "summary": "Design and maintain the components, patterns, and tokens for Apple’s Media Tools and Infrastructure design system.",
+      "posted": "2026-08-26"
+    },
+    {
+      "sourceId": "google",
+      "title": "Seed Studio Visual Design Manager, Devices and Services",
+      "company": "Google",
+      "location": "Portland, OR; Mountain View, CA; Los Angeles, CA; Seattle, WA",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/129552395259519686-seed-studio-visual-design-manager-devices-and-services",
+      "summary": "Lead visual design across Google Devices and Services, defining product visual direction and coaching designers across teams."
+    },
+    {
+      "sourceId": "google",
+      "title": "Senior UX Engineer, Design Systems",
+      "company": "Google",
+      "location": "Kirkland, WA; San Francisco, CA; Mountain View, CA",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/101358120025891526-senior-ux-engineer-design-systems",
+      "summary": "Build tools and shared interfaces for Google's design system and use AI to improve design system workflows."
+    },
+    {
+      "sourceId": "google",
+      "title": "Staff UX Engineer, Search Design System",
+      "company": "Google",
+      "location": "Mountain View, CA; New York, NY; San Francisco, CA; Seattle, WA",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/90526836349379270-staff-ux-engineer-search-design-system",
+      "summary": "Build and evolve the design system for Google Search, define shared standards, and integrate changes into system and workflow guidance."
+    },
+    {
+      "sourceId": "google",
+      "company": "Google",
+      "title": "UX Engineer, Search Design System",
+      "location": "Mountain View, CA; New York, NY; San Francisco, CA",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/131539193443558086-ux-engineer-search-design-system?location=United+States&page=3&q=software+engineer&sort_by=date",
+      "summary": "Build design system standards and core UI libraries for Google Search, including AI pipelines that map model outputs to reusable components and guidance for AI-assisted development."
+    },
+    {
+      "sourceId": "google",
+      "title": "Senior Director, UX, YouTube Core App, Platform and Design Systems",
+      "company": "YouTube",
+      "location": "San Bruno, CA",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/87520144493814470-senior-director-ux-youtube-core-app-platform-and-design-systems",
+      "summary": "Lead core YouTube UX and own shared design system foundations across mobile, TV and desktop."
+    },
+    {
+      "sourceId": "coinbase",
+      "title": "Senior Product Designer, Developer Foundations",
+      "company": "Coinbase",
+      "location": "Remote · United States",
+      "url": "https://www.coinbase.com/careers/positions/8301285?gh_jid=8301285",
+      "summary": "Lead design system contributions for the Coinbase Developer Platform and create scalable patterns across the developer portal."
+    },
+    {
+      "sourceId": "instagram",
+      "title": "Design Systems Product Designer",
+      "company": "Instagram",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/design-systems-product-designer-at-instagram-4465999471",
+      "summary": "Drive Instagram Design Systems strategy and roadmap, lead shared component expansion, define system standards and partner with engineering on scalable AI-native tooling."
+    },
+    {
+      "sourceId": "discord",
+      "title": "Senior Staff Brand Designer",
+      "company": "Discord",
+      "location": "San Francisco Bay Area, CA",
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8933480002",
+      "summary": "Own the design system for Discord’s brand identity, including visual standards, sub-brand guidelines, reusable design kits, templates and asset libraries."
+    },
+    {
+      "sourceId": "perplexity",
+      "title": "Content Designer",
+      "company": "Perplexity",
+      "location": "San Francisco, CA; New York, NY",
+      "url": "https://jobs.ashbyhq.com/Perplexity/0807f77b-4499-498a-b2bf-3cd44d965138",
+      "summary": "Maintain the design system’s content patterns, voice and tone standards, and product guidance as part of the Design Systems team."
+    },
+    {
+      "sourceId": "perplexity",
+      "title": "Design Engineer, Growth & Marketing",
+      "company": "Perplexity",
+      "location": "San Francisco, CA; New York, NY",
+      "url": "https://jobs.ashbyhq.com/Perplexity/fbbd496b-1d14-4396-b31d-38fbea0dc666",
+      "summary": "Maintain and extend the brand design system and component library in Figma and production code."
+    },
+    {
+      "sourceId": "perplexity",
+      "title": "Member of Technical Staff (Software Engineer, Design System)",
+      "company": "Perplexity",
+      "location": "Hybrid · San Francisco, CA; Seattle, WA; New York, NY",
+      "url": "https://jobs.ashbyhq.com/Perplexity/78675022-c4a7-41d2-9259-7c59be4de93c",
+      "summary": "Build the design system shared across Perplexity’s web and native apps, including component primitives, tokens, and interaction patterns."
+    },
+    {
+      "sourceId": "whatnot",
+      "title": "Software Engineer, Design Systems",
+      "company": "Whatnot",
+      "location": "Remote within commuting distance of San Francisco, CA or New York, NY",
+      "url": "https://www.whatnot.com/careers/roles/0daea45d-2af3-4c02-bff5-a3e58a689fe5",
+      "summary": "Build and evolve cross-platform design system components in SwiftUI, Compose and React. Own token architecture and the Figma-to-code pipeline."
+    },
+    {
+      "sourceId": "hinge-health",
+      "title": "Sr. Lead Visual Designer",
+      "company": "Hinge Health",
+      "location": "Hybrid · San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/hinge-health/71e04d56-edc4-479e-98ce-606d6665dea4",
+      "summary": "Evolve the design system and maintain shared visual libraries, templates, and components across marketing and member experiences."
+    },
+    {
+      "sourceId": "hims-hers",
+      "title": "Staff Industrial Designer",
+      "company": "Hims & Hers",
+      "location": "Remote · United States",
+      "url": "https://jobs.ashbyhq.com/hims-and-hers/07817936-f5b1-441a-9a53-9d3d7ad492a1",
+      "summary": "Help evolve the design systems and CMF frameworks used across the industrial design portfolio. The posting describes a 12-month position."
+    },
+    {
+      "sourceId": "lyft",
+      "title": "Senior Product Designer, Mapping",
+      "company": "Lyft",
+      "location": "Toronto, Canada",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8908003002?gh_jid=8908003002",
+      "summary": "Build reusable design system components, map assets, and tooling to improve mapping experiences across the Lyft platform."
+    },
+    {
+      "sourceId": "instacart",
+      "title": "Senior Product Designer II - Growth Systems & AI Workflows",
+      "company": "Instacart",
+      "location": "Remote · Canada (ON, AB, BC or NS only)",
+      "url": "https://instacart.careers/job/?gh_jid=8191765",
+      "summary": "Own the design system foundations for Growth, including components, tokens, variants, layout and responsive behavior. Connect machine-readable system specifications with AI-assisted workflows."
+    },
+    {
+      "sourceId": "instacart",
+      "title": "Senior Product Designer II - Growth Systems & AI Workflows",
+      "company": "Instacart",
+      "location": "Remote · United States",
+      "url": "https://instacart.careers/job/?gh_jid=8191763",
+      "summary": "Own the design system foundations for Growth, including components, tokens, variants, layout and responsive behavior. Connect machine-readable system specifications with AI-assisted workflows."
+    },
+    {
+      "sourceId": "etsy",
+      "title": "Director of Product Management, UX Platform",
+      "company": "Etsy",
+      "location": "Hybrid · Brooklyn, NY",
+      "url": "https://careers.etsy.com/jobs/director-of-product-management-ux-platform-brooklyn-new-york-united-states",
+      "summary": "Own design system product strategy and roadmap alongside prototyping and front-end tooling, overseeing the foundation used to build Etsy experiences."
+    },
+    {
+      "sourceId": "etsy",
+      "title": "Staff Product Designer, Design Systems",
+      "company": "Etsy",
+      "location": "Hybrid · Brooklyn, NY",
+      "url": "https://careers.etsy.com/jobs/staff-product-designer-design-systems-brooklyn-new-york-united-states",
+      "summary": "Lead improvements to Etsy’s Collage design system across component architecture, tokens, documentation and adoption for web and mobile."
+    },
+    {
+      "sourceId": "reddit",
+      "title": "Staff Software Engineer, Android Design System",
+      "company": "Reddit",
+      "location": "Remote · United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8237636",
+      "summary": "Evolve Reddit’s cross-platform design system and build accessible, reusable Android UI components and tooling in Kotlin and Jetpack Compose."
+    },
+    {
+      "sourceId": "zillow",
+      "title": "Senior Manager, Product Design (UI/Visual)",
+      "company": "Zillow",
+      "location": "Remote · United States",
+      "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Senior-Manager--Product-Design--UI-Visual-_P751729-1",
+      "summary": "Lead the Design Foundations visual design practice, coaching the product design team and shaping shared standards and visual language across Zillow."
+    },
+    {
+      "sourceId": "roblox",
+      "title": "Director, Product Management, Consumer Frontend",
+      "company": "Roblox",
+      "location": "On-site · San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/7913665?gh_jid=7913665",
+      "summary": "Lead product strategy and roadmap for Core UI, Luau architecture, and the design system and tooling teams. Drive design system adoption and UI standardization."
+    },
+    {
+      "sourceId": "roblox",
+      "title": "Product Designer, Marketing Systems",
+      "company": "Roblox",
+      "location": "Hybrid · San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8240434?gh_jid=8240434",
+      "summary": "Build and evolve the design system for Roblox’s web and mobile marketing surfaces, including reusable UI patterns and visual standards."
+    },
+    {
+      "sourceId": "epic-games",
+      "title": "UI Artist",
+      "company": "Epic Games",
+      "location": "Porto Alegre, Rio Grande do Sul, Brazil",
+      "url": "https://epicgames.com/careers/jobs/5723660004?gh_jid=5723660004",
+      "summary": "Build design systems and style guides for reusable game UI by partnering with UX, technical UI design and engineering."
+    },
+    {
+      "sourceId": "wwr",
+      "title": "Manager, Product Design",
+      "company": "Carrot",
+      "location": "Remote · country unconfirmed",
+      "url": "https://job-boards.greenhouse.io/carrotfertility/jobs/6265128004",
+      "summary": "Lead and coach product designers and provide hands-on direction to evolve the design system and shared foundations."
+    },
+    {
+      "sourceId": "wwr",
+      "title": "Director, Product Design",
+      "company": "Samsara",
+      "location": "Remote · United States",
+      "url": "https://www.samsara.com/company/careers/roles/8358663",
+      "summary": "Lead product design for fleet management and coach teams building workflows and interfaces for connected operations."
+    },
+    {
+      "sourceId": "remotive",
+      "title": "Design Director, Contract",
+      "company": "BRAINS",
+      "location": "Remote · United States",
+      "url": "https://ats.rippling.com/brains/jobs/002f1d1d-2e26-4563-9981-78e8d05b9d21",
+      "summary": "Lead creative design and branding for client engagements, set project design direction, and guide design teams."
+    },
+    {
+      "sourceId": "remotive",
+      "title": "Product Design Lead (Design Systems & Multi-Product Experience)",
+      "company": "Modus Create",
+      "location": "Remote · United States",
+      "url": "https://www.moduscreate.com/careers/8233600003?gh_jid=8233600003",
+      "summary": "Lead the development and adoption of a shared design system and define component patterns, contribution processes, documentation, and governance for multiple products."
+    },
+    {
+      "sourceId": "remotive",
+      "title": "Director of Brand Design",
+      "company": "TimelyCare",
+      "location": "Remote · United States",
+      "url": "https://remotive.com/remote/jobs/design/director-of-brand-design-6923822",
+      "summary": "Lead creative direction and build the design system and visual identity for TimelyCare’s brand across audiences, channels, and formats."
+    },
+    {
+      "sourceId": "linkedin",
+      "title": "Senior Design Manager - Design Systems",
+      "company": "Datadog",
+      "location": "Hybrid · New York, NY",
+      "url": "https://careers.datadoghq.com/detail/8223855/?gh_jid=8223855",
+      "summary": "Lead the DRUIDS design system team of designers and design engineers. Define shared UI standards and AI-ready tools, manage quality and drive adoption across more than 30 products."
+    },
+    {
+      "sourceId": "linkedin",
+      "title": "Product Designer, Design Systems (Governance Specialist)",
+      "company": "Ford Motor Company",
+      "location": "Hybrid · Dearborn, MI",
+      "url": "https://www.linkedin.com/jobs/view/product-designer-design-systems-governance-specialist-at-ford-motor-company-4476767915",
+      "summary": "Own design system governance and contribution workflows for shared components, tokens and patterns across vehicle software and mobile apps."
     },
     {
       "sourceId": "linkedin",
@@ -592,6 +783,14 @@
     },
     {
       "sourceId": "linkedin",
+      "title": "Head of Design (North America/Europe - Remote)",
+      "company": "Hospitable",
+      "location": "Remote · Oregon, United States; Europe",
+      "url": "https://apply.workable.com/j/B5161621AB",
+      "summary": "Lead and build the product design team while owning the experience vision and standards for short-term rental software. The employer lists Oregon as an eligible location."
+    },
+    {
+      "sourceId": "linkedin",
       "title": "Design System Lead",
       "company": "Kaluza",
       "location": "Hybrid · Bristol or London, United Kingdom",
@@ -599,133 +798,12 @@
       "summary": "Lead Kaluza’s design system, including the roadmap, shared foundations and components, and adoption across products."
     },
     {
-      "sourceId": "mercury",
-      "title": "Senior Product Design Manager - Business Banking & Investments",
-      "company": "Mercury",
-      "location": "Portland, OR; San Francisco, CA; New York, NY; Remote · United States or Canada",
-      "url": "https://job-boards.greenhouse.io/mercury/jobs/6236623004",
-      "summary": "Lead and mentor the product design team responsible for business banking and investment experiences."
-    },
-    {
-      "sourceId": "anthropic",
-      "title": "Front End Engineer, Marketing",
-      "company": "Anthropic",
-      "location": "San Francisco, CA; New York, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5386971008",
-      "summary": "Own implementation of design system components and page templates across Anthropic’s marketing web properties."
-    },
-    {
-      "sourceId": "remotive",
-      "title": "Design Director, Contract",
-      "company": "BRAINS",
-      "location": "Remote · United States",
-      "url": "https://ats.rippling.com/brains/jobs/002f1d1d-2e26-4563-9981-78e8d05b9d21",
-      "summary": "Lead creative design and branding for client engagements, set project design direction, and guide design teams."
-    },
-    {
-      "sourceId": "wwr",
-      "title": "Director, Product Design",
-      "company": "Samsara",
-      "location": "Remote · United States",
-      "url": "https://www.samsara.com/company/careers/roles/8358663",
-      "summary": "Lead product design for fleet management and coach teams building workflows and interfaces for connected operations."
-    },
-    {
-      "sourceId": "wwr",
-      "title": "Manager, Product Design",
-      "company": "Carrot",
-      "location": "Remote · Exact region unconfirmed",
-      "url": "https://job-boards.greenhouse.io/carrotfertility/jobs/6265128004",
-      "summary": "Lead and coach product designers and provide hands-on direction to evolve the design system and shared foundations."
-    },
-    {
-      "sourceId": "wwr",
-      "title": "Staff Product Designer",
-      "company": "Tilt",
-      "location": "Remote · United States",
-      "url": "https://weworkremotely.com/remote-jobs/tilt-staff-product-designer",
-      "summary": "Design cash product experiences and help evolve the design system and reusable UI patterns used across the app."
-    },
-    {
-      "sourceId": "stripe",
-      "title": "Frontend Engineer, UI Platform",
-      "company": "Stripe",
-      "location": "Barcelona, Spain",
-      "url": "https://stripe.com/careers/listing/frontend-engineer-ui-platform/8226890",
-      "summary": "Build and evolve the design system behind Stripe’s dashboard and other surfaces, including reusable components, themes, frontend APIs, and tooling for engineers and AI agents."
-    },
-    {
-      "sourceId": "stripe",
-      "title": "Product Designer, Design Systems",
-      "company": "Stripe",
-      "location": "Spain",
-      "url": "https://stripe.com/jobs/search?gh_jid=7983076",
-      "summary": "Design reusable components, patterns, and guidance for Sail, Stripe’s design system."
-    },
-    {
-      "sourceId": "stripe",
-      "title": "Product Design Manager, Treasury",
-      "company": "Stripe",
-      "location": "Remote · United States (35+ miles from a Stripe office); New York, NY; Seattle, WA; South San Francisco, CA",
-      "url": "https://stripe.com/careers/listing/product-design-manager-treasury/8260290",
-      "summary": "Lead and coach the design team building Stripe Treasury’s banking, spending, and money management experiences."
-    },
-    {
-      "sourceId": "reddit",
-      "title": "Staff Software Engineer, Android Design System",
-      "company": "Reddit",
-      "location": "Remote · United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8237636",
-      "summary": "Evolve Reddit’s cross-platform design system and build accessible, reusable Android UI components and tooling in Kotlin and Jetpack Compose."
-    },
-    {
-      "sourceId": "hinge-health",
-      "title": "Sr. Lead Visual Designer",
-      "company": "Hinge Health",
-      "location": "Hybrid · San Francisco, CA",
-      "url": "https://jobs.ashbyhq.com/hinge-health/71e04d56-edc4-479e-98ce-606d6665dea4",
-      "summary": "Evolve the design system and maintain shared visual libraries, templates, and components across marketing and member experiences."
-    },
-    {
-      "sourceId": "hims-hers",
-      "title": "Staff Industrial Designer",
-      "company": "Hims & Hers",
-      "location": "Remote · United States",
-      "url": "https://jobs.ashbyhq.com/hims-and-hers/07817936-f5b1-441a-9a53-9d3d7ad492a1",
-      "summary": "Help evolve the design systems and CMF frameworks used across the industrial design portfolio. The posting describes a 12-month position."
-    },
-    {
-      "sourceId": "roblox",
-      "title": "Product Designer, Marketing Systems",
-      "company": "Roblox",
-      "location": "Hybrid · San Mateo, CA",
-      "url": "https://careers.roblox.com/jobs/8240434?gh_jid=8240434",
-      "summary": "Build and evolve the design system for Roblox’s web and mobile marketing surfaces, including reusable UI patterns and visual standards."
-    },
-    {
-      "sourceId": "indeed",
-      "title": "Senior or Staff Product Designer, Design Systems",
-      "company": "Harvey",
-      "location": "Hybrid · New York, NY",
-      "url": "https://www.harvey.ai/company/careers/9814b9ca-5917-43f8-8f76-6df7aa7e2be3",
-      "summary": "Build the design system for Harvey’s legal AI products, including tokens, component APIs, patterns, and production-ready components."
-    },
-    {
-      "sourceId": "apple",
-      "title": "Product Designer, Design Systems",
-      "company": "Apple",
-      "location": "Culver City, CA",
-      "url": "https://jobs.apple.com/en-us/details/200680033-0670/product-designer-design-systems",
-      "summary": "Design and maintain the components, patterns, and tokens for Apple’s Media Tools and Infrastructure design system.",
-      "posted": "2026-08-26"
-    },
-    {
-      "sourceId": "indeed",
-      "title": "Director, Design Systems",
-      "company": "eBay",
-      "location": "Hybrid · Portland, OR",
-      "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Portland/Director--Design-Systems_R0075287",
-      "summary": "Lead the team that builds and evolves eBay’s design system. Set execution priorities, develop systems designers, and work with engineering to grow adoption."
+      "sourceId": "linkedin",
+      "title": "Senior Frontend Platform Engineer, Design Systems",
+      "company": "LangChain",
+      "location": "Remote · United States; Cambridge, MA; New York, NY",
+      "url": "https://jobs.ashbyhq.com/langchain/1b125fc4-be24-422f-a180-30b7431fc6cf",
+      "summary": "Build and evolve the shared component library and design system tooling for tokens, theming, component discovery, testing, and versioning."
     },
     {
       "sourceId": "linkedin",
@@ -736,13 +814,60 @@
       "summary": "Lead and evolve the design system and reusable UI foundations for Rho’s banking and financial operations products."
     },
     {
-      "sourceId": "github",
-      "title": "Staff Design Engineer",
-      "company": "GitHub",
-      "location": "Remote · United States; San Francisco, CA",
-      "url": "https://www.github.careers/early-in-profession/jobs/5496?lang=en-us",
-      "summary": "Evolve shared design systems, experiment with design primitives, and build reusable interactive components for developer experiences.",
-      "posted": "2026-06-19"
+      "sourceId": "indeed",
+      "title": "Product Design Director, Design Systems",
+      "company": "Capital One",
+      "location": "Hybrid · McLean, VA; Richmond, VA; New York, NY",
+      "url": "https://www.capitalonecareers.com/en/job/mclean/product-design-director-design-systems/1732/103442069856",
+      "summary": "Lead the Core System team within Gravity, overseeing reusable UI libraries, shared patterns, guidelines and design tooling."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Lead Design Technologist, Design Systems - Remote",
+      "company": "CSAA Insurance Group",
+      "location": "Remote · United States (listed eligible states, including Arizona and Nebraska)",
+      "url": "https://www.indeed.com/viewjob?jk=43f0003fbb32886a",
+      "summary": "Lead the design system’s technical implementation and design-to-code workflows, building scalable UI patterns and shared components."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "UX Designer",
+      "company": "CTI Consulting",
+      "location": "On-site · Chicago, IL (Tuesday–Thursday)",
+      "url": "https://www.indeed.com/viewjob?jk=d81aea89d317a0a1",
+      "summary": "Build design system components, tokens and accessible patterns for a retail client’s shared cross-brand library. Translate the updated visual language into reusable elements for web and mobile."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Director, Design Systems",
+      "company": "eBay",
+      "location": "Hybrid · Portland, OR",
+      "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Portland/Director--Design-Systems_R0075287",
+      "summary": "Lead the team that builds and evolves eBay’s design system. Set execution priorities, develop systems designers, and work with engineering to grow adoption."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Design Engineer, Design Platform",
+      "company": "Faire",
+      "location": "Hybrid · New York, NY; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/faire/jobs/8970110002",
+      "summary": "Develop the design system’s production components and tokens and build the shared design and engineering tools around Slate."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Senior Design Engineer - GM Design System",
+      "company": "General Motors",
+      "location": "Austin, TX",
+      "url": "https://www.indeed.com/viewjob?jk=1d5b34e224146078",
+      "summary": "Build and maintain the GM design system and reusable interface components, partnering with designers and engineers on implementation and documentation."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Senior or Staff Product Designer, Design Systems",
+      "company": "Harvey",
+      "location": "Hybrid · New York, NY",
+      "url": "https://jobs.ashbyhq.com/harvey/9814b9ca-5917-43f8-8f76-6df7aa7e2be3",
+      "summary": "Build the design system for Harvey’s legal AI products, including tokens, component APIs, patterns, and production-ready components."
     },
     {
       "sourceId": "indeed",
@@ -753,20 +878,94 @@
       "summary": "Build the design system for Harvey’s legal AI products, including tokens, component APIs, patterns, and production-ready components."
     },
     {
-      "sourceId": "remotive",
-      "title": "Director of Brand Design",
-      "company": "TimelyCare",
-      "location": "Remote · United States",
-      "url": "https://remotive.com/remote/jobs/design/director-of-brand-design-6923822",
-      "summary": "Lead creative direction and build the design system and visual identity for TimelyCare’s brand across audiences, channels, and formats."
+      "sourceId": "indeed",
+      "title": "Sr. Manager, Color Design - HOKA Lifestyle Footwear",
+      "company": "HOKA",
+      "location": "On-site · Portland, OR",
+      "url": "https://deckers.wd5.myworkdayjobs.com/Deckers/job/Portland-Oregon/Sr-Manager--Color-Design---HOKA-Footwear_20824",
+      "summary": "Lead color design and seasonal palette strategy for HOKA’s lifestyle footwear portfolio and mentor the design team."
     },
     {
-      "sourceId": "remotive",
-      "title": "Product Design Lead (Design Systems & Multi-Product Experience)",
-      "company": "Modus Create",
+      "sourceId": "indeed",
+      "title": "Principal Designer, Design Systems",
+      "company": "Ibotta",
+      "location": "Hybrid · Denver, CO",
+      "url": "https://jobs.ashbyhq.com/ibotta/1aa6b850-6d99-497b-95af-fc7cc8bf2a4e",
+      "summary": "Own the company design system roadmap, governance, component guidance and adoption for humans and AI agents."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Design Director, Hybrid Life",
+      "company": "KEEN Footwear",
+      "location": "Portland, OR",
+      "url": "https://www.keenfootwear.com/careers-list.html?4756870005&gh_jid=4756870005",
+      "summary": "Director-level individual contributor leading creative direction and execution across footwear product and innovation programs.",
+      "posted": "2026-11-19"
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Staff Product Designer, Design Systems",
+      "company": "Luxury Presence",
       "location": "Remote · United States",
-      "url": "https://www.moduscreate.com/careers/8233600003?gh_jid=8233600003",
-      "summary": "Lead the development and adoption of a shared design system and define component patterns, contribution processes, documentation, and governance for multiple products."
+      "url": "https://jobs.lever.co/luxurypresence/7c474bc5-b6a3-4ed7-8a90-eda4228df54d",
+      "summary": "Set visual and interaction standards and own shared tokens, components and documentation for web, mobile and AI-assisted work."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Senior Design Technologist, Design Systems",
+      "company": "Microsoft",
+      "location": "Redmond, WA",
+      "url": "https://www.indeed.com/viewjob?jk=06cf9de707f57930",
+      "summary": "Develop design system foundations and reusable patterns, bridge design and engineering and support implementation of accessible components."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Senior Visual Designer, Design Systems",
+      "company": "Microsoft",
+      "location": "Redmond, WA",
+      "url": "https://www.indeed.com/viewjob?jk=3dfbc73982aa9132",
+      "summary": "Lead Windows design system workstreams across visual direction, reusable components, tokens, documentation and adoption.",
+      "posted": "2026-11-18"
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Director, Experience Design Systems",
+      "company": "PayPal",
+      "location": "Hybrid · New York, NY",
+      "url": "https://www.indeed.com/viewjob?jk=98f549104c1d794f",
+      "summary": "Lead designers working on developer experience, design systems and AI-enabled tooling. Drive component architecture, semantic tokens, accessibility and adoption."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Design Systems Lead",
+      "company": "Pebl",
+      "location": "Hybrid · Palo Alto, CA",
+      "url": "https://jobs.ashbyhq.com/pebl/99c3d968-7a37-4a47-8ee4-ae6f1917f436",
+      "summary": "Own the design system architecture, token strategy, components, documentation and governance across web and mobile products, with three in-office days per week."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Staff/Principal Design Systems Lead",
+      "company": "Render",
+      "location": "Remote · United States",
+      "url": "https://jobs.ashbyhq.com/render/05215536-110a-4c96-a03f-a4568c2176dc",
+      "summary": "Lead the design system, including component architecture, governance, and the migration to a shared set of modern UI foundations."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Lead UX Engineer, Design Systems",
+      "company": "Salesforce",
+      "location": "Seattle, WA",
+      "url": "https://www.indeed.com/viewjob?jk=8ed7be10139ddcad",
+      "summary": "Set direction for components, tokens and theming; create AI-native component contracts, accessible UI components and validation tools."
+    },
+    {
+      "sourceId": "indeed",
+      "title": "Director- Design Systems, Operations and Bank Design",
+      "company": "Thrivent",
+      "location": "Remote · United States",
+      "url": "https://careers.thrivent.com/jobs/48479/director-design-systems-operations-and-bank-design/",
+      "summary": "Lead the enterprise design system’s strategy, governance, tooling and adoption, as well as bank product design and design operations."
     }
   ]
 }
