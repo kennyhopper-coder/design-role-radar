@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-23T14:30:41+00:00",
+  "updated": "2026-12-23T19:59:18+00:00",
   "sources": {
     "figma": {
       "state": "checked",
       "count": 6,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "airbnb": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "dropbox": {
       "state": "checked",
       "count": 2,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "webflow": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "anthropic": {
       "state": "checked",
       "count": 3,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "openai": {
       "state": "checked",
       "count": 2,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "mercury": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "oura": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "notion": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "linear": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "descript": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "stripe": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "pinterest": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "vercel": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "calm": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "nintendo": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "coinbase": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "discord": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "perplexity": {
       "state": "checked",
       "count": 2,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "a24": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "replit": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "elevenlabs": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "runway": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "glean": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "hinge-health": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "omada-health": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "spring-health": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "modern-health": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "hims-hers": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "betterhelp": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "doordash": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "lyft": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "instacart": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "reddit": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "duolingo": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "soundcloud": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "roblox": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "patreon": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "twitch": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "epic-games": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "wwr": {
       "state": "checked",
       "count": 4,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "remotive": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T14:30:41+00:00"
+      "checked": "2026-12-23T19:59:18+00:00"
     },
     "shopify": {
       "state": "web checked",
@@ -399,7 +399,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -419,7 +419,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -439,7 +439,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -460,7 +460,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -499,7 +499,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "",
       "priorityRank": 4
     },
@@ -519,7 +519,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "",
       "priorityRank": 4
     },
@@ -576,7 +576,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "",
       "priorityRank": 7
     },
@@ -594,7 +594,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "",
       "priorityRank": 7
     },
@@ -613,7 +613,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "2026-08-06",
       "priorityRank": 8
     },
@@ -632,7 +632,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "2026-10-21",
       "priorityRank": 8
     },
@@ -767,7 +767,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "",
       "priorityRank": 18
     },
@@ -806,7 +806,7 @@
         "Mental health & wellness"
       ],
       "score": 21,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "2026-10-14"
     },
     {
@@ -825,7 +825,7 @@
         "Art & creativity"
       ],
       "score": 21,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "2026-11-05"
     },
     {
@@ -844,7 +844,7 @@
         "Mental health & wellness"
       ],
       "score": 21,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": ""
     },
     {
@@ -864,7 +864,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": ""
     },
     {
@@ -903,7 +903,7 @@
         "Mental health & wellness"
       ],
       "score": 21,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "2026-10-19"
     },
     {
@@ -940,7 +940,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": ""
     },
     {
@@ -1015,7 +1015,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": ""
     },
     {
@@ -1160,7 +1160,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "2026-07-27"
     },
     {
@@ -1177,7 +1177,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "2026-08-11"
     },
     {
@@ -2008,7 +2008,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "2026-12-06"
     },
     {
@@ -3079,7 +3079,7 @@
         "Lifestyle & commerce"
       ],
       "score": 7,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -3099,7 +3099,7 @@
         "Lifestyle & commerce"
       ],
       "score": 7,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -3136,7 +3136,7 @@
         "Design leadership"
       ],
       "score": 5,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "",
       "priorityRank": 7
     },
@@ -3155,7 +3155,7 @@
         "Music & instruments"
       ],
       "score": 8,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "",
       "priorityRank": 9
     },
@@ -3211,7 +3211,7 @@
         "Music & instruments"
       ],
       "score": 6,
-      "verified": "2026-12-23T14:30:41+00:00",
+      "verified": "2026-12-23T19:59:18+00:00",
       "posted": "2026-11-26"
     },
     {
