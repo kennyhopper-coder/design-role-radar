@@ -1,365 +1,365 @@
 {
-  "updated": "2026-12-23T19:59:18+00:00",
+  "updated": "2026-12-24T13:53:12+00:00",
   "sources": {
     "figma": {
       "state": "checked",
       "count": 6,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "airbnb": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "dropbox": {
       "state": "checked",
       "count": 2,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "webflow": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "anthropic": {
       "state": "checked",
       "count": 3,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "openai": {
       "state": "checked",
       "count": 2,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "mercury": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "oura": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "notion": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "linear": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "descript": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "stripe": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "pinterest": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "vercel": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "calm": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "nintendo": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "coinbase": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "discord": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "perplexity": {
       "state": "checked",
       "count": 2,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "a24": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "replit": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "elevenlabs": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "runway": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "glean": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "hinge-health": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "omada-health": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "spring-health": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "modern-health": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "hims-hers": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "betterhelp": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "doordash": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "lyft": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "instacart": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "reddit": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "duolingo": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "soundcloud": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "roblox": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "patreon": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "twitch": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "epic-games": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "wwr": {
       "state": "checked",
       "count": 4,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "remotive": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-23T19:59:18+00:00"
+      "checked": "2026-12-24T13:53:12+00:00"
     },
     "shopify": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:06Z",
       "count": 1
     },
     "atlassian": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:06Z",
       "count": 3
     },
     "adobe": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:07Z",
       "count": 0
     },
     "github": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
-      "count": 0
+      "checked": "2026-12-24T13:47:07Z",
+      "count": 1
     },
     "spotify": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:07Z",
       "count": 0
     },
     "headspace": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:07Z",
       "count": 0
     },
     "patagonia": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:09Z",
       "count": 0
     },
     "roland": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:09Z",
       "count": 0
     },
     "teenage": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:09Z",
       "count": 0
     },
     "apple": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:09Z",
       "count": 3
     },
     "google": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:09Z",
       "count": 3
     },
     "uniqlo": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:10Z",
       "count": 0
     },
     "cursor": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:10Z",
       "count": 0
     },
     "instagram": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:10Z",
       "count": 0
     },
     "capcut": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:10Z",
       "count": 0
     },
     "whatnot": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:10Z",
       "count": 1
     },
     "letterboxd": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:10Z",
       "count": 0
     },
     "vans": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:10Z",
       "count": 0
     },
     "hbo": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:10Z",
       "count": 0
     },
     "huggingface": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:11Z",
       "count": 0
     },
     "function-health": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:11Z",
       "count": 0
     },
     "uber": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:12Z",
       "count": 0
     },
     "etsy": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:12Z",
       "count": 1
     },
     "zillow": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:12Z",
       "count": 1
     },
     "bandlab": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:12Z",
       "count": 0
     },
     "sonos": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:13Z",
       "count": 0
     },
     "netflix": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
-      "count": 0
+      "checked": "2026-12-24T13:47:12Z",
+      "count": 1
     },
     "rei": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
+      "checked": "2026-12-24T13:47:13Z",
       "count": 0
     },
     "linkedin": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
-      "count": 64
+      "checked": "2026-12-24T13:47:14Z",
+      "count": 76
     },
     "indeed": {
       "state": "web checked",
-      "checked": "2026-12-23T14:30:11Z",
-      "count": 37
+      "checked": "2026-12-24T13:47:13Z",
+      "count": 34
     }
   },
   "jobs": [
@@ -377,7 +377,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:06Z",
       "posted": "",
       "webVerified": true,
       "priorityRank": 1
@@ -399,7 +399,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -419,7 +419,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -439,7 +439,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -460,7 +460,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -478,7 +478,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:06Z",
       "posted": "",
       "webVerified": true,
       "priorityRank": 3
@@ -499,7 +499,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "",
       "priorityRank": 4
     },
@@ -519,7 +519,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "",
       "priorityRank": 4
     },
@@ -537,7 +537,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:06Z",
       "posted": "",
       "webVerified": true,
       "priorityRank": 5
@@ -556,7 +556,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:06Z",
       "posted": "",
       "webVerified": true,
       "priorityRank": 5
@@ -576,7 +576,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "",
       "priorityRank": 7
     },
@@ -594,7 +594,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "",
       "priorityRank": 7
     },
@@ -613,7 +613,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "2026-08-06",
       "priorityRank": 8
     },
@@ -632,7 +632,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "2026-10-21",
       "priorityRank": 8
     },
@@ -650,7 +650,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:07Z",
       "posted": "",
       "webVerified": true,
       "priorityRank": 14
@@ -670,7 +670,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:07Z",
       "posted": "",
       "webVerified": true,
       "priorityRank": 15
@@ -690,7 +690,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:07Z",
       "posted": "",
       "webVerified": true,
       "priorityRank": 15
@@ -709,7 +709,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:07Z",
       "posted": "",
       "webVerified": true,
       "priorityRank": 15
@@ -728,7 +728,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:07Z",
       "posted": "",
       "webVerified": true,
       "priorityRank": 15
@@ -747,10 +747,29 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:07Z",
       "posted": "",
       "webVerified": true,
       "priorityRank": 15
+    },
+    {
+      "id": "5a040633681f7e83ae",
+      "title": "Senior Design Engineer",
+      "company": "GitHub",
+      "location": "Hybrid · San Francisco, CA",
+      "mode": "Other",
+      "url": "https://www.indeed.com/viewjob?jk=1712bb5f35a255c9",
+      "source": "GitHub",
+      "sourceId": "github",
+      "watch": true,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 19,
+      "verified": "2026-12-24T13:47:07Z",
+      "posted": "",
+      "webVerified": true,
+      "priorityRank": 16
     },
     {
       "id": "8023ae70f0cef90626",
@@ -767,7 +786,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "",
       "priorityRank": 18
     },
@@ -785,7 +804,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:07Z",
       "posted": "",
       "webVerified": true,
       "priorityRank": 18
@@ -806,7 +825,7 @@
         "Mental health & wellness"
       ],
       "score": 21,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "2026-10-14"
     },
     {
@@ -825,7 +844,7 @@
         "Art & creativity"
       ],
       "score": 21,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "2026-11-05"
     },
     {
@@ -844,7 +863,7 @@
         "Mental health & wellness"
       ],
       "score": 21,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": ""
     },
     {
@@ -864,7 +883,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": ""
     },
     {
@@ -883,7 +902,7 @@
         "Art & creativity"
       ],
       "score": 21,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:12Z",
       "posted": "",
       "webVerified": true
     },
@@ -903,7 +922,7 @@
         "Mental health & wellness"
       ],
       "score": 21,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "2026-10-19"
     },
     {
@@ -921,7 +940,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:09Z",
       "posted": "2026-08-26",
       "webVerified": true
     },
@@ -940,7 +959,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": ""
     },
     {
@@ -958,7 +977,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -977,7 +996,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:12Z",
       "posted": "",
       "webVerified": true
     },
@@ -996,7 +1015,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:09Z",
       "posted": "",
       "webVerified": true
     },
@@ -1015,7 +1034,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": ""
     },
     {
@@ -1033,7 +1052,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:09Z",
       "posted": "",
       "webVerified": true
     },
@@ -1052,7 +1071,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:12Z",
       "posted": "",
       "webVerified": true
     },
@@ -1070,7 +1089,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:09Z",
       "posted": "2026-10-09",
       "webVerified": true
     },
@@ -1088,7 +1107,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:09Z",
       "posted": "2026-09-26",
       "webVerified": true
     },
@@ -1106,7 +1125,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:10Z",
       "posted": "",
       "webVerified": true
     },
@@ -1124,7 +1143,25 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:12Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "a0cc097a347c610c62",
+      "title": "Senior Software Engineer - Design Systems",
+      "company": "Netflix",
+      "location": "Remote · United States",
+      "mode": "Remote",
+      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-design-systems-at-netflix-4434897576",
+      "source": "Netflix",
+      "sourceId": "netflix",
+      "watch": true,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 19,
+      "verified": "2026-12-24T13:47:12Z",
       "posted": "",
       "webVerified": true
     },
@@ -1142,7 +1179,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:10Z",
       "posted": "",
       "webVerified": true
     },
@@ -1160,7 +1197,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "2026-07-27"
     },
     {
@@ -1177,7 +1214,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "2026-08-11"
     },
     {
@@ -1194,7 +1231,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1212,7 +1249,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1230,7 +1267,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:10Z",
       "posted": "",
       "webVerified": true
     },
@@ -1248,7 +1285,7 @@
         "Design systems"
       ],
       "score": 17,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1266,7 +1303,7 @@
         "Design systems"
       ],
       "score": 17,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1287,7 +1324,7 @@
         "Lifestyle & commerce"
       ],
       "score": 17,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1305,7 +1342,7 @@
         "Design systems"
       ],
       "score": 17,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1324,7 +1361,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1343,7 +1380,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1362,7 +1399,45 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "0a9d6b93bc2a49c947",
+      "title": "Senior Digital Product Manager - UX Design [T500-31370]",
+      "company": "Albertsons Companies India",
+      "location": "On-site · Bengaluru, India",
+      "mode": "Other",
+      "url": "https://in.linkedin.com/jobs/view/senior-digital-product-manager-ux-design-t500-31370-at-albertsons-companies-india-4499848730",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
+      "watch": false,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 16,
+      "verified": "2026-12-24T13:47:14Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "2c08fb8989ee377291",
+      "title": "Senior Product Designer - Design System",
+      "company": "Allwyn UK",
+      "location": "Hybrid · Watford, United Kingdom",
+      "mode": "Other",
+      "url": "https://uk.linkedin.com/jobs/view/senior-product-designer-design-system-at-allwyn-uk-4499320772",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
+      "watch": false,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 16,
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1381,7 +1456,26 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "1ccd9c33484ae76eac",
+      "title": "UX Designer - Design systems",
+      "company": "Canonical",
+      "location": "Remote · EMEA",
+      "mode": "Other",
+      "url": "https://www.linkedin.com/jobs/view/ux-designer-design-systems-at-canonical-4262272853",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
+      "watch": false,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 16,
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1400,17 +1494,17 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
     {
-      "id": "e93b53b9b999a46786",
+      "id": "c81860b1007270299e",
       "title": "Lead UI/UX Designer",
       "company": "Chubb",
       "location": "Singapore",
       "mode": "Other",
-      "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38214",
+      "url": "https://sg.linkedin.com/jobs/view/lead-ui-ux-designer-at-chubb-4501916866",
       "source": "LinkedIn Jobs",
       "sourceId": "linkedin",
       "watch": false,
@@ -1419,7 +1513,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1438,17 +1532,17 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
     {
-      "id": "3affbca276ff0bb527",
-      "title": "Staff Product Designer, Design Systems",
+      "id": "445a5a771d43d61453",
+      "title": "Product Design Manager, Design Systems",
       "company": "Clio",
-      "location": "Remote · United States or Canada (excluding Quebec); hybrid near Vancouver, Calgary or Toronto",
+      "location": "Remote · United States or Canada (excluding Quebec); hybrid near Burnaby, Calgary or Toronto",
       "mode": "Other",
-      "url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Vancouver/Staff-Product-Designer--Design-Systems_REQ-4703",
+      "url": "https://ca.linkedin.com/jobs/view/product-design-manager-design-systems-at-clio-4478800027",
       "source": "LinkedIn Jobs",
       "sourceId": "linkedin",
       "watch": false,
@@ -1457,7 +1551,26 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "f64ba8f0ad48a4e945",
+      "title": "Staff Product Designer, Design Systems",
+      "company": "Clio",
+      "location": "Remote · United States or Canada (excluding Quebec); hybrid near Burnaby, Calgary or Toronto",
+      "mode": "Other",
+      "url": "https://ca.linkedin.com/jobs/view/staff-product-designer-design-systems-at-clio-4416323059",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
+      "watch": false,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 16,
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1476,26 +1589,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "9f6c18f1cef589f99a",
-      "title": "UX/UI & Design Systems Designer",
-      "company": "Creative Circle",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://www.linkedin.com/jobs/view/ux-ui-design-systems-designer-at-creative-circle-4470192466",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1514,7 +1608,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1533,7 +1627,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1552,7 +1646,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1571,7 +1665,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1590,7 +1684,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1609,17 +1703,17 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
     {
-      "id": "4d796ce9ac32ab711c",
+      "id": "c00e54141b38d26e39",
       "title": "Senior Product Designer - Design Systems",
       "company": "Financial Times",
       "location": "Hybrid · London, United Kingdom",
       "mode": "Other",
-      "url": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5005440101",
+      "url": "https://uk.linkedin.com/jobs/view/senior-product-designer-design-systems-at-financial-times-4503471230",
       "source": "LinkedIn Jobs",
       "sourceId": "linkedin",
       "watch": false,
@@ -1628,7 +1722,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1647,7 +1741,26 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "df9bda64ed7487bac0",
+      "title": "Senior Product Designer: Design Systems",
+      "company": "Félix",
+      "location": "Remote · Bogotá, Colombia; Mexico City or Guadalajara, Mexico; Rio de Janeiro, São Paulo or Campinas, Brazil; Buenos Aires, Argentina",
+      "mode": "Other",
+      "url": "https://co.linkedin.com/jobs/view/senior-product-designer-design-systems-at-f%C3%A9lix-4489295695",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
+      "watch": false,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 16,
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1666,7 +1779,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1685,7 +1798,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1704,7 +1817,26 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "0f866b2b1b1ab318b4",
+      "title": "Head of Design (North America/Europe - Remote)",
+      "company": "Hospitable",
+      "location": "Remote · Oregon, United States; Europe",
+      "mode": "Remote",
+      "url": "https://apply.workable.com/j/B5161621AB",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
+      "watch": false,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 16,
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1723,7 +1855,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1742,7 +1874,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1761,7 +1893,7 @@
         "Lifestyle & commerce"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1780,7 +1912,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1799,7 +1931,45 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "1e08db7491e31b04d1",
+      "title": "Product Designer - Design system",
+      "company": "Multiplica",
+      "location": "Hybrid · Mexico City, Mexico",
+      "mode": "Other",
+      "url": "https://mx.linkedin.com/jobs/view/product-designer-design-system-at-multiplica-4501403283",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
+      "watch": false,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 16,
+      "verified": "2026-12-24T13:47:14Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "a9e4ecb12bbe4e08b8",
+      "title": "Senior Product Designer - Design Systems",
+      "company": "Multiplica",
+      "location": "Hybrid · Lima, Peru",
+      "mode": "Other",
+      "url": "https://pe.linkedin.com/jobs/view/senior-product-designer-design-systems-at-multiplica-4501873406",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
+      "watch": false,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 16,
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1818,7 +1988,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1837,7 +2007,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1856,7 +2026,26 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "b956765f9416e1b050",
+      "title": "Senior Product Designer, Design Systems",
+      "company": "Ondo Finance",
+      "location": "Remote · United States",
+      "mode": "Remote",
+      "url": "https://remotive.com/remote/jobs/design/senior-product-designer-6487437",
+      "source": "Remotive",
+      "sourceId": "remotive",
+      "watch": false,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 16,
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1875,7 +2064,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1894,7 +2083,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1913,7 +2102,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1932,7 +2121,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1951,7 +2140,26 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "4186d8c324c60e37bf",
+      "title": "Senior Product Designer, Design System",
+      "company": "PhonePe",
+      "location": "Bengaluru, India",
+      "mode": "Other",
+      "url": "https://in.linkedin.com/jobs/view/senior-product-designer-design-system-at-phonepe-4503583619",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
+      "watch": false,
+      "topics": [
+        "Design systems",
+        "Product & UX"
+      ],
+      "score": 16,
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -1970,7 +2178,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -1989,7 +2197,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2008,7 +2216,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "2026-12-06"
     },
     {
@@ -2026,17 +2234,17 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
     {
-      "id": "8c8d90ba42223f3495",
-      "title": "Lead Product Designer",
-      "company": "TechnologyOne",
-      "location": "Brisbane, Australia",
+      "id": "946bcd4e668f8c6c5b",
+      "title": "Senior Product Designer, Design System Experience",
+      "company": "Teradata",
+      "location": "Hyderabad, India",
       "mode": "Other",
-      "url": "https://au.linkedin.com/jobs/view/lead-product-designer-at-technologyone-4492759950",
+      "url": "https://in.linkedin.com/jobs/view/senior-product-designer-design-system-experience-at-teradata-4497153196",
       "source": "LinkedIn Jobs",
       "sourceId": "linkedin",
       "watch": false,
@@ -2045,7 +2253,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2064,7 +2272,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -2083,7 +2291,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2102,26 +2310,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "dae0d1a9863d6afe43",
-      "title": "Director of Product Design",
-      "company": "Workiva",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://www.indeed.com/viewjob?jk=9edd6be5f88e76ff",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -2140,7 +2329,7 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2159,7 +2348,25 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "91f4e4b621820e4c69",
+      "title": "Software Engineer, Design Systems",
+      "company": "AbbVie",
+      "location": "North Chicago, IL",
+      "mode": "Other",
+      "url": "https://www.linkedin.com/jobs/view/software-engineer-design-systems-at-abbvie-4461338773",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
+      "watch": false,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 15,
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2177,7 +2384,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2195,7 +2402,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2213,7 +2420,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2231,7 +2438,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2249,7 +2456,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2267,7 +2474,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2285,7 +2492,25 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "928ac0bfa2def0e801",
+      "title": "Senior Design Systems Designer (Remote, Concepcion)",
+      "company": "Blacksmith Agency",
+      "location": "Remote · Latin America",
+      "mode": "Other",
+      "url": "https://cl.linkedin.com/jobs/view/senior-design-systems-designer-remote-concepcion-at-blacksmith-agency-4503246417",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
+      "watch": false,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 15,
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2303,7 +2528,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2321,7 +2546,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2339,7 +2564,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -2357,7 +2582,25 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "5c9e155148b86fdc5f",
+      "title": "Senior Design Engineer",
+      "company": "Deel",
+      "location": "Remote · United Kingdom",
+      "mode": "Other",
+      "url": "https://uk.linkedin.com/jobs/view/senior-design-engineer-at-deel-4485526037",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
+      "watch": false,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 15,
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2375,7 +2618,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2393,7 +2636,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2411,7 +2654,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2429,7 +2672,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -2447,7 +2690,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -2465,7 +2708,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2483,7 +2726,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2501,7 +2744,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2519,7 +2762,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2537,7 +2780,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -2555,7 +2798,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -2573,7 +2816,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2591,7 +2834,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2609,7 +2852,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2627,7 +2870,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2645,7 +2888,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2663,44 +2906,26 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
     {
-      "id": "215005b4a920ed677f",
-      "title": "Senior Design Technologist, Design Systems",
-      "company": "Microsoft",
-      "location": "Redmond, WA",
+      "id": "9817b6500628341044",
+      "title": "Design System Lead",
+      "company": "Multiplica",
+      "location": "Hybrid · Mexico City, Mexico",
       "mode": "Other",
-      "url": "https://www.indeed.com/viewjob?jk=06cf9de707f57930",
-      "source": "Indeed",
-      "sourceId": "indeed",
+      "url": "https://mx.linkedin.com/jobs/view/design-system-lead-at-multiplica-4501407070",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
       "watch": false,
       "topics": [
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "12d699a8d46a7a865d",
-      "title": "Senior Visual Designer, Design Systems",
-      "company": "Microsoft",
-      "location": "Redmond, WA",
-      "mode": "Other",
-      "url": "https://www.indeed.com/viewjob?jk=3dfbc73982aa9132",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
-      "posted": "2026-11-18",
       "webVerified": true
     },
     {
@@ -2717,7 +2942,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2735,7 +2960,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -2753,7 +2978,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2771,7 +2996,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2789,7 +3014,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -2807,7 +3032,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2825,7 +3050,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2843,7 +3068,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -2861,7 +3086,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2879,7 +3104,25 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
+      "posted": "",
+      "webVerified": true
+    },
+    {
+      "id": "a7a2cc9b9a483f3a4f",
+      "title": "Lead UI Engineer",
+      "company": "TPConnects Technologies",
+      "location": "Hybrid · Sofia, Bulgaria; initially remote possible",
+      "mode": "Other",
+      "url": "https://bg.linkedin.com/jobs/view/lead-ui-engineer-at-tpconnects-technologies-4497427079",
+      "source": "LinkedIn Jobs",
+      "sourceId": "linkedin",
+      "watch": false,
+      "topics": [
+        "Design systems"
+      ],
+      "score": 15,
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2897,7 +3140,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2915,7 +3158,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -2933,7 +3176,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2951,25 +3194,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "2eec3edd2b882150b2",
-      "title": "Director of Brand Design",
-      "company": "TimelyCare",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://remotive.com/remote/jobs/design/director-of-brand-design-6923822",
-      "source": "Remotive",
-      "sourceId": "remotive",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -2987,7 +3212,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -3005,7 +3230,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -3023,7 +3248,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -3041,7 +3266,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -3059,7 +3284,7 @@
         "Design systems"
       ],
       "score": 15,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "",
       "webVerified": true
     },
@@ -3079,7 +3304,7 @@
         "Lifestyle & commerce"
       ],
       "score": 7,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -3099,7 +3324,7 @@
         "Lifestyle & commerce"
       ],
       "score": 7,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -3117,7 +3342,7 @@
         "Design leadership"
       ],
       "score": 5,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:06Z",
       "posted": "",
       "webVerified": true,
       "priorityRank": 5
@@ -3136,7 +3361,7 @@
         "Design leadership"
       ],
       "score": 5,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "",
       "priorityRank": 7
     },
@@ -3155,7 +3380,7 @@
         "Music & instruments"
       ],
       "score": 8,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "",
       "priorityRank": 9
     },
@@ -3173,7 +3398,7 @@
         "Product & UX"
       ],
       "score": 5,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:07Z",
       "posted": "",
       "webVerified": true,
       "priorityRank": 15
@@ -3192,7 +3417,7 @@
         "Design leadership"
       ],
       "score": 7,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:09Z",
       "posted": "",
       "webVerified": true
     },
@@ -3211,7 +3436,7 @@
         "Music & instruments"
       ],
       "score": 6,
-      "verified": "2026-12-23T19:59:18+00:00",
+      "verified": "2026-12-24T13:53:12+00:00",
       "posted": "2026-11-26"
     },
     {
@@ -3228,7 +3453,7 @@
         "Lifestyle & commerce"
       ],
       "score": 3,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -3236,7 +3461,7 @@
       "id": "aaba6b4f9816da3902",
       "title": "Design Director, Hybrid Life",
       "company": "KEEN Footwear",
-      "location": "Portland, OR",
+      "location": "Hybrid · Portland, OR",
       "mode": "Portland",
       "url": "https://www.keenfootwear.com/careers-list.html?gh_jid=4756870005",
       "source": "Indeed",
@@ -3246,7 +3471,7 @@
         "Design leadership"
       ],
       "score": 3,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "2026-11-19",
       "webVerified": true
     },
@@ -3264,7 +3489,7 @@
         "Product & UX"
       ],
       "score": 3,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:14Z",
       "posted": "2026-12-14",
       "webVerified": true
     },
@@ -3283,7 +3508,7 @@
         "Lifestyle & commerce"
       ],
       "score": 2,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -3301,7 +3526,7 @@
         "Design leadership"
       ],
       "score": 1,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     },
@@ -3319,25 +3544,7 @@
         "Product & UX"
       ],
       "score": 1,
-      "verified": "2026-12-23T14:30:11Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "0f866b2b1b1ab318b4",
-      "title": "Head of Design (North America/Europe - Remote)",
-      "company": "Hospitable",
-      "location": "Remote · Oregon, United States; Europe",
-      "mode": "Remote",
-      "url": "https://apply.workable.com/j/B5161621AB",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Product & UX"
-      ],
-      "score": 1,
-      "verified": "2026-12-23T14:30:11Z",
+      "verified": "2026-12-24T13:47:13Z",
       "posted": "",
       "webVerified": true
     }
