@@ -1,387 +1,218 @@
 {
-  "updated": "2026-12-25T19:55:26+00:00",
+  "updated": "2026-12-26T18:55:37+00:00",
   "sources": {
     "figma": {
       "state": "checked",
       "count": 6,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "airbnb": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "dropbox": {
       "state": "checked",
       "count": 2,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "webflow": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "anthropic": {
       "state": "checked",
       "count": 3,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "openai": {
       "state": "checked",
       "count": 2,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "mercury": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "oura": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "notion": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "linear": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "descript": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "stripe": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "pinterest": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "vercel": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "calm": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "nintendo": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "coinbase": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "discord": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "perplexity": {
       "state": "checked",
       "count": 2,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "a24": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "replit": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "elevenlabs": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "runway": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "glean": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "hinge-health": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "omada-health": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "spring-health": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "modern-health": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "hims-hers": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "betterhelp": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "doordash": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "lyft": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "instacart": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "reddit": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "duolingo": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "soundcloud": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "roblox": {
       "state": "checked",
       "count": 1,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "patreon": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "twitch": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "epic-games": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "wwr": {
       "state": "checked",
-      "count": 4,
-      "checked": "2026-12-25T19:55:26+00:00"
+      "count": 3,
+      "checked": "2026-12-26T18:55:37+00:00"
     },
     "remotive": {
       "state": "checked",
       "count": 0,
-      "checked": "2026-12-25T19:55:26+00:00"
-    },
-    "shopify": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:06Z",
-      "count": 1
-    },
-    "atlassian": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:06Z",
-      "count": 3
-    },
-    "adobe": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:07Z",
-      "count": 0
-    },
-    "github": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:07Z",
-      "count": 1
-    },
-    "spotify": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:07Z",
-      "count": 0
-    },
-    "headspace": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:07Z",
-      "count": 0
-    },
-    "patagonia": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:09Z",
-      "count": 0
-    },
-    "roland": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:09Z",
-      "count": 0
-    },
-    "teenage": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:09Z",
-      "count": 0
-    },
-    "apple": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:09Z",
-      "count": 3
-    },
-    "google": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:09Z",
-      "count": 3
-    },
-    "uniqlo": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:10Z",
-      "count": 0
-    },
-    "cursor": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:10Z",
-      "count": 0
-    },
-    "instagram": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:10Z",
-      "count": 0
-    },
-    "capcut": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:10Z",
-      "count": 0
-    },
-    "whatnot": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:10Z",
-      "count": 1
-    },
-    "letterboxd": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:10Z",
-      "count": 0
-    },
-    "vans": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:10Z",
-      "count": 0
-    },
-    "hbo": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:10Z",
-      "count": 0
-    },
-    "huggingface": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:11Z",
-      "count": 0
-    },
-    "function-health": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:11Z",
-      "count": 0
-    },
-    "uber": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:12Z",
-      "count": 0
-    },
-    "etsy": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:12Z",
-      "count": 1
-    },
-    "zillow": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:12Z",
-      "count": 1
-    },
-    "bandlab": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:12Z",
-      "count": 0
-    },
-    "sonos": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:13Z",
-      "count": 0
-    },
-    "netflix": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:12Z",
-      "count": 1
-    },
-    "rei": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:13Z",
-      "count": 0
-    },
-    "linkedin": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:14Z",
-      "count": 76
-    },
-    "indeed": {
-      "state": "web checked",
-      "checked": "2026-12-24T13:47:13Z",
-      "count": 34
+      "checked": "2026-12-26T18:55:37+00:00"
     }
   },
   "jobs": [
-    {
-      "id": "6ba7f265562737b6c8",
-      "title": "Engineering Manager - Design Systems",
-      "company": "Shopify",
-      "location": "Remote · Americas",
-      "mode": "Remote",
-      "url": "https://www.shopify.com/careers/engineering-manager-design-systems_0b265132-66b2-4b6c-83cf-0643fda0f73e",
-      "source": "Shopify",
-      "sourceId": "shopify",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:06Z",
-      "posted": "",
-      "webVerified": true,
-      "priorityRank": 1
-    },
     {
       "id": "3aeff6cb53a6682656",
       "title": "Director, Product Design - Systems & Infrastructure",
@@ -399,7 +230,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -419,7 +250,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -439,7 +270,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -460,28 +291,9 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "",
       "priorityRank": 2
-    },
-    {
-      "id": "414e5e52b70684bfdb",
-      "title": "Staff Software Engineer, Prototyping Platform (Full Stack) — Design System Tooling",
-      "company": "Airbnb",
-      "location": "San Francisco Bay Area, CA (occasional office and offsites)",
-      "mode": "Other",
-      "url": "https://careers.airbnb.com/positions/8325753",
-      "source": "Airbnb",
-      "sourceId": "airbnb",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:06Z",
-      "posted": "",
-      "webVerified": true,
-      "priorityRank": 3
     },
     {
       "id": "5df6d7c24b23d9acdd",
@@ -499,7 +311,7 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "",
       "priorityRank": 4
     },
@@ -519,47 +331,9 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "",
       "priorityRank": 4
-    },
-    {
-      "id": "a89eff2cc508837fb9",
-      "title": "Design Lead",
-      "company": "Atlassian",
-      "location": "Remote · Australia; Sydney, Australia",
-      "mode": "Other",
-      "url": "https://www.atlassian.com/company/careers/details/28236",
-      "source": "Atlassian",
-      "sourceId": "atlassian",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:06Z",
-      "posted": "",
-      "webVerified": true,
-      "priorityRank": 5
-    },
-    {
-      "id": "1d621123ec52b5d338",
-      "title": "Principal Software Engineer (Atlassian Design System)",
-      "company": "Atlassian",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://www.atlassian.com/company/careers/details/26975",
-      "source": "Atlassian",
-      "sourceId": "atlassian",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:06Z",
-      "posted": "",
-      "webVerified": true,
-      "priorityRank": 5
     },
     {
       "id": "a3837629c39d2ea78f",
@@ -576,7 +350,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "",
       "priorityRank": 7
     },
@@ -594,7 +368,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "",
       "priorityRank": 7
     },
@@ -613,7 +387,7 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "2026-08-06",
       "priorityRank": 8
     },
@@ -632,144 +406,9 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "2026-10-21",
       "priorityRank": 8
-    },
-    {
-      "id": "b16adb65c4ec4ec256",
-      "title": "Brand Design Lead",
-      "company": "Descript",
-      "location": "Remote · United States; San Francisco, CA",
-      "mode": "Remote",
-      "url": "https://job-boards.greenhouse.io/descript/jobs/8003605003",
-      "source": "Descript",
-      "sourceId": "descript",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:07Z",
-      "posted": "",
-      "webVerified": true,
-      "priorityRank": 14
-    },
-    {
-      "id": "153f00870ddbff3d28",
-      "title": "Staff Product Designer, Checkout",
-      "company": "Stripe",
-      "location": "United States / Canada",
-      "mode": "Other",
-      "url": "https://stripe.com/jobs/search?gh_jid=8268059",
-      "source": "Stripe",
-      "sourceId": "stripe",
-      "watch": true,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 20,
-      "verified": "2026-12-24T13:47:07Z",
-      "posted": "",
-      "webVerified": true,
-      "priorityRank": 15
-    },
-    {
-      "id": "7291f32e34eeacd05d",
-      "title": "Staff Product Designer, Link",
-      "company": "Stripe",
-      "location": "New York, NY",
-      "mode": "Other",
-      "url": "https://stripe.com/jobs/search?gh_jid=7202630",
-      "source": "Stripe",
-      "sourceId": "stripe",
-      "watch": true,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 20,
-      "verified": "2026-12-24T13:47:07Z",
-      "posted": "",
-      "webVerified": true,
-      "priorityRank": 15
-    },
-    {
-      "id": "2579a41ad4513b64da",
-      "title": "Frontend Engineer, UI Platform",
-      "company": "Stripe",
-      "location": "Barcelona, Spain",
-      "mode": "Other",
-      "url": "https://stripe.com/careers/listing/frontend-engineer-ui-platform/8226890",
-      "source": "Stripe",
-      "sourceId": "stripe",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:07Z",
-      "posted": "",
-      "webVerified": true,
-      "priorityRank": 15
-    },
-    {
-      "id": "20b34059f29cf9db46",
-      "title": "Senior Brand Designer, Experiential",
-      "company": "Stripe",
-      "location": "United States",
-      "mode": "Other",
-      "url": "https://stripe.com/jobs/search?gh_jid=8131129",
-      "source": "Stripe",
-      "sourceId": "stripe",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:07Z",
-      "posted": "",
-      "webVerified": true,
-      "priorityRank": 15
-    },
-    {
-      "id": "b6048f3b1407893317",
-      "title": "Senior Designer, Brand Advertising",
-      "company": "Stripe",
-      "location": "United States",
-      "mode": "Other",
-      "url": "https://stripe.com/jobs/search?gh_jid=7793636",
-      "source": "Stripe",
-      "sourceId": "stripe",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:07Z",
-      "posted": "",
-      "webVerified": true,
-      "priorityRank": 15
-    },
-    {
-      "id": "5a040633681f7e83ae",
-      "title": "Senior Design Engineer",
-      "company": "GitHub",
-      "location": "Hybrid · San Francisco, CA",
-      "mode": "Other",
-      "url": "https://www.indeed.com/viewjob?jk=1712bb5f35a255c9",
-      "source": "GitHub",
-      "sourceId": "github",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:07Z",
-      "posted": "",
-      "webVerified": true,
-      "priorityRank": 16
     },
     {
       "id": "8023ae70f0cef90626",
@@ -786,27 +425,8 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "",
-      "priorityRank": 18
-    },
-    {
-      "id": "23c9c9e8781b1b32e0",
-      "title": "Staff Motion Designer, Design Innovation",
-      "company": "Pinterest",
-      "location": "Remote · United States; San Francisco, CA",
-      "mode": "Remote",
-      "url": "https://www.pinterestcareers.com/jobs/8302281/staff-motion-designer-design-innovation",
-      "source": "Pinterest",
-      "sourceId": "pinterest",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:07Z",
-      "posted": "",
-      "webVerified": true,
       "priorityRank": 18
     },
     {
@@ -825,7 +445,7 @@
         "Mental health & wellness"
       ],
       "score": 21,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "2026-10-14"
     },
     {
@@ -844,7 +464,7 @@
         "Art & creativity"
       ],
       "score": 21,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "2026-11-05"
     },
     {
@@ -863,7 +483,7 @@
         "Mental health & wellness"
       ],
       "score": 21,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": ""
     },
     {
@@ -883,28 +503,8 @@
         "Lifestyle & commerce"
       ],
       "score": 21,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": ""
-    },
-    {
-      "id": "42c42491df3e3b78de",
-      "title": "Senior Product Designer - Creator Analytics & Tools",
-      "company": "SoundCloud",
-      "location": "New York, NY",
-      "mode": "Other",
-      "url": "https://job-boards.greenhouse.io/soundcloud71/jobs/8755542002",
-      "source": "SoundCloud",
-      "sourceId": "soundcloud",
-      "watch": true,
-      "topics": [
-        "Design systems",
-        "Product & UX",
-        "Art & creativity"
-      ],
-      "score": 21,
-      "verified": "2026-12-24T13:47:12Z",
-      "posted": "",
-      "webVerified": true
     },
     {
       "id": "07a9c319eff9697901",
@@ -922,27 +522,8 @@
         "Mental health & wellness"
       ],
       "score": 21,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "2026-10-19"
-    },
-    {
-      "id": "4617ec049fc21b4b49",
-      "title": "Product Designer, Design Systems",
-      "company": "Apple",
-      "location": "Culver City, CA",
-      "mode": "Other",
-      "url": "https://jobs.apple.com/en-us/details/200680033-0670/product-designer-design-systems",
-      "source": "Apple",
-      "sourceId": "apple",
-      "watch": true,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 20,
-      "verified": "2026-12-24T13:47:09Z",
-      "posted": "2026-08-26",
-      "webVerified": true
     },
     {
       "id": "8e442c20ab8a3825b3",
@@ -959,65 +540,8 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": ""
-    },
-    {
-      "id": "e901208b184d9403a6",
-      "title": "UI Artist",
-      "company": "Epic Games",
-      "location": "Porto Alegre, Rio Grande do Sul, Brazil",
-      "mode": "Other",
-      "url": "https://epicgames.com/careers/jobs/5723660004?gh_jid=5723660004",
-      "source": "Epic Games",
-      "sourceId": "epic-games",
-      "watch": true,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 20,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "2d3b08bf74bf8d55bf",
-      "title": "Staff Product Designer, Design Systems",
-      "company": "Etsy",
-      "location": "Hybrid · Brooklyn, NY",
-      "mode": "Other",
-      "url": "https://careers.etsy.com/jobs/staff-product-designer-design-systems-brooklyn-new-york-united-states",
-      "source": "Etsy",
-      "sourceId": "etsy",
-      "watch": true,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 20,
-      "verified": "2026-12-24T13:47:12Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "93f09ca628457b814d",
-      "title": "Senior UX Engineer, Design Systems",
-      "company": "Google",
-      "location": "Kirkland, WA; San Francisco, CA; Mountain View, CA",
-      "mode": "Other",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/101358120025891526-senior-ux-engineer-design-systems",
-      "source": "Google",
-      "sourceId": "google",
-      "watch": true,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 20,
-      "verified": "2026-12-24T13:47:09Z",
-      "posted": "",
-      "webVerified": true
     },
     {
       "id": "83f30c14fbdef0d1f6",
@@ -1034,154 +558,8 @@
         "Product & UX"
       ],
       "score": 20,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": ""
-    },
-    {
-      "id": "195bc7033cd7128b73",
-      "title": "Senior Director, UX, YouTube Core App, Platform and Design Systems",
-      "company": "YouTube",
-      "location": "San Bruno, CA",
-      "mode": "Other",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/87520144493814470-senior-director-ux-youtube-core-app-platform-and-design-systems",
-      "source": "Google",
-      "sourceId": "google",
-      "watch": true,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 20,
-      "verified": "2026-12-24T13:47:09Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "a9c1c4d875aba4dc67",
-      "title": "Senior Manager, Product Design (UI/Visual)",
-      "company": "Zillow",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Senior-Manager--Product-Design--UI-Visual-_P751729-1",
-      "source": "Zillow",
-      "sourceId": "zillow",
-      "watch": true,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 20,
-      "verified": "2026-12-24T13:47:12Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "8efdc77777fe6b23a3",
-      "title": "HI Production Designer - Systems Design - Apple Media Services",
-      "company": "Apple",
-      "location": "Culver City, CA",
-      "mode": "Other",
-      "url": "https://jobs.apple.com/en-us/details/200687252/hi-production-designer-systems-design-apple-media-services?team=DESGN",
-      "source": "Apple",
-      "sourceId": "apple",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:09Z",
-      "posted": "2026-10-09",
-      "webVerified": true
-    },
-    {
-      "id": "b1cf5f3fed45686bab",
-      "title": "Lead Designer, Design Systems & Structures",
-      "company": "Apple",
-      "location": "New York City, NY",
-      "mode": "Other",
-      "url": "https://jobs.apple.com/en-us/details/200685976-0670/lead-designer-design-systems-structures",
-      "source": "Apple",
-      "sourceId": "apple",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:09Z",
-      "posted": "2026-09-26",
-      "webVerified": true
-    },
-    {
-      "id": "5729432df899e8a51b",
-      "title": "Senior Staff Brand Designer",
-      "company": "Discord",
-      "location": "San Francisco Bay Area, CA",
-      "mode": "Other",
-      "url": "https://job-boards.greenhouse.io/discord/jobs/8933480002",
-      "source": "Discord",
-      "sourceId": "discord",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:10Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "27e75ef7526a6d3e16",
-      "title": "Staff Visual Designer- Studio Central",
-      "company": "DoorDash",
-      "location": "Hybrid · San Francisco, CA; Seattle, WA; New York, NY",
-      "mode": "Other",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8358145",
-      "source": "DoorDash",
-      "sourceId": "doordash",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:12Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "a0cc097a347c610c62",
-      "title": "Senior Software Engineer - Design Systems",
-      "company": "Netflix",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-design-systems-at-netflix-4434897576",
-      "source": "Netflix",
-      "sourceId": "netflix",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:12Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "8b59877a21bc392486",
-      "title": "Content Designer",
-      "company": "Perplexity",
-      "location": "San Francisco, CA; New York, NY",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/Perplexity/0807f77b-4499-498a-b2bf-3cd44d965138",
-      "source": "Perplexity",
-      "sourceId": "perplexity",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:10Z",
-      "posted": "",
-      "webVerified": true
     },
     {
       "id": "af6e72f8811fa7efb6",
@@ -1197,7 +575,7 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "2026-07-27"
     },
     {
@@ -1214,992 +592,8 @@
         "Design systems"
       ],
       "score": 19,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "2026-08-11"
-    },
-    {
-      "id": "b69f37729ba57662c5",
-      "title": "Director, Product Management, Consumer Frontend",
-      "company": "Roblox",
-      "location": "On-site · San Mateo, CA",
-      "mode": "Other",
-      "url": "https://careers.roblox.com/jobs/7913665?gh_jid=7913665",
-      "source": "Roblox",
-      "sourceId": "roblox",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "200f7e905f1d5fa010",
-      "title": "Senior Software Engineer, Consumer Apps — Shared UI Component Library",
-      "company": "Roblox",
-      "location": "Hybrid · San Mateo, CA",
-      "mode": "Other",
-      "url": "https://careers.roblox.com/jobs/8259606?gh_jid=8259606",
-      "source": "Roblox",
-      "sourceId": "roblox",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "be6d8384be08306128",
-      "title": "Software Engineer, Design Systems",
-      "company": "Whatnot",
-      "location": "Remote within commuting distance of San Francisco, CA or New York, NY",
-      "mode": "Other",
-      "url": "https://www.whatnot.com/careers/roles/0daea45d-2af3-4c02-bff5-a3e58a689fe5",
-      "source": "Whatnot",
-      "sourceId": "whatnot",
-      "watch": true,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 19,
-      "verified": "2026-12-24T13:47:10Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "1a1d1261567d41eb1b",
-      "title": "Design Engineer - Americas",
-      "company": "Ashby",
-      "location": "Remote · United States (including Portland, OR)",
-      "mode": "Portland",
-      "url": "https://jobs.ashbyhq.com/Ashby/fd86edd7-3af0-4977-a61a-215212c296fa",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 17,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "2bce53e71f3bdb522e",
-      "title": "Staff Design Engineer - Americas",
-      "company": "Ashby",
-      "location": "Remote · United States (including Portland, OR)",
-      "mode": "Portland",
-      "url": "https://jobs.ashbyhq.com/Ashby/cc846e56-27dd-41b5-bf5b-64d5eeb5ff1a",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 17,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "5ba590c372e0d1536e",
-      "title": "Senior Product Designer, Design Systems",
-      "company": "Headway",
-      "location": "New York, NY; San Francisco, CA; Seattle, WA",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/headway/3e71f549-4318-48ff-9be6-57ffc5f3aece",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX",
-        "Mental health & wellness",
-        "Lifestyle & commerce"
-      ],
-      "score": 17,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "2ecfe9aca0b277598b",
-      "title": "Director, Design Systems",
-      "company": "eBay",
-      "location": "Hybrid · Portland, OR",
-      "mode": "Portland",
-      "url": "https://www.indeed.com/viewjob?jk=14ee531695f044f4",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 17,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "d5aab427b148067f3d",
-      "title": "Staff Product Designer, Design Systems",
-      "company": "Airwallex",
-      "location": "Hybrid · San Francisco, CA",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/airwallex/876be0a8-7dfc-4498-a0a2-514e367ca574",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "aba1d18d3d78af001e",
-      "title": "Staff Product Designer, Design Systems",
-      "company": "Airwallex",
-      "location": "Hybrid · Sydney or Melbourne, Australia",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/airwallex/5c2b3a16-52d3-4c3e-b3b1-c6deab07911f",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "28d2501ee4338c09f3",
-      "title": "Staff Product Designer, Design Systems",
-      "company": "Airwallex",
-      "location": "On-site · Singapore",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/airwallex/9e3fe3e8-0300-4b82-b351-a2620f294b74",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "0a9d6b93bc2a49c947",
-      "title": "Senior Digital Product Manager - UX Design [T500-31370]",
-      "company": "Albertsons Companies India",
-      "location": "On-site · Bengaluru, India",
-      "mode": "Other",
-      "url": "https://in.linkedin.com/jobs/view/senior-digital-product-manager-ux-design-t500-31370-at-albertsons-companies-india-4499848730",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "2c08fb8989ee377291",
-      "title": "Senior Product Designer - Design System",
-      "company": "Allwyn UK",
-      "location": "Hybrid · Watford, United Kingdom",
-      "mode": "Other",
-      "url": "https://uk.linkedin.com/jobs/view/senior-product-designer-design-system-at-allwyn-uk-4499320772",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "8c4df25b681a8a2e43",
-      "title": "Product Design Systems Designer (Remote, Tijuana)",
-      "company": "Blacksmith Agency",
-      "location": "Remote · Latin America",
-      "mode": "Other",
-      "url": "https://mx.linkedin.com/jobs/view/product-design-systems-designer-remote-tijuana-at-blacksmith-agency-4502739049",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "1ccd9c33484ae76eac",
-      "title": "UX Designer - Design systems",
-      "company": "Canonical",
-      "location": "Remote · EMEA",
-      "mode": "Other",
-      "url": "https://www.linkedin.com/jobs/view/ux-designer-design-systems-at-canonical-4262272853",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "7814c9cb8cad51b230",
-      "title": "Product Design Director, Design Systems",
-      "company": "Capital One",
-      "location": "Hybrid · McLean, VA; Richmond, VA; New York, NY",
-      "mode": "Other",
-      "url": "https://www.capitalonecareers.com/en/job/mclean/product-design-director-design-systems/1732/103442069856",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "c81860b1007270299e",
-      "title": "Lead UI/UX Designer",
-      "company": "Chubb",
-      "location": "Singapore",
-      "mode": "Other",
-      "url": "https://sg.linkedin.com/jobs/view/lead-ui-ux-designer-at-chubb-4501916866",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "4ac3380ad3b9618dbb",
-      "title": "Head of Experience Architecture and Engineering — Chief Architect, Experience Platform Director — Design System Architecture",
-      "company": "Citi",
-      "location": "Hybrid · New York, NY",
-      "mode": "Other",
-      "url": "https://jobs.citi.com/job/new-york/head-of-experience-architecture-and-engineering-chief-architect-experience-platform-director/287/104179663504",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "445a5a771d43d61453",
-      "title": "Product Design Manager, Design Systems",
-      "company": "Clio",
-      "location": "Remote · United States or Canada (excluding Quebec); hybrid near Burnaby, Calgary or Toronto",
-      "mode": "Other",
-      "url": "https://ca.linkedin.com/jobs/view/product-design-manager-design-systems-at-clio-4478800027",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "f64ba8f0ad48a4e945",
-      "title": "Staff Product Designer, Design Systems",
-      "company": "Clio",
-      "location": "Remote · United States or Canada (excluding Quebec); hybrid near Burnaby, Calgary or Toronto",
-      "mode": "Other",
-      "url": "https://ca.linkedin.com/jobs/view/staff-product-designer-design-systems-at-clio-4416323059",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "bcdcc412f6b585e47a",
-      "title": "Senior Product Designer – Design Systems",
-      "company": "Cpl",
-      "location": "Hybrid · Dublin, Ireland",
-      "mode": "Other",
-      "url": "https://ie.linkedin.com/jobs/view/senior-product-designer-%E2%80%93-design-systems-at-cpl-4477688626",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "cb4580b09777a5273a",
-      "title": "Digital Product Manager - Site UX (Remote)",
-      "company": "CrowdStrike",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-digital-product-manager-site-ux-remote",
-      "source": "We Work Remotely",
-      "sourceId": "wwr",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "aa32f7454fac6c9dd3",
-      "title": "Senior Visual Product Designer (x/f/m)",
-      "company": "Doctolib",
-      "location": "Hybrid · Berlin, Germany",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/doctolib/6ccde7c5-1d9d-4752-b118-03c9230e15c0",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "01c8d1a7a0ef60eda7",
-      "title": "Senior Visual Product Designer (x/f/m)",
-      "company": "Doctolib",
-      "location": "Hybrid · Paris, France",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/doctolib/1dee3cce-d2c0-404c-a190-2b98aafd964c",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "9952d5becca4946a6d",
-      "title": "UI/UX Product Designer – Design System (m/f/n)",
-      "company": "ESET",
-      "location": "Bratislava, Slovakia",
-      "mode": "Other",
-      "url": "https://sk.linkedin.com/jobs/view/ui-ux-product-designer-%E2%80%93-design-system-m-f-n-at-eset-4502562235",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "84add4fa160b85393a",
-      "title": "Senior Product Designer, Visual and Design Systems",
-      "company": "Easygenerator",
-      "location": "Hybrid · Dubai, United Arab Emirates",
-      "mode": "Other",
-      "url": "https://ae.linkedin.com/jobs/view/senior-product-designer-visual-and-design-systems-at-easygenerator-4484940907",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "696dbed18a13ae4039",
-      "title": "Principal Product Designer, Design Systems",
-      "company": "Fin (Intercom)",
-      "location": "Hybrid · Berlin, Germany; Dublin, Ireland; London, United Kingdom",
-      "mode": "Other",
-      "url": "https://job-boards.greenhouse.io/intercom/jobs/8506949",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "c00e54141b38d26e39",
-      "title": "Senior Product Designer - Design Systems",
-      "company": "Financial Times",
-      "location": "Hybrid · London, United Kingdom",
-      "mode": "Other",
-      "url": "https://uk.linkedin.com/jobs/view/senior-product-designer-design-systems-at-financial-times-4503471230",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "2be4371ed5eae43d16",
-      "title": "Product Designer, Design Systems (Governance Specialist)",
-      "company": "Ford Motor Company",
-      "location": "Hybrid · Dearborn, MI",
-      "mode": "Other",
-      "url": "https://www.linkedin.com/jobs/view/product-designer-design-systems-governance-specialist-at-ford-motor-company-4476767915",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "df9bda64ed7487bac0",
-      "title": "Senior Product Designer: Design Systems",
-      "company": "Félix",
-      "location": "Remote · Bogotá, Colombia; Mexico City or Guadalajara, Mexico; Rio de Janeiro, São Paulo or Campinas, Brazil; Buenos Aires, Argentina",
-      "mode": "Other",
-      "url": "https://co.linkedin.com/jobs/view/senior-product-designer-design-systems-at-f%C3%A9lix-4489295695",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "d024da127f39d6a9d7",
-      "title": "Senior or Staff Product Designer, Design Systems",
-      "company": "Harvey",
-      "location": "Hybrid · New York, NY",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/harvey/9814b9ca-5917-43f8-8f76-6df7aa7e2be3",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "5279d7cf0dc9c22ea4",
-      "title": "Senior or Staff Product Designer, Design Systems",
-      "company": "Harvey",
-      "location": "Hybrid · San Francisco, CA",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/harvey/aede4098-91f4-44f5-9d53-27c15cb2bae7",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "8546e18fe5b257d3c8",
-      "title": "Director of Product Design",
-      "company": "Help Scout",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://jobs.ashbyhq.com/helpscout/439356f7-9766-40ce-8e34-3e85620451bf",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "0f866b2b1b1ab318b4",
-      "title": "Head of Design (North America/Europe - Remote)",
-      "company": "Hospitable",
-      "location": "Remote · Oregon, United States; Europe",
-      "mode": "Remote",
-      "url": "https://apply.workable.com/j/B5161621AB",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "70f5270842da7df651",
-      "title": "Staff Product Designer, Design Systems",
-      "company": "Luxury Presence",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://jobs.lever.co/luxurypresence/7c474bc5-b6a3-4ed7-8a90-eda4228df54d",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "6f634ab83214005169",
-      "title": "UI Engineer",
-      "company": "MRP-Global",
-      "location": "Marseille, France",
-      "mode": "Other",
-      "url": "https://fr.linkedin.com/jobs/view/ui-engineer-at-mrp-global-4502513110",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "397cc0d9caa948e44e",
-      "title": "Design Systems Principal",
-      "company": "Macquarie Group",
-      "location": "Hybrid · Sydney, Australia",
-      "mode": "Other",
-      "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=23355",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Lifestyle & commerce"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "79bcdc11e51d261a61",
-      "title": "Product Design Lead (Design Systems & Multi-Product Experience)",
-      "company": "Modus Create",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://www.moduscreate.com/careers/8233600003?gh_jid=8233600003",
-      "source": "Remotive",
-      "sourceId": "remotive",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "0a4b8647cf43f96d34",
-      "title": "Senior Product Designer (UI/UX) – Design Systems",
-      "company": "Monee",
-      "location": "Singapore",
-      "mode": "Other",
-      "url": "https://sg.linkedin.com/jobs/view/senior-product-designer-ui-ux-%E2%80%93-design-systems-at-monee-4497414467",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "1e08db7491e31b04d1",
-      "title": "Product Designer - Design system",
-      "company": "Multiplica",
-      "location": "Hybrid · Mexico City, Mexico",
-      "mode": "Other",
-      "url": "https://mx.linkedin.com/jobs/view/product-designer-design-system-at-multiplica-4501403283",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "a9e4ecb12bbe4e08b8",
-      "title": "Senior Product Designer - Design Systems",
-      "company": "Multiplica",
-      "location": "Hybrid · Lima, Peru",
-      "mode": "Other",
-      "url": "https://pe.linkedin.com/jobs/view/senior-product-designer-design-systems-at-multiplica-4501873406",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "4382229066558096d9",
-      "title": "Engineer III, UI/UX Design System",
-      "company": "Nelnet",
-      "location": "Lincoln, NE",
-      "mode": "Other",
-      "url": "https://www.indeed.com/viewjob?jk=8c120fd233767aeb",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "4c29140fdd8472958d",
-      "title": "Head of Product Design",
-      "company": "Newfold Digital",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://web.wd1.myworkdayjobs.com/ExternalCareerSite/job/United-States---Remote/Head-of-Product-Design_R15558",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "1141a2567d89fc9a50",
-      "title": "UX/UI Designer – Design Systems",
-      "company": "Next Engineering",
-      "location": "Lisbon, Portugal",
-      "mode": "Other",
-      "url": "https://pt.linkedin.com/jobs/view/ux-ui-designer-%E2%80%93-design-systems-at-next-engineering-4502508946",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "b956765f9416e1b050",
-      "title": "Senior Product Designer, Design Systems",
-      "company": "Ondo Finance",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://remotive.com/remote/jobs/design/senior-product-designer-6487437",
-      "source": "Remotive",
-      "sourceId": "remotive",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "a58b197362a8c38e68",
-      "title": "Senior Product Designer, Design Systems",
-      "company": "Oscar Health",
-      "location": "Hybrid · Los Angeles, CA",
-      "mode": "Other",
-      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8429954",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "d7b6154f459da292c1",
-      "title": "Senior Product Designer, Design Systems",
-      "company": "Oscar Health",
-      "location": "Hybrid · New York, NY",
-      "mode": "Other",
-      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8380138",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "4b0c93a4698d807b68",
-      "title": "Senior Product Designer, Design Systems",
-      "company": "Oscar Health",
-      "location": "Remote · Boston, MA (residents only)",
-      "mode": "Other",
-      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8429968",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "fadbda75bb1f4387a0",
-      "title": "Senior Product Designer, Design Systems",
-      "company": "Oscar Health",
-      "location": "Remote · San Francisco, CA (residents only)",
-      "mode": "Other",
-      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8429971",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "762d0ebbd21465c3fc",
-      "title": "Director, Experience Design Systems",
-      "company": "PayPal",
-      "location": "Hybrid · Austin, TX",
-      "mode": "Other",
-      "url": "https://www.indeed.com/viewjob?jk=98f549104c1d794f",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "4186d8c324c60e37bf",
-      "title": "Senior Product Designer, Design System",
-      "company": "PhonePe",
-      "location": "Bengaluru, India",
-      "mode": "Other",
-      "url": "https://in.linkedin.com/jobs/view/senior-product-designer-design-system-at-phonepe-4503583619",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "e779afb147204d7b55",
-      "title": "Principal Product Designer, Design Systems Lead",
-      "company": "Ramp",
-      "location": "Remote · United States; New York, NY; San Francisco, CA",
-      "mode": "Remote",
-      "url": "https://jobs.ashbyhq.com/ramp/baa94095-c976-46d0-8d18-25a951950714",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "fe6ad04fd6638379b8",
-      "title": "Staff / Principal Product Designer, Design Systems",
-      "company": "Rho",
-      "location": "On-site · New York, NY",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/rho/df320a8b-217d-46e3-a73a-6be53c2278ff",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
     },
     {
       "id": "417d92b9ae2afe9837",
@@ -2216,1077 +610,8 @@
         "Product & UX"
       ],
       "score": 16,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "2026-12-06"
-    },
-    {
-      "id": "811fb6a190b5211c5c",
-      "title": "Lead UX Product Designer, Design Systems",
-      "company": "Target",
-      "location": "Hybrid · Minneapolis, MN",
-      "mode": "Other",
-      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Lead-UX-Product-Designer--Design-Systems_R0000481878",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "946bcd4e668f8c6c5b",
-      "title": "Senior Product Designer, Design System Experience",
-      "company": "Teradata",
-      "location": "Hyderabad, India",
-      "mode": "Other",
-      "url": "https://in.linkedin.com/jobs/view/senior-product-designer-design-system-experience-at-teradata-4497153196",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "feb9a9a78ff46e9425",
-      "title": "Director- Design Systems, Operations and Bank Design",
-      "company": "Thrivent",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://careers.thrivent.com/jobs/48479/director-design-systems-operations-and-bank-design",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "65e70e4c6d759e324e",
-      "title": "Product Designer, Design Systems",
-      "company": "UBS",
-      "location": "Wrocław, Poland",
-      "mode": "Other",
-      "url": "https://pl.linkedin.com/jobs/view/product-designer-design-systems-at-ubs-4504489217",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "9189af3500f194da64",
-      "title": "UX Designer",
-      "company": "UST",
-      "location": "Remote · Seattle, WA",
-      "mode": "Other",
-      "url": "https://www.indeed.com/viewjob?jk=08769f211c3fe6f0",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "55a0305062c8b981df",
-      "title": "Head of Product Design - Zalando Design Systems (all genders)",
-      "company": "Zalando",
-      "location": "Berlin, Germany; Dublin, Ireland",
-      "mode": "Other",
-      "url": "https://jobs.zalando.com/en/jobs/2726488",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "48c91f36ff730847c7",
-      "title": "Senior Product Designer, Design System",
-      "company": "Zscaler",
-      "location": "Hybrid · Bangalore; Hyderabad; Mohali; Pune, India",
-      "mode": "Other",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271542007",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems",
-        "Product & UX"
-      ],
-      "score": 16,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "91f4e4b621820e4c69",
-      "title": "Software Engineer, Design Systems",
-      "company": "AbbVie",
-      "location": "North Chicago, IL",
-      "mode": "Other",
-      "url": "https://www.linkedin.com/jobs/view/software-engineer-design-systems-at-abbvie-4461338773",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "35ba8ee82e80f75417",
-      "title": "Design Engineer - Canada",
-      "company": "Ashby",
-      "location": "Remote · Canada (Montreal, Vancouver, Toronto)",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/Ashby/85713f4a-ad14-4edd-8c56-0065f5897551",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "e49a895b10f644dad7",
-      "title": "Design Engineer - EU",
-      "company": "Ashby",
-      "location": "Remote · Portugal, Spain, Italy, Switzerland, Croatia, Ireland, Sweden, Romania, Germany, Estonia",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/Ashby/188cc71b-a625-4022-94dc-7c43fa1a8b06",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "8bd759e481c28b9f90",
-      "title": "Design Engineer - UK",
-      "company": "Ashby",
-      "location": "Remote · United Kingdom",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/Ashby/cb45928e-c7c7-4163-84d0-a962755a3593",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "211281c0cc27c5d4e1",
-      "title": "Staff Design Engineer - Canada",
-      "company": "Ashby",
-      "location": "Remote · Canada (Montreal, Vancouver, Toronto)",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/Ashby/97c6542c-7ff9-43e5-ac54-b77b45fc7378",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "8a46ce720559e95fe6",
-      "title": "Staff Design Engineer - EU",
-      "company": "Ashby",
-      "location": "Remote · Portugal, Spain, Italy, Switzerland, Croatia, Ireland, Sweden, Romania, Germany, Estonia",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/Ashby/87b96eef-edc1-4de4-adb6-d460126d02f8",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "f973ea7ecee6a305c2",
-      "title": "Staff Design Engineer - UK",
-      "company": "Ashby",
-      "location": "Remote · United Kingdom",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/Ashby/306a353b-aab5-49d6-a711-a77aa0f5a660",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "259f62ef25bb5da858",
-      "title": "Staff Graphic Designer",
-      "company": "BILL",
-      "location": "Remote · United States (Oregon eligible)",
-      "mode": "Remote",
-      "url": "https://www.indeed.com/viewjob?jk=481e55316fc9a3e1",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "928ac0bfa2def0e801",
-      "title": "Senior Design Systems Designer (Remote, Concepcion)",
-      "company": "Blacksmith Agency",
-      "location": "Remote · Latin America",
-      "mode": "Other",
-      "url": "https://cl.linkedin.com/jobs/view/senior-design-systems-designer-remote-concepcion-at-blacksmith-agency-4503246417",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "dbaf6f15f41f0c7e4e",
-      "title": "Design Engineer (m/f/d)",
-      "company": "Booksy",
-      "location": "Remote · Poland or United Kingdom",
-      "mode": "Other",
-      "url": "https://careers.booksy.com/jobs/design-engineer-m-f-d-.3812",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "c8c00c00de1ee24c54",
-      "title": "Head of Design",
-      "company": "Build Circle",
-      "location": "Remote · London, United Kingdom",
-      "mode": "Other",
-      "url": "https://uk.linkedin.com/jobs/view/head-of-design-at-build-circle-4500971413",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "073e1d28496bedc6e9",
-      "title": "Senior Design Engineer",
-      "company": "Databento",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://job-boards.greenhouse.io/databento/jobs/8406501",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "9f3e56803c4219dbe6",
-      "title": "Senior Design Manager - Design Systems",
-      "company": "Datadog",
-      "location": "Hybrid · New York, NY",
-      "mode": "Other",
-      "url": "https://careers.datadoghq.com/detail/8223855?gh_jid=8223855",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "5c9e155148b86fdc5f",
-      "title": "Senior Design Engineer",
-      "company": "Deel",
-      "location": "Remote · United Kingdom",
-      "mode": "Other",
-      "url": "https://uk.linkedin.com/jobs/view/senior-design-engineer-at-deel-4485526037",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "e183b3ded3768a47de",
-      "title": "Engineering Manager - Design System (x/f/m)",
-      "company": "Doctolib",
-      "location": "Hybrid · Berlin, Germany",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/doctolib/8cee0da5-9b1a-464f-8065-b3e5f39016cd",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "9c4ddf7df9648fe48e",
-      "title": "Engineering Manager - Design System (x/f/m)",
-      "company": "Doctolib",
-      "location": "Hybrid · Nantes, France",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/doctolib/afb50ed9-3896-4393-ac81-68a5a68235dd",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "52357a82bb38b0546e",
-      "title": "Engineering Manager - Design System (x/f/m)",
-      "company": "Doctolib",
-      "location": "Hybrid · Paris, France",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/doctolib/aa1a1cac-6470-4334-99c8-3c95b37fad76",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "ae4e9b8022d2d84f86",
-      "title": "Design Engineer, Design Platform",
-      "company": "Faire",
-      "location": "Hybrid · New York, NY; San Francisco, CA",
-      "mode": "Other",
-      "url": "https://job-boards.greenhouse.io/faire/jobs/8970110002",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "7c5c5a01d0a86fdada",
-      "title": "Staff Frontend Engineer, Platform (Remote)",
-      "company": "Fanatics Collectibles",
-      "location": "Remote · Los Angeles, CA (eligible region unconfirmed)",
-      "mode": "Other",
-      "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4508436009",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "e0a8064842ca7bed83",
-      "title": "Senior Design System Engineer (London)",
-      "company": "Fresha",
-      "location": "Hybrid · London, United Kingdom",
-      "mode": "Other",
-      "url": "https://uk.linkedin.com/jobs/view/senior-design-system-engineer-london-at-fresha-4486829004",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "fe913e93ee07442f21",
-      "title": "Design Systems Designer",
-      "company": "Genius AI",
-      "location": "Hybrid · New York, NY",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/geniusai/e6bb10bc-6c62-4688-a1b0-b8643cf26052",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "2be877d3e7c8a18028",
-      "title": "Design Systems Designer",
-      "company": "Genius AI",
-      "location": "Remote · Toronto, Canada",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/geniusai/c567ef39-6ed9-43c9-a3ec-626599164f9a",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "1bc1da8281c027a7ba",
-      "title": "Design Engineer",
-      "company": "Granola",
-      "location": "On-site · London, United Kingdom (office-first with flexibility)",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/granola/77cf40dd-0a11-4b23-ab9d-ff9d9d1e5f41",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "be3109beb9c202979c",
-      "title": "Design System Lead",
-      "company": "HUB International",
-      "location": "Hybrid · Chicago, IL",
-      "mode": "Other",
-      "url": "https://hubinternational.wd1.myworkdayjobs.com/HUBInternational/job/Chicago-IL/Design-System-Lead_R0040099",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "5ed055b7db24c369c8",
-      "title": "Principal Designer, Design Systems",
-      "company": "Ibotta",
-      "location": "Hybrid · Denver, CO",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/ibotta/1aa6b850-6d99-497b-95af-fc7cc8bf2a4e",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "6faf0bb0015cdb5f90",
-      "title": "Lead Design System Designer",
-      "company": "International Olympic Committee",
-      "location": "Madrid, Spain",
-      "mode": "Other",
-      "url": "https://es.linkedin.com/jobs/view/lead-design-system-designer-at-international-olympic-committee-%E2%80%93-ioc-4502937700",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "7ea5369385c3ec9b42",
-      "title": "Design System Designer & DesignOps Specialist 100% (f/m/d)",
-      "company": "Julius Baer",
-      "location": "Madrid, Spain",
-      "mode": "Other",
-      "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Madrid/Design-System-Designer---DesignOps-Specialist-100-_r-20358-2",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "a7fa51e874e6a66596",
-      "title": "Design System Designer (UI) 100% (f/m/d)",
-      "company": "Julius Baer",
-      "location": "Madrid, Spain",
-      "mode": "Other",
-      "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Madrid/Design-System-Designer--UI--100-_r-20360-1",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "4c0cf45745aca601f5",
-      "title": "Design System Lead",
-      "company": "Kaluza",
-      "location": "Hybrid · Bristol or London, United Kingdom",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/kaluza/c3fb5f1b-be27-45a4-907d-834095e28ffe",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "04b55b8630bd0fdadb",
-      "title": "Senior Frontend Platform Engineer, Design Systems",
-      "company": "LangChain",
-      "location": "Remote · United States; Cambridge, MA; New York, NY",
-      "mode": "Remote",
-      "url": "https://jobs.ashbyhq.com/langchain/1b125fc4-be24-422f-a180-30b7431fc6cf",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "913598bdc905095293",
-      "title": "Senior Web Designer, Design Systems",
-      "company": "LegalZoom",
-      "location": "Hybrid · Sherman Oaks, CA; Mountain View, CA; Austin, TX",
-      "mode": "Other",
-      "url": "https://jobs.jobvite.com/legalzoom/job/oaMFAfwV",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "9817b6500628341044",
-      "title": "Design System Lead",
-      "company": "Multiplica",
-      "location": "Hybrid · Mexico City, Mexico",
-      "mode": "Other",
-      "url": "https://mx.linkedin.com/jobs/view/design-system-lead-at-multiplica-4501407070",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "324ce080ffb8bcaf10",
-      "title": "Lead UI Designer",
-      "company": "Norton Blake",
-      "location": "Hybrid · London, United Kingdom",
-      "mode": "Other",
-      "url": "https://qualitycontracts.co.uk/contract-jobs/lead-ui-designer-in-city-of-london-london-1797637216",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "4b14f7a5a7711a8f4d",
-      "title": "Design Systems Lead",
-      "company": "Pebl",
-      "location": "Hybrid · Palo Alto, CA",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/pebl/99c3d968-7a37-4a47-8ee4-ae6f1917f436",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "2ff50f0f02c6dbc821",
-      "title": "Design Engineer, Product (Senior/Staff) (d/f/m)",
-      "company": "Personio",
-      "location": "Hybrid · Munich and Berlin, Germany; London, United Kingdom",
-      "mode": "Other",
-      "url": "https://personio.jobs.personio.de/job/2919715",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "1bfe68e460002b1934",
-      "title": "Designer, AI Systems",
-      "company": "R/GA",
-      "location": "Hybrid · São Paulo, Brazil",
-      "mode": "Other",
-      "url": "https://br.linkedin.com/jobs/view/designer-ai-systems-at-r-ga-4501372956",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "0fb8252b8221711cae",
-      "title": "Design Engineer",
-      "company": "Ravenna",
-      "location": "Hybrid · Seattle, WA",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/ravenna/5cfaf487-279d-4a2a-847a-f9c32db5fab0",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "9f95db44ff5b9f66a8",
-      "title": "Frontend Design System Engineer",
-      "company": "SICPA",
-      "location": "Tirana, Albania",
-      "mode": "Other",
-      "url": "https://jobs.sicpa.com/job/Tirana-Frontend-Design-System-Engineer/1444485633",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "4ed1318bb23932c58d",
-      "title": "Lead Design Engineer",
-      "company": "Samsara",
-      "location": "Remote · Canada",
-      "mode": "Other",
-      "url": "https://www.samsara.com/company/careers/roles/8359997",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "4cdb3b379d46d26ed6",
-      "title": "Lead Design Engineer",
-      "company": "Samsara",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://www.samsara.com/company/careers/roles/8359994",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "ad2f4d8cfeb64537aa",
-      "title": "Staff, Design Technology",
-      "company": "ServiceTitan",
-      "location": "Bengaluru, India",
-      "mode": "Other",
-      "url": "https://in.linkedin.com/jobs/view/staff-design-technology-at-servicetitan-4502297375",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "4f18931282b8aa676a",
-      "title": "Design Engineer",
-      "company": "SpAItial AI",
-      "location": "On-site · London, United Kingdom; Munich, Germany",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/spaitial/30cbc173-3cc7-4275-9bfe-a1e13c84341a",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "a7a2cc9b9a483f3a4f",
-      "title": "Lead UI Engineer",
-      "company": "TPConnects Technologies",
-      "location": "Hybrid · Sofia, Bulgaria; initially remote possible",
-      "mode": "Other",
-      "url": "https://bg.linkedin.com/jobs/view/lead-ui-engineer-at-tpconnects-technologies-4497427079",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "36aa62e760624b1a2f",
-      "title": "Product Owner - Design System",
-      "company": "TechnologyOne",
-      "location": "Brisbane, Australia",
-      "mode": "Other",
-      "url": "https://au.linkedin.com/jobs/view/product-owner-design-system-at-technologyone-4497866617",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "1a26e36fe2b734f8c6",
-      "title": "Staff Software Engineer I, AI Design Systems",
-      "company": "Thomson Reuters",
-      "location": "Hybrid · Eagan, MN; Toronto, Canada; Mexico City, Mexico",
-      "mode": "Other",
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Staff-Software-Engineer-I--AI-Design-Systems_JREQ206308-1",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "2f943f6bed7cbb31f7",
-      "title": "Senior Software Engineer, Design Systems",
-      "company": "Thumbtack",
-      "location": "Remote · Ontario, Canada",
-      "mode": "Other",
-      "url": "https://jobs.ashbyhq.com/thumbtack/19c470f0-2e30-4b2d-9f8d-251d84e615fd",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "f0313f54d2971301ac",
-      "title": "Senior Software Engineer, Design Systems",
-      "company": "Thumbtack",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://jobs.ashbyhq.com/thumbtack/60a23d36-7d5e-477a-9db3-2d2872da9f4c",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "e6229270d7f8ccde86",
-      "title": "Senior Design Systems Designer - Advertising",
-      "company": "Truelogic",
-      "location": "Remote · Latin America (Santo Domingo, Dominican Republic; São Paulo, Brazil)",
-      "mode": "Other",
-      "url": "https://jobs.truelogic.io/jobs/a8981ff5-d56d-4924-ac9e-5962ab24b510",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "e2e29a917d0cbd980d",
-      "title": "Head of Design",
-      "company": "Vanta",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://jobs.ashbyhq.com/vanta/19837d21-971e-4b9d-b078-320895fae28a",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "339b3831eba6afc5b0",
-      "title": "Staff Frontend Engineer - Design Systems",
-      "company": "Verkada",
-      "location": "San Mateo, CA",
-      "mode": "Other",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5233100007",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "cae8eb7247506a88b2",
-      "title": "Principal Designer, Design Systems",
-      "company": "Whatfix",
-      "location": "On-site · Bengaluru, India",
-      "mode": "Other",
-      "url": "https://whatfix101.hire.trakstar.com/jobs/fk0zao4",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "1b8470a5b9ec4787ec",
-      "title": "Lead Visual Designer – Design Systems & UI",
-      "company": "dentsu",
-      "location": "Hybrid · Bengaluru, India",
-      "mode": "Other",
-      "url": "https://in.linkedin.com/jobs/view/lead-visual-designer-%E2%80%93-design-systems-ui-at-dentsu-4503653048",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Design systems"
-      ],
-      "score": 15,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "",
-      "webVerified": true
     },
     {
       "id": "54ef10a85ad23271d5",
@@ -3304,7 +629,7 @@
         "Lifestyle & commerce"
       ],
       "score": 7,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "",
       "priorityRank": 2
     },
@@ -3324,28 +649,9 @@
         "Lifestyle & commerce"
       ],
       "score": 7,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "",
       "priorityRank": 2
-    },
-    {
-      "id": "80a04eb4de13e8fda9",
-      "title": "Senior Design Manager, Strategy Collection",
-      "company": "Atlassian",
-      "location": "Remote · United States; Mountain View, CA",
-      "mode": "Remote",
-      "url": "https://www.atlassian.com/company/careers/details/27282",
-      "source": "Atlassian",
-      "sourceId": "atlassian",
-      "watch": true,
-      "topics": [
-        "Design leadership"
-      ],
-      "score": 5,
-      "verified": "2026-12-24T13:47:06Z",
-      "posted": "",
-      "webVerified": true,
-      "priorityRank": 5
     },
     {
       "id": "a58f7ad20a6658932e",
@@ -3361,7 +667,7 @@
         "Design leadership"
       ],
       "score": 5,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "",
       "priorityRank": 7
     },
@@ -3380,173 +686,9 @@
         "Music & instruments"
       ],
       "score": 8,
-      "verified": "2026-12-25T19:55:26+00:00",
+      "verified": "2026-12-26T18:55:37+00:00",
       "posted": "",
       "priorityRank": 9
-    },
-    {
-      "id": "cbfaeaaa76baeef01a",
-      "title": "Product Design Manager, Treasury",
-      "company": "Stripe",
-      "location": "Remote · United States (35+ miles from a Stripe office); New York, NY; Seattle, WA; South San Francisco, CA",
-      "mode": "Remote",
-      "url": "https://stripe.com/careers/listing/product-design-manager-treasury/8260290",
-      "source": "Stripe",
-      "sourceId": "stripe",
-      "watch": true,
-      "topics": [
-        "Product & UX"
-      ],
-      "score": 5,
-      "verified": "2026-12-24T13:47:07Z",
-      "posted": "",
-      "webVerified": true,
-      "priorityRank": 15
-    },
-    {
-      "id": "a7dc789ac9fcbd9a83",
-      "title": "Seed Studio Visual Design Manager, Devices and Services",
-      "company": "Google",
-      "location": "Portland, OR; Mountain View, CA; Los Angeles, CA; Seattle, WA",
-      "mode": "Portland",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/129552395259519686-seed-studio-visual-design-manager-devices-and-services",
-      "source": "Google",
-      "sourceId": "google",
-      "watch": true,
-      "topics": [
-        "Design leadership"
-      ],
-      "score": 7,
-      "verified": "2026-12-24T13:47:09Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "1b4e2d9614fefacaad",
-      "title": "Director of User Experience (UX) Research",
-      "company": "Discord",
-      "location": "Remote · USA Only",
-      "mode": "Remote",
-      "url": "https://weworkremotely.com/remote-jobs/discord-director-of-user-experience-ux-research",
-      "source": "We Work Remotely",
-      "sourceId": "wwr",
-      "watch": true,
-      "topics": [
-        "Product & UX",
-        "Music & instruments"
-      ],
-      "score": 6,
-      "verified": "2026-12-25T19:55:26+00:00",
-      "posted": "2026-11-26"
-    },
-    {
-      "id": "86fdb51e7d86df28f7",
-      "title": "Sr. Manager, Color Design - HOKA Lifestyle Footwear",
-      "company": "HOKA",
-      "location": "On-site · Portland, OR",
-      "mode": "Portland",
-      "url": "https://www.indeed.com/viewjob?jk=0aa67f57af8567e5",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Lifestyle & commerce"
-      ],
-      "score": 3,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "aaba6b4f9816da3902",
-      "title": "Design Director, Hybrid Life",
-      "company": "KEEN Footwear",
-      "location": "Hybrid · Portland, OR",
-      "mode": "Portland",
-      "url": "https://www.keenfootwear.com/careers-list.html?gh_jid=4756870005",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Design leadership"
-      ],
-      "score": 3,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "2026-11-19",
-      "webVerified": true
-    },
-    {
-      "id": "610343ecd75753e7eb",
-      "title": "Vice President, Product Design/Development - Rejuvenation",
-      "company": "Rejuvenation",
-      "location": "Portland, OR",
-      "mode": "Portland",
-      "url": "https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18358",
-      "source": "LinkedIn Jobs",
-      "sourceId": "linkedin",
-      "watch": false,
-      "topics": [
-        "Product & UX"
-      ],
-      "score": 3,
-      "verified": "2026-12-24T13:47:14Z",
-      "posted": "2026-12-14",
-      "webVerified": true
-    },
-    {
-      "id": "bc0108f659f1825882",
-      "title": "Director, Product Design - E-commerce",
-      "company": "Babylist",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://job-boards.greenhouse.io/babylist/jobs/6270863004",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Product & UX",
-        "Lifestyle & commerce"
-      ],
-      "score": 2,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "a91856af05b69d8ba3",
-      "title": "Design Director, Contract",
-      "company": "BRAINS",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://ats.rippling.com/brains/jobs/002f1d1d-2e26-4563-9981-78e8d05b9d21",
-      "source": "Remotive",
-      "sourceId": "remotive",
-      "watch": false,
-      "topics": [
-        "Design leadership"
-      ],
-      "score": 1,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
-    },
-    {
-      "id": "43fad459d38245c2fd",
-      "title": "Director, Product & Design",
-      "company": "CrossFit",
-      "location": "Remote · United States",
-      "mode": "Remote",
-      "url": "https://jobs.lever.co/crossfit/929d092a-f57b-4e6a-b581-9ddfc1863808",
-      "source": "Indeed",
-      "sourceId": "indeed",
-      "watch": false,
-      "topics": [
-        "Product & UX"
-      ],
-      "score": 1,
-      "verified": "2026-12-24T13:47:13Z",
-      "posted": "",
-      "webVerified": true
     }
   ]
 }
