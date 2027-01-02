@@ -17,6 +17,14 @@ function message(text) {
   jobList.replaceChildren(node);
 }
 
+function recencyDate(job) {
+  return (job.posted || job.firstSeen || '').slice(0, 10);
+}
+function newestFirst(a, b) {
+  return recencyDate(b).localeCompare(recencyDate(a)) ||
+    a.company.localeCompare(b.company) || a.title.localeCompare(b.title) || a.id.localeCompare(b.id);
+}
+
 function renderJobs() {
   const query = byId('query').value.toLowerCase().trim();
   const mode = byId('mode').value;
@@ -43,7 +51,9 @@ function renderJob(job) {
   link.textContent = job.title;
   role.querySelector('.company').textContent = job.company;
   role.querySelector('.location').textContent = job.location;
-  role.querySelector('.attribution').textContent = job.source + (job.stale ? ' · recheck listing' : '');
+  const day = recencyDate(job);
+  const when = day ? ` · ${job.posted ? 'Posted' : 'First tracked'} ${day}` : '';
+  role.querySelector('.attribution').textContent = job.source + when + (job.stale ? ' · recheck listing' : '');
   for (const topic of job.topics) {
     const item = document.createElement('li');
     item.textContent = topic;
@@ -105,7 +115,7 @@ const [catalog, snapshot] = await Promise.allSettled([getJson('sources.json'), g
 jobList.setAttribute('aria-busy', 'false');
 if (catalog.status === 'fulfilled') renderSources(catalog.value, snapshot.value?.sources || {});
 if (snapshot.status === 'fulfilled') {
-  jobs = snapshot.value.jobs;
+  jobs = snapshot.value.jobs.slice().sort(newestFirst);
   byId('scan-date').textContent = dateFormat.format(new Date(snapshot.value.updated)) + ' PT';
   const states = Object.values(snapshot.value.sources);
   const good = states.filter(status => status.state !== 'unavailable').length;

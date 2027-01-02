@@ -180,10 +180,33 @@ def refresh_source(source, previous, now):
     return jobs, {"state": "checked", "count": len(jobs), "checked": now}
 
 
+def valid_date(value):
+    """Return an ISO calendar date, or an empty string if no date is known."""
+    try:
+        return dt.date.fromisoformat((value or "")[:10]).isoformat()
+    except (TypeError, ValueError):
+        return ""
+
+
+def with_recency(job, prior, now):
+    """Preserve the first observed date and any verified posting date across scans."""
+    job["firstSeen"] = prior.get("firstSeen") or prior.get("verified") or now
+    job["posted"] = valid_date(job.get("posted")) or valid_date(prior.get("posted"))
+    return job
+
+
+def display_order(job):
+    # Do not use verification time: rechecking an old opening must not make it new.
+    day = valid_date(job.get("posted")) or valid_date(job.get("firstSeen"))
+    ordinal = dt.date.fromisoformat(day).toordinal() if day else 0
+    return (-ordinal, job["company"].casefold(), job["title"].casefold(), job["id"])
+
+
 def main():
     target = SITE / "jobs.json"
     previous = json.loads(target.read_text()).get("jobs", []) if target.exists() else []
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    previous_by_id = {job["id"]: job for job in previous}
     automatic = [source for source in SOURCES if source["kind"] != "web"]
     statuses, matches = {}, []
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
@@ -222,10 +245,15 @@ def main():
         key = tuple(re.sub(r"[^a-z0-9]", "", job[k].casefold()).removesuffix("claude") for k in ("company", "title"))
         if job["mode"] == "Other":
             key += (job["location"].casefold(),)
-        if job["id"] not in unique and key not in signatures:
+        if job["id"] in unique:
+            # Direct feeds may omit publication dates; keep a verified web date.
+            if not valid_date(unique[job["id"]].get("posted")):
+                unique[job["id"]]["posted"] = valid_date(job.get("posted"))
+        elif key not in signatures:
             unique[job["id"]] = job
             signatures.add(key)
     for job in unique.values():
+        with_recency(job, previous_by_id.get(job["id"], {}), now)
         rank = SOURCES_BY_ID[job["sourceId"]].get("priorityRank")
         if rank is None:
             company = re.sub(r"\s*\(Claude\)$", "", job["company"], flags=re.I).casefold()
@@ -233,10 +261,6 @@ def main():
         if rank is not None:
             job["priorityRank"] = rank
             job["watch"] = True
-
-    def display_order(job):
-        return ("Design systems" not in job["topics"], job.get("priorityRank", float("inf")),
-                -job["score"], job["company"], job["title"])
 
     output = {"updated": now, "sources": statuses, "jobs": sorted(unique.values(), key=display_order)}
     temporary = target.with_suffix(".tmp")
